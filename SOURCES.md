@@ -64,35 +64,35 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 ### Bajaj
 
-- **Platina 100** (ES) — ৳1,34,350 as of 2026-11
+- **Platina 100** (ES) — ৳1,34,350 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/platina-100-es
   - https://www.bikebd.com/price/bajaj-platina-es
   - https://www.bikebd.com/brand/bajaj
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf
-- **Platina 110 H** — ৳1,40,100 as of 2026-11
+- **Platina 110 H** — ৳1,40,100 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/platina-110-h
   - https://bikebd.com/price/bajaj-platina-110cc-price-in-bangladesh
   - https://www.bajajauto.com/pdf/platina.pdf
-- **CT 100** (ES) — ৳1,20,100 as of 2026-11
+- **CT 100** (ES) — ৳1,20,100 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/ct-100-es
   - https://www.bikebd.com/price/bajaj-ct-100-price-in-bangladesh
   - https://www.bikebd.com/brand/bajaj
   - https://www.banglamotor.net/bajaj-ct100-es.html
   - https://cdn.bajajauto.com/pdf/owners-manul-CT%20100%20-110-BSVI-New.pdf
   - Photo: Cherubino, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bajaj_CT100.JPG
-- **Discover 125** (Disc) — ৳1,62,000 as of 2026-11
+- **Discover 125** (Disc) — ৳1,62,000 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/discover-125-disc
   - https://www.bikebd.com/price/discover-125-price-in-bangladesh
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,40,000, ~3 yr ৳1,25,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-discover-125, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-discover-125-2025, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-discover-125-2023
-- **Discover 110** (Disc) — ৳1,49,600 as of 2026-11
+- **Discover 110** (Disc) — ৳1,49,600 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/discover-110-disc
   - https://www.bikebd.com/price/bajaj-discover-110-disc
   - https://www.bikebd.com/price/bajaj-discover-110-disc/specifications
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
-- **Pulsar NS125** — ৳1,69,850 as of 2026-11
+- **Pulsar NS125** — ৳1,69,850 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-ns125
   - https://www.bikebd.com/price/bajaj-pulsar-ns-125
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
@@ -102,14 +102,14 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-ns125.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,50,000, ~3 yr ৳1,40,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-ns125
   - Photo: Kolomoiskii, CC0 — https://commons.wikimedia.org/wiki/File:Bajaj_pulsar_NS_125.jpg
-- **Pulsar 150** (Single Disc) — ৳2,05,200 as of 2026-11
+- **Pulsar 150** (Single Disc) — ৳2,05,200 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-150-sd
   - https://www.bikebd.com/price/pulsar-150-price-in-bangladesh
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/pulsar/150-td.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,70,000, ~3 yr ৳1,50,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-150, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-150-2025, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-150-2023
   - Photo: CAPTAIN RAJU, CC0 — https://commons.wikimedia.org/wiki/File:Bajaj_Pulsar_150_motorcycle_with_a_cat_sitting_on_the_seat_in_2025.02.jpg
-- **Pulsar N160** (Fi ABS (Dual Channel)) — ৳2,73,600 as of 2026-11
+- **Pulsar N160** (Fi ABS (Dual Channel)) — ৳2,73,600 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-n160-dc-abs
   - https://www.bikebd.com/price/new-bajaj-pulsar-n160
   - https://www.bajajauto.com/en-bd/blogs/blog-pulsar-n160-price
@@ -128,14 +128,14 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - Price: https://www.bikebd.com/price/bajaj-avenger-160-abs
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/avenger-160_pd39.pdf
-- **Pulsar N250** — ৳3,60,000 as of 2026-11
+- **Pulsar N250** — ৳3,60,000 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-n250
   - https://www.bikebd.com/price/bajaj-pulsar-n250
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-n250.pdf
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/pulsar/250.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,85,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-n250
-- **Pulsar F250** — ৳3,45,100 as of 2026-11
+- **Pulsar F250** — ৳3,45,100 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-f250
   - https://www.bikebd.com/price/bajaj-pulsar-f250-abs-2024
   - https://www.bikebd.com/price/pulsar-f250
@@ -193,29 +193,29 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/spleplusxtec.pdf
   - Photo: Sonachalam 2k Ramalingame, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png
-- **HF Deluxe** (Tubeless) — ৳1,15,500 as of 2026-11
+- **HF Deluxe** (Tubeless) — ৳1,14,500 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/commuter/hf-deluxe-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-hf-deluxe-price-in-bangladesh
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hf-deluxe-new-om.pdf
-- **Glamour X 125** — ৳1,67,000 as of 2026-11
+- **Glamour X 125** — ৳1,65,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/executive/glamour-x-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-glamour-x-125
   - https://www.dhakatribune.com/business/403965/hero-bangladesh-unveils-glamour-x-125-motorcycle
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Glamour-x.pdf
-- **Xtreme 125R** (Single Channel ABS) — ৳1,75,000 as of 2026-11
+- **Xtreme 125R** (Single Channel ABS) — ৳1,75,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/executive/xtreme-125r-abs-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xtreme-125r
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/in/service-owner-manual/24_xtreme_125r_feb_2024.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,55,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/hero-xtreme-125r
-- **Hunk 150R** (Dual Disc ABS) — ৳2,10,000 as of 2026-11
+- **Hunk 150R** (Dual Disc ABS) — ৳2,10,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/premium/hunk-150r-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-hunk-150-price-in-bangladesh
   - https://www.bikebd.com/price/hero-hunk-150r-xtec
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hunk_150r_bangladesh_om.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,75,000, ~3 yr ৳1,35,000 — https://bikroy.com/bn/motorcycles-and-scooters/hero-hunk-150r
-- **Thriller 160R 4V** — ৳2,25,000 as of 2026-11
+- **Thriller 160R 4V** — ৳2,20,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/premium/thriller-160r-4v-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xtreme-160r-4v
   - https://www.heromotocorp.com/en-bd/products/premium/thriller-160r-4v.html
@@ -223,23 +223,23 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikewale.com/hero-bikes/xtreme-160r-4v/reviews/1152746/
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Thriller%20160R%204V_Owner's%20Manual.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,80,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/hero-thriller-160r-4v
-- **XPulse 200 4V** — ৳3,35,000 as of 2026-11
+- **XPulse 200 4V** — ৳3,35,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/premium/xpulse-200-4v-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xpulse-200-4v
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xpulse_200_4V_OM.pdf
   - Photo: MotorideSA, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hero_Xpulse_200_4V_Pro.jpg
-- **Karizma XMR 210** — ৳4,25,000 as of 2026-11
+- **Karizma XMR 210** — ৳4,25,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/premium/karizma-xmr-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-karizma-xmr-210
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Karizma%20XMR_Owner's%20Manual.pdf
-- **Xoom 125R** (Fi) — ৳2,15,000 as of 2026-11
+- **Xoom 125R** (Fi) — ৳2,17,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/scooter/xoom-125r-fi-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xoom-125r
   - https://www.bikebd.com/brand/hero
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xoom_125R%20FI.pdf
-- **XPulse 200 4V Pro** — ৳3,65,000 as of 2026-11
+- **XPulse 200 4V Pro** — ৳3,65,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/premium/xpulse-200-4v-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xpulse-200-4v-pro
   - https://bikebd.com/price/hero-xpulse-200-4v-pro/specifications
@@ -256,30 +256,30 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 ### Honda
 
-- **Shine 100** — ৳1,11,000 as of 2026-11
+- **Shine 100** — ৳1,11,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/shine100
   - https://www.bikebd.com/price/honda-shine-100
   - https://www.bikebd.com/price/honda-shine-100-dlx
   - https://bdhonda.com/media-center/pr-details/280
   - https://bdhonda.com/public/uploads/2026/09/6ab0b1ffebc7e_Shine100_2025.pdf
-- **Dream 110** — ৳1,25,000 as of 2026-11
+- **Dream 110** — ৳1,25,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/dream110
   - https://www.bikebd.com/price/honda-dream-110-price-in-bangladesh
   - https://www.bdhonda.com/product/dream-110/index
-- **Livo 110** (Disc CBS) — ৳1,45,000 as of 2026-11
+- **Livo 110** (Disc CBS) — ৳1,45,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/livo
   - https://www.bikebd.com/price/honda-livo-price-in-bd
   - https://www.bdhonda.com/product/livo/index
   - https://bdhonda.com/public/uploads/2026/09/6ab0b1d6af45c_Livo.pdf
   - Used asking prices (2026-10): ~1 yr —, ~3 yr ৳1,15,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-livo
-- **SP125** (Disc) — ৳1,67,000 as of 2026-11
+- **SP125** (Disc) — ৳1,67,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/sp125
   - https://www.bikebd.com/price/honda-sp125-dlx
   - https://www.bikebd.com/blog/honda-sp125-mileage-technology
   - https://www.dhakatribune.com/business/331429/honda-launches-its-first-bs-vi-motorcycle
   - https://bdhonda.com/public/uploads/2026/09/6ab0b156738a3_SP125_2026.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,45,000, ~3 yr ৳1,35,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-sp-125
-- **SP160** (Double Disc ABS) — ৳2,25,000 as of 2026-11
+- **SP160** (Double Disc ABS) — ৳2,25,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/sp160
   - https://www.bikebd.com/price/honda-sp160
   - https://www.bikebd.com/price/honda-sp160-single-disc
@@ -296,7 +296,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bdhonda.com/media-center/pr-details/191
   - https://bdhonda.com/public/uploads/2026/09/6ab0b0e1d2cb0_XBLADE_FI.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,10,000, ~3 yr ৳1,70,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-x-blade
-- **Hornet 2.0** — ৳2,89,000 as of 2026-11
+- **Hornet 2.0** — ৳2,89,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/hornet20
   - https://www.bikebd.com/price/honda-hornet-2-0
   - https://www.bikebd.com/blog/honda-special-world-cup-discounts
@@ -304,20 +304,20 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bdhonda.com/public/uploads/2026/09/6ab0b2cf2a019_HORNET_2.0.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,40,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/honda-hornet-2-0, https://bikroy.com/bn/motorcycles-and-scooters/honda-hornet-2023
   - Photo: Birmallow, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_Hornet_2.0_Repsol_Edition.jpg
-- **NX200** — ৳3,15,000 as of 2026-11
+- **NX200** — ৳3,15,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/nx200
   - https://bdhonda.com/media-center/pr-details/282
   - https://www.bikebd.com/price/honda-nx200
   - https://bikebd.com/blog/honda-nx200-officially-launched-in-bangladesh
   - https://bdhonda.com/public/uploads/2026/09/6ab0b23f05743_NX200.pdf
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_CB200X_4.jpg
-- **CBR150R** (ABS (Indonesian)) — ৳6,50,000 as of 2026-11
+- **CBR150R** (ABS (Indonesian)) — ৳6,50,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/cbr150r
   - https://www.bikebd.com/price/new-honda-cbr150r
   - https://bikebd.com/blog/2021-honda-cbr150-r-officially-launched
   - https://www.bdhonda.com/product/cbr-150r/index
   - Photo: Chanokchon, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Honda_CBR150R_ABS.jpg
-- **Dio** (110) — ৳1,57,000 as of 2026-11
+- **Dio** (110) — ৳1,57,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/dio
   - https://www.bikebd.com/price/honda-dio-price-in-bangladesh
   - https://www.bdhonda.com/product/dio/index
@@ -409,7 +409,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-classic-350-BSVI-english.pdf
   - Used asking prices (2026-10): ~1 yr ৳3,75,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/royal-enfield-classic-350
   - Photo: Billyinthedarbies, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022Classic350.jpg
-- **Bullet 350** — ৳4,17,500 as of 2026-11
+- **Bullet 350** — ৳4,17,500 as of 2026-12
   - Price: https://www.royalenfield.com/bd/en/motorcycles/bullet-350/
   - https://bikebd.com/price/royal-enfield-bullet-350
   - https://bikebd.com/brand/royal-enfield
@@ -449,17 +449,17 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 ### Suzuki
 
-- **Hayate EP** — ৳1,21,950 as of 2026-11
+- **Hayate EP** — ৳1,21,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
   - https://www.bikebd.com/price/suzuki-hayate-ep-price-in-bangladesh
   - https://www.suzuki.com.bd/
-- **GSX 125** — ৳1,41,950 as of 2026-11
+- **GSX 125** — ৳1,41,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
   - https://www.bikebd.com/price/suzuki-gsx-125
   - https://www.bikebd.com/price/suzuki-gsx-125/specifications
   - https://www.suzuki.com.bd/news/launching-of-suzuki-gsx-125-the-all-rounder-bike-3dir82cf9
   - Used asking prices (2026-10): ~1 yr —, ~3 yr ৳80,000 — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gsx-125
-- **Gixxer Monotone** (Monotone (carb)) — ৳1,99,950 as of 2026-11
+- **Gixxer Monotone** (Monotone (carb)) — ৳1,99,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
   - https://www.suzuki.com.bd/product/gixxer-monotone
   - https://www.suzuki.com.bd/
@@ -468,7 +468,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.suzuki.com.bd/product/gixxer-classic-matt
   - Used asking prices (2026-10): ~1 yr ৳1,80,000, ~3 yr ৳1,60,000 — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-monotone, https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-monotone-2025
   - Photo: XalD, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Suzuki_Gixxer_negra.jpg
-- **Gixxer Carb** (Carburettor, Double Disc) — ৳2,37,950 as of 2026-11
+- **Gixxer Carb** (Carburettor, Double Disc) — ৳2,37,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
   - https://www.suzuki.com.bd/
   - https://suzuki.com.bd/product/gixxer
@@ -480,13 +480,13 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.suzuki.com.bd/
   - Used asking prices (2026-10): ~1 yr ৳2,50,000, ~3 yr ৳2,15,000 — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-fi-abs
   - Photo: NahidHossain, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Suzuki_Gixxer_155cc_DD_black_edition.jpg
-- **Gixxer SF** (FI ABS) — ৳3,32,950 as of 2026-11
+- **Gixxer SF** (FI ABS) — ৳3,32,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
   - https://suzuki.com.bd/product/gixxer-sf
   - https://www.bikebd.com/price/suzuki-gixxer-sf-price-in-bangladesh
   - https://www.suzuki.com.bd/
   - Used asking prices (2026-10): ~1 yr ৳3,00,000, ~3 yr ৳2,65,000 — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-sf
-- **Gixxer 250** — ৳3,79,950 as of 2026-11
+- **Gixxer 250** — ৳3,79,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
   - https://www.suzuki.com.bd/
   - https://www.bikebd.com/price/suzuki-gixxer-250
@@ -495,7 +495,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bongshal.com/product/suzuki-ecstar-10w-40-4t-engine-oil
   - https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/
   - Used asking prices (2026-10): ~1 yr ৳3,40,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-250
-- **Gixxer SF 250** — ৳4,29,950 as of 2026-11
+- **Gixxer SF 250** — ৳4,29,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
   - https://www.suzuki.com.bd/
   - https://www.bikebd.com/price/suzuki-gixxer-sf-250
@@ -514,13 +514,13 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/
   - https://www.suzukimotorcycle.co.in/owner-manuals/download/1
   - Photo: RuinDig/Yuki Uchida, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_507.jpg
-- **GSX-R150** (ABS) — ৳5,29,950 as of 2026-11
+- **GSX-R150** (ABS) — ৳5,29,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
   - https://www.suzuki.com.bd/
   - https://www.bikebd.com/price/suzuki-gsxr-price-in-bangladesh
   - Used asking prices (2026-10): ~1 yr ৳4,35,000, ~3 yr ৳3,70,000 — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gsx-r150
   - Photo: Haysnawri10, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Suzuki_GSX-R150_Mandalika_Limited_Edition.jpg
-- **Access 125** (FI Disc) — ৳2,14,950 as of 2026-11
+- **Access 125** (FI Disc) — ৳2,14,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
   - https://www.suzuki.com.bd/product/access-125
   - https://www.suzuki.com.bd/
@@ -587,79 +587,79 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 ### Walton
 
-- **Takyon Fusion 25TD** — ৳1,61,999 as of 2026-11
+- **Takyon Fusion 25TD** — ৳1,61,999 as of 2026-12
   - Price: https://waltonbd.com/takyon-fusion-25td
   - https://waltonbd.com/takyon
   - https://www.waltondigitech.com/news/countrys-first-brta-approved-walton-e-bike-hits-market-km-cost-10-15-paisa
   - https://www.dhakatribune.com/business/408101/walton-offers-up-to-tk9-600-discount-on-takyon
-- **Takyon 1.00** (38Ah) — ৳1,59,999 as of 2026-11
+- **Takyon 1.00** (38Ah) — ৳1,59,999 as of 2026-12
   - Price: https://waltonbd.com/takyon/takyon-1-00-38ah
   - https://waltonbd.com/takyon
   - https://www.bikebd.com/ev-brand/walton
-- **Takyon Fusion 1.00 Swift** — ৳1,17,000 as of 2026-11
+- **Takyon Fusion 1.00 Swift** — ৳1,17,000 as of 2026-12
   - Price: https://waltonbd.com/takyon/takyon-fusion-1-00-swift
   - https://waltonbd.com/takyon
 
 ### Yamaha
 
-- **Saluto 125** (UBS Disc) — ৳1,63,500 as of 2026-10
+- **Saluto 125** (UBS Disc) — ৳1,63,500 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-saluto-125-ubs
   - https://www.bikebd.com/price/yamaha-saluto-125-ubs
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/2LP-F8199-EF_02.pdf
   - Used asking prices (2026-10): ~1 yr —, ~3 yr ৳1,15,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-saluto-125
   - Photo: Rainmaker47, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2015_Yamaha_YC125-4_Saluto.JPG
-- **Fazer FI V2** — ৳2,74,000 as of 2026-10
+- **Fazer FI V2** — ৳2,59,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-fazer-fi-v2
   - https://www.bikebd.com/price/yamaha-fazer-price-in-bangladesh
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/2WS-F8199-E5_02.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,55,000, ~3 yr ৳2,05,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-fazer-fi-v2
-- **FZS FI V4** — ৳2,94,500 as of 2026-10
+- **FZS FI V4** — ৳2,94,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-fzs-v4
   - https://www.bikebd.com/price/yamaha-fzs-v4
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/BJE-F819V-E2_02.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,75,000, ~3 yr ৳2,50,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-fzs-fi-v4, https://bikroy.com/bn/motorcycles-and-scooters/yamaha-yzf-r15-v4
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yamaha_FZS.jpg
-- **FZS V2** (FI Double Disc) — ৳2,34,000 as of 2026-10
+- **FZS V2** (FI Double Disc) — ৳2,33,500 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-fzs-v2
   - https://bikebd.com/price/fzs-v2-price-in-bd
   - https://bikebd.com/price/fzs-v2-price-in-bd/color
   - https://www.yamahabd.com/products
   - https://library.ymcapps.net/library/om/contents/pdf/10/2GS-F8199-EC_02.pdf
-- **FZS FI Hybrid** — ৳3,47,500 as of 2026-10
+- **FZS FI Hybrid** — ৳3,43,500 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-fzs-fi-hybrid
   - https://www.bikebd.com/price/yamaha-fz-s-fi-hybrid-2025
   - https://online91.thedailystar.net/business/news/aci-motors-launches-yamaha-hybrid-motorcycle-4083056
   - https://library.ymcapps.net/library/om/contents/pdf/10/BST-F819V-E1_02.pdf
-- **FZ-X** — ৳2,93,500 as of 2026-10
+- **FZ-X** — ৳2,97,500 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-fz-x
   - https://www.bikebd.com/price/yamaha-fz-x-price-in-bangladesh
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/BKH-F819V-E1_02.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,40,000, ~3 yr ৳2,30,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-fz-x
-- **FZ25** — ৳3,90,000 as of 2026-10
+- **FZ25** — ৳3,85,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-fz-25
   - https://www.bikebd.com/price/yamaha-fz-25
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://www.yamahabd.com/products/yamaha-fz-25/
   - https://library.ymcapps.net/library/om/contents/pdf/10/B9X-F819V-E1_02.pdf
-- **R15 V4** (Indian-spec) — ৳6,05,000 as of 2026-10
+- **R15 V4** (Indian-spec) — ৳6,05,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-r15-v4
   - https://www.bikebd.com/price/r15-v4-price-in-bangladesh
   - https://www.bikebd.com/price/yamaha-r15m-price-in-bangladesh
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/BPD-F819V-E3_02.pdf
   - Photo: Kamalnath P, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yamaha_R15_v4_bike.jpg
-- **R15 V3** (Indian Dual ABS) — ৳5,25,000 as of 2026-10
+- **R15 V3** (Indian Dual ABS) — ৳5,19,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-r15-v3
   - https://www.bikebd.com/price/r15-v3-indian-version-price-in-bd
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/B9E-F8199-E1_02.pdf
   - Used asking prices (2026-10): ~1 yr ৳4,85,000, ~3 yr ৳4,10,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-r15-v3, https://bikroy.com/bn/motorcycles-and-scooters/yamaha-r15-v3-2025, https://bikroy.com/bn/motorcycles-and-scooters/yamaha-r15-v3-2023
   - Photo: Akshayanil919, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yamaha_R15_V3.0.jpg
-- **MT-15 V2** — ৳5,35,000 as of 2026-10
+- **MT-15 V2** — ৳5,35,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-mt-15-v2
   - https://www.bikebd.com/price/yamaha-mt-15-version-20
   - https://www.bikebd.com/price/yamaha-mt-15-price-in-bangladesh
@@ -672,7 +672,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.tbsnews.net/companies/aci-motors-introduces-yamaha-xsr-155-220432
   - https://library.ymcapps.net/library/om/contents/pdf/10/DD4-F819V-E0_02.pdf
   - Photo: Bonel14, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yamaha_XSR_155.jpg
-- **Ray ZR 125 Fi** (Hybrid) — ৳2,70,000 as of 2026-10
+- **Ray ZR 125 Fi** (Hybrid) — ৳2,70,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-ray-zr-125
   - https://www.bikebd.com/price/yamaha-ray-zr-125-price-in-bangladesh
   - https://www.bikebd.com/brand/yamaha
@@ -680,7 +680,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.motorcyclefair.com/yamaha-ray-zr-street-rally-125-fi/
   - https://www.motorcyclebd.com/yamaha-ray-zr-street-rally-125-fi/
   - https://library.ymcapps.net/library/om/contents/pdf/10/BKX-F819V-E2_02.pdf
-- **Aerox 155** — ৳5,25,000 as of 2026-10
+- **Aerox 155** — ৳5,25,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-aerox-155
   - https://www.bikebd.com/price/yamaha-aerox-155
   - https://www.tbsnews.net/node/748346
