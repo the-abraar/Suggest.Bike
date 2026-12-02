@@ -1,6 +1,6 @@
 # Browser QA
 
-Real-browser pass over key pages: horizontal overflow, axe (serious/critical), console/page errors, and viewport-sized screenshot tiles. Not part of `scripts/check.sh`.
+Real-browser pass over key pages: horizontal overflow, axe (serious/critical), console/page errors, and viewport-sized screenshot tiles. Not part of `scripts/check.sh`, but CI runs `node qa.mjs` (light scheme, all pages and widths) on every pull request (`.github/workflows/qa.yml`); when it fails, the run's `qa-shots` artifact holds the screenshots and `index.txt`.
 
 ```sh
 npm run build                      # repo root, produces out/
