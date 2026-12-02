@@ -136,7 +136,7 @@ function LangToggle() {
         if (twin !== here && sameOrigin(twin, location.href)) router.push(twin); // go to the twin URL; pages without one switch in place
       }}
       className="grid h-10 min-w-10 place-items-center rounded-xl px-2.5 text-[13.5px] font-semibold text-ink-2 hover:bg-surface-2"
-      aria-label={lang === "en" ? "বাংলায় দেখুন" : "Switch to English"}
+      aria-label={lang === "en" ? "বাংলায় দেখুন" : "EN: Switch to English"}
       title={lang === "en" ? "বাংলায় দেখুন" : "Switch to English"}
     >
       {lang === "en" ? "বাংলা" : "EN"}
