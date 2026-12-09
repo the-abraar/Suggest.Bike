@@ -114,7 +114,7 @@ export function SearchBox({ compact = false, autoFocus = false, large = false }:
         <div
           id={listId}
           role="listbox"
-          className="absolute left-0 right-0 top-[calc(100%+8px)] z-50 overflow-hidden rounded-2xl border border-line bg-surface shadow-lg animate-fade"
+          className="absolute left-0 right-0 top-[calc(100%+8px)] z-50 overflow-hidden rounded-2xl border border-line bg-surface shadow-lg animate-pop"
         >
           {intent ? (
             <button

@@ -305,7 +305,7 @@ function Browse({ params }: { params: URLSearchParams }) {
       {sheet && (
         <div className="fixed inset-0 z-[60] lg:hidden" role="dialog" aria-modal="true" aria-label={tx("Filters", "ফিল্টার")}>
           <div className="absolute inset-0 bg-black/40 animate-fade" onClick={() => setSheet(false)} />
-          <div className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-3xl bg-bg p-6 pb-28 shadow-lg animate-rise">
+          <div className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-3xl bg-bg p-6 pb-28 shadow-lg animate-sheet-up">
             <div className="mb-6 flex items-center justify-between">
               <p className="text-[18px] font-semibold text-ink">{tx("Filters", "ফিল্টার")}</p>
               <button onClick={() => setSheet(false)} className="grid h-9 w-9 place-items-center rounded-xl hover:bg-surface-2" aria-label={tx("Close", "বন্ধ")}>

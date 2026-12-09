@@ -239,6 +239,33 @@ input[type="range"].range:active::-webkit-slider-thumb {
 .animate-fade { animation: fade 0.4s ease both; }
 .animate-grow { animation: grow 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; transform-origin: left; }
 
+/* Motion polish: recipes adapted from transitions.dev (page side-by-side, menu dropdown, panel reveal,
+   notification badge). Entry-only and `backwards` fill on individual transform properties, so nothing
+   lingers after the animation (no leftover stacking context or containing block). */
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-pop: cubic-bezier(0.34, 1.36, 0.64, 1);
+}
+@keyframes page-in { from { opacity: 0; translate: 0 8px; } }
+@keyframes pop-in { from { opacity: 0; scale: 0.97; } }
+@keyframes sheet-in { from { opacity: 0; translate: 0 -8px; } }
+@keyframes sheet-up { from { translate: 0 100%; } }
+@keyframes badge-pop { from { opacity: 0; scale: 0.4; } }
+@keyframes item-in { from { opacity: 0; translate: 0 10px; } }
+/* Each screen settles in when the route changes (the layout stays mounted, the page remounts) */
+#main > * { animation: page-in 0.3s var(--ease-out) backwards; }
+.animate-pop { animation: pop-in 0.25s var(--ease-out) backwards; transform-origin: top center; }
+.animate-sheet { animation: sheet-in 0.3s var(--ease-out) backwards; }
+.animate-sheet-up { animation: sheet-up 0.45s var(--ease-out) backwards; }
+.animate-badge { animation: badge-pop 0.5s var(--ease-pop) backwards; }
+.animate-stagger > * { animation: item-in 0.4s var(--ease-out) backwards; }
+.animate-stagger > :nth-child(2) { animation-delay: 30ms; }
+.animate-stagger > :nth-child(3) { animation-delay: 60ms; }
+.animate-stagger > :nth-child(4) { animation-delay: 90ms; }
+.animate-stagger > :nth-child(5) { animation-delay: 120ms; }
+.animate-stagger > :nth-child(6) { animation-delay: 150ms; }
+.animate-stagger > :nth-child(n + 7) { animation-delay: 180ms; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.001ms !important;
