@@ -86,7 +86,8 @@ test("sitemap: a real lastmod per dated page, no changefreq, same date for EN an
   for (const b of all) {
     const d = String(at(`/bikes/${b.id}/`)?.lastModified);
     assert.match(d, /^\d{4}-\d{2}-\d{2}$/, b.id);
-    assert.ok(d >= `${b.priceAsOf}-01` && d <= new Date().toISOString().slice(0, 10), `${b.id}: ${d} vs priceAsOf ${b.priceAsOf}`);
+    // History dates are the committer's local day (BD is UTC+6), so they can be a day ahead of the UTC clock on CI.
+    assert.ok(d >= `${b.priceAsOf}-01` && d <= new Date(Date.now() + 86400000).toISOString().slice(0, 10), `${b.id}: ${d} vs priceAsOf ${b.priceAsOf}`);
     assert.equal(at(`/bn/bikes/${b.id}/`)?.lastModified, d);
   }
   const newest = all.map((b) => String(at(`/bikes/${b.id}/`)?.lastModified)).sort().at(-1);
