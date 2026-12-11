@@ -1,3 +1,4 @@
+import { LANDING_PATHS, landingLabel } from "@/lib/best";
 import { BIKES, fullName } from "@/lib/bikes";
 import { pairSlug, popularPairs } from "@/lib/curated";
 import { POSTS } from "@/lib/maintenance-posts";
@@ -47,6 +48,9 @@ export function GET() {
     "",
     "## Pages",
     ...PAGES.map(([p, label]) => link(p, label)),
+    "",
+    "## Best-bike lists and price guides",
+    ...LANDING_PATHS.map((p) => link(p.slice(1), landingLabel(p, "en"))),
     "",
     "## Bikes",
     ...BIKES.map((b) => link(`bikes/${b.id}/`, fullName(b))),
