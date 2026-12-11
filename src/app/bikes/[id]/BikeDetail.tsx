@@ -177,8 +177,16 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
                 </div>
                 {!used && (
                   <div className="pb-1.5">
-                    <p className="text-[12.5px] text-muted">{tx("Ex-showroom", "শোরুম মূল্য")}</p>
+                    <p className="text-[12.5px] text-muted">{tx("Ex-showroom", "শোরুম মূল্য")}{bike.variant && bike.priceRange ? ` (${bike.variant})` : ""}</p>
                     <p className="text-[18px] font-semibold text-ink-2 tnum">{formatBDT(bike.priceBDT, lang)}</p>
+                  </div>
+                )}
+                {!used && bike.priceRange && (
+                  <div className="pb-1.5">
+                    <p className="text-[12.5px] text-muted">{tx("All variants", "সব ভ্যারিয়েন্ট")}</p>
+                    <p className="text-[18px] font-semibold text-ink-2 tnum">
+                      {formatBDT(bike.priceRange[0], lang)} – {formatBDT(bike.priceRange[1], lang)}
+                    </p>
                   </div>
                 )}
               </div>

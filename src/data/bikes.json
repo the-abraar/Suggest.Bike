@@ -8,7 +8,7 @@
   "status": "on-sale",
   "priceBDT": 134350,
   "priceNote": "Platina 110 H (5-speed, front disc) ৳1,40,100.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/platina-100-es",
   "dataNote": "TODO(owner): bajajauto.com/en-bd lists drum/drum and does not mention CBS (Bajaj India calls it ASB). Confirm CBS with Uttara Motors or a showroom; if absent set brakes.abs to none (critique B4).",
   "distributor": "Uttara Motors Ltd",
@@ -181,7 +181,7 @@
   "category": "commuter",
   "status": "on-sale",
   "priceBDT": 140100,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/platina-110-h",
   "distributor": "Uttara Motors Ltd",
   "assembledInBD": true,
@@ -342,7 +342,7 @@
   "category": "commuter",
   "status": "on-sale",
   "priceBDT": 120100,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/ct-100-es",
   "distributor": "Uttara Motors Ltd",
   "assembledInBD": true,
@@ -516,7 +516,7 @@
   "status": "on-sale",
   "priceBDT": 162000,
   "priceNote": "Discover 110 Disc ৳1,49,600.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/discover-125-disc",
   "distributor": "Uttara Motors Ltd",
   "assembledInBD": true,
@@ -706,7 +706,7 @@
   "category": "commuter",
   "status": "on-sale",
   "priceBDT": 149600,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/discover-110-disc",
   "distributor": "Uttara Motors Ltd",
   "assembledInBD": true,
@@ -869,7 +869,7 @@
   "category": "naked",
   "status": "on-sale",
   "priceBDT": 169850,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/pulsar-ns125",
   "distributor": "Uttara Motors Ltd",
   "assembledInBD": true,
@@ -1064,7 +1064,7 @@
   "status": "on-sale",
   "priceBDT": 205200,
   "priceNote": "Single Disc ABS ৳2,10,000; Twin Disc ৳2,17,000; Twin Disc ABS ৳2,31,100.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/pulsar-150-sd",
   "distributor": "Uttara Motors Ltd",
   "assembledInBD": true,
@@ -1292,7 +1292,7 @@
   "status": "on-sale",
   "priceBDT": 273600,
   "priceNote": "Bajaj BD pages (Oct 2026): Single Seat with single-channel ABS ৳2,42,000; Twin Disc carburettor ৳2,42,600; Fi dual-channel ABS with 26 mm telescopic fork ৳2,73,600 (the headline price); dual-channel ABS with 37 mm USD fork ৳2,88,000. bikebd's Sep 2026 list matches. The prices are not swapped: Bajaj's page named plain \"Pulsar N160\" is the top USD-fork variant.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/pulsar-n160-dc-abs",
   "distributor": "Uttara Motors Ltd",
   "assembledInBD": true,
@@ -1849,7 +1849,7 @@
   "status": "on-sale",
   "priceBDT": 360000,
   "priceNote": "Bajaj BD price with the 37 mm USD fork. BikeBD lists ৳3,30,100; Bajaj's older BD blog listed ৳3,29,999.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/pulsar-n250",
   "distributor": "Uttara Motors Ltd",
   "assembledInBD": true,
@@ -2029,7 +2029,7 @@
   "status": "on-sale",
   "priceBDT": 345100,
   "priceNote": "Bajaj BD price (checked 2026-10-25). BikeBD lists the 2024 ABS model at ৳3,50,100.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bajajauto.com/en-bd/bikes/pulsar-f250",
   "distributor": "Uttara Motors Ltd",
   "assembledInBD": true,
@@ -3669,9 +3669,9 @@
   "variant": "Tubeless",
   "category": "commuter",
   "status": "on-sale",
-  "priceBDT": 115500,
+  "priceBDT": 114500,
   "priceNote": "HF Deluxe i3S ৳1,16,500.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.heromotocorp.com/en-bd/products/commuter/hf-deluxe-price-in-bangladesh.html",
   "distributor": "HMCL Niloy Bangladesh Ltd",
   "assembledInBD": true,
@@ -3834,9 +3834,9 @@
   "model": "Glamour X 125",
   "category": "commuter",
   "status": "on-sale",
-  "priceBDT": 167000,
+  "priceBDT": 165000,
   "priceNote": "Launched at ৳1,66,000 (intro offer ৳1,63,000). Older Glamour i3S ৳1,50,000.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.heromotocorp.com/en-bd/products/executive/glamour-x-price-in-bangladesh.html",
   "distributor": "HMCL Niloy Bangladesh Ltd",
   "assembledInBD": true,
@@ -3996,8 +3996,8 @@
   "variant": "Single Channel ABS",
   "category": "commuter",
   "status": "on-sale",
-  "priceBDT": 175000,
-  "priceAsOf": "2026-11",
+  "priceBDT": 176000,
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.heromotocorp.com/en-bd/products/executive/xtreme-125r-abs-price-in-bangladesh.html",
   "distributor": "HMCL Niloy Bangladesh Ltd",
   "assembledInBD": true,
@@ -4175,7 +4175,7 @@
   "status": "on-sale",
   "priceBDT": 210000,
   "priceNote": "Dual Disc ৳1,98,000; Hunk 150R Xtec ৳2,15,000 (BikeBD).",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.heromotocorp.com/en-bd/products/premium/hunk-150r-price-in-bangladesh.html",
   "distributor": "HMCL Niloy Bangladesh Ltd",
   "assembledInBD": true,
@@ -4360,9 +4360,9 @@
   "model": "Thriller 160R 4V",
   "category": "naked",
   "status": "on-sale",
-  "priceBDT": 225000,
+  "priceBDT": 220000,
   "priceNote": "Newer Xtreme 160R 4V with dual-channel ABS ৳2,50,000; 2V Thriller 160R Refresh from ৳2,00,000.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.heromotocorp.com/en-bd/products/premium/thriller-160r-4v-price-in-bangladesh.html",
   "distributor": "HMCL Niloy Bangladesh Ltd",
   "assembledInBD": true,
@@ -4537,8 +4537,8 @@
   "category": "adventure",
   "status": "on-sale",
   "priceBDT": 335000,
-  "priceNote": "XPulse 200 4V Pro ৳3,65,000.",
-  "priceAsOf": "2026-11",
+  "priceNote": "Pro ৳3,65,000 adds taller, longer-travel off-road suspension (891 mm seat). Two years of free registration included at launch.",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.heromotocorp.com/en-bd/products/premium/xpulse-200-4v-price-in-bangladesh.html",
   "distributor": "HMCL Niloy Bangladesh Ltd",
   "assembledInBD": true,
@@ -4652,7 +4652,11 @@
   "sources": [
    "https://www.bikebd.com/price/hero-xpulse-200-4v",
    "https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html",
-   "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xpulse_200_4V_OM.pdf"
+   "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xpulse_200_4V_OM.pdf",
+   "https://www.bikebd.com/price/hero-xpulse-200-4v-pro",
+   "https://bikebd.com/price/hero-xpulse-200-4v-pro/specifications",
+   "https://www.bikebd.com/blog/hero-xpulse-200-4v-and-xpulse-200-4v-pro-officially-launched-in-bangladesh",
+   "https://observerbd.com/news/589485"
   ],
   "bn": {
    "tagline": "বাংলাদেশে একমাত্র সত্যিকারের বাজেট অ্যাডভেঞ্চার বাইক।",
@@ -4677,7 +4681,7 @@
     "গ্রামের রাস্তা",
     "বাংলাদেশে ট্যুর (সিলেট, বান্দরবানের পাহাড়)"
    ],
-   "priceNote": "XPulse 200 4V Pro ৳3,65,000।",
+   "priceNote": "Pro ৳৩,৬৫,০০০: লম্বা ট্রাভেলের অফরোড সাসপেনশন, সিট উঁচু (৮৯১ মিমি)। লঞ্চে ২ বছরের রেজিস্ট্রেশন ফ্রি।",
    "partNotes": [
     null,
     null,
@@ -4694,7 +4698,15 @@
    "xpulse 200",
    "x pulse",
    "xplus 200",
-   "expulse"
+   "expulse",
+   "এক্সপালস প্রো",
+   "এক্সপালস 200 প্রো",
+   "হিরো এক্সপালস প্রো",
+   "xpulse pro",
+   "x pulse pro",
+   "xpulse 200 pro",
+   "xpulse 200 4v pro",
+   "expulse pro"
   ],
   "image": {
    "src": "/bikes/hero-xpulse-200-4v.webp",
@@ -4702,7 +4714,25 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hero_Xpulse_200_4V_Pro.jpg"
-  }
+  },
+  "variants": [
+   {
+    "name": "Standard",
+    "priceBDT": 335000,
+    "abs": "single",
+    "frontDisc": true,
+    "rearDisc": true,
+    "priceSource": "https://www.heromotocorp.com/en-bd/products/premium/xpulse-200-4v-price-in-bangladesh.html"
+   },
+   {
+    "name": "Pro (250 mm travel, 891 mm seat, 270 mm clearance)",
+    "priceBDT": 365000,
+    "abs": "single",
+    "frontDisc": true,
+    "rearDisc": true,
+    "priceSource": "https://www.heromotocorp.com/en-bd/products/premium/xpulse-200-4v-price-in-bangladesh.html"
+   }
+  ]
  },
  {
   "id": "hero-karizma-xmr-210",
@@ -4711,7 +4741,7 @@
   "category": "sport",
   "status": "on-sale",
   "priceBDT": 425000,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.heromotocorp.com/en-bd/products/premium/karizma-xmr-price-in-bangladesh.html",
   "distributor": "HMCL Niloy Bangladesh Ltd",
   "assembledInBD": false,
@@ -4875,9 +4905,9 @@
   "variant": "Fi",
   "category": "scooter",
   "status": "on-sale",
-  "priceBDT": 215000,
+  "priceBDT": 217000,
   "priceNote": "Xoom 110 ৳1,90,000; Maestro Edge 110 Xtec ৳1,77,000; Pleasure ৳1,65,000.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.heromotocorp.com/en-bd/products/scooter/xoom-125r-fi-price-in-bangladesh.html",
   "distributor": "HMCL Niloy Bangladesh Ltd",
   "assembledInBD": true,
@@ -5045,7 +5075,7 @@
   "status": "on-sale",
   "priceBDT": 111000,
   "priceNote": "Shine 100 DX (newer styling, digital meter) ৳1,17,000. Current refreshed model launched by BHL on 16 Nov 2025.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bdhonda.com/products/shine100",
   "distributor": "Bangladesh Honda Private Limited (BHL)",
   "assembledInBD": true,
@@ -5210,7 +5240,7 @@
   "category": "commuter",
   "status": "on-sale",
   "priceBDT": 125000,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bdhonda.com/products/dream110",
   "distributor": "Bangladesh Honda Private Limited (BHL)",
   "assembledInBD": true,
@@ -5365,7 +5395,7 @@
   "status": "on-sale",
   "priceBDT": 145000,
   "priceNote": "Drum variant also listed by BHL; disc CBS is the common pick.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bdhonda.com/products/livo",
   "distributor": "Bangladesh Honda Private Limited (BHL)",
   "assembledInBD": true,
@@ -5556,7 +5586,7 @@
   "status": "on-sale",
   "priceBDT": 167000,
   "priceNote": "Refreshed SP125 introduced Feb 2026; first BHL 125 with PGM-FI (BS-VI) since Nov 2023.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bdhonda.com/products/sp125",
   "distributor": "Bangladesh Honda Private Limited (BHL)",
   "assembledInBD": true,
@@ -5733,7 +5763,7 @@
   "status": "on-sale",
   "priceBDT": 225000,
   "priceNote": "Single-disc variant ৳1,99,000 (some dealers quote ৳1,97,000).",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bdhonda.com/products/sp160",
   "distributor": "Bangladesh Honda Private Limited (BHL)",
   "assembledInBD": true,
@@ -6111,7 +6141,7 @@
   "status": "on-sale",
   "priceBDT": 289000,
   "priceNote": "Grey colour ৳2,79,000; Oct 2026 'Dey Goal' offer ৳2,81,000 (৳8,000 cashback).",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bdhonda.com/products/hornet20",
   "distributor": "Bangladesh Honda Private Limited (BHL)",
   "assembledInBD": true,
@@ -6295,7 +6325,7 @@
   "status": "on-sale",
   "priceBDT": 315000,
   "priceNote": "Launched by BHL 20 Dec 2025; successor to the CB200X concept.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bdhonda.com/products/nx200",
   "distributor": "Bangladesh Honda Private Limited (BHL)",
   "engine": {
@@ -6467,7 +6497,7 @@
   "status": "on-sale",
   "priceBDT": 650000,
   "priceNote": "Indonesian-built CBR150R sold by BHL; price has climbed from ৳5,38,000 (2021 launch), and as a fully-faired imported sportbike it sits well above the 150-165cc sport median.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bdhonda.com/products/cbr150r",
   "distributor": "Bangladesh Honda Private Limited (BHL)",
   "assembledInBD": false,
@@ -6633,7 +6663,7 @@
   "category": "scooter",
   "status": "on-sale",
   "priceBDT": 157000,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bdhonda.com/products/dio",
   "distributor": "Bangladesh Honda Private Limited (BHL)",
   "engine": {
@@ -6810,7 +6840,7 @@
   "category": "commuter",
   "status": "on-sale",
   "priceBDT": 163500,
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-saluto-125-ubs",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": true,
@@ -6990,9 +7020,9 @@
   "model": "Fazer FI V2",
   "category": "street",
   "status": "on-sale",
-  "priceBDT": 274000,
+  "priceBDT": 259000,
   "priceNote": "Eid 2026 offer price ৳2,65,000.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-fazer-fi-v2",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": true,
@@ -7163,9 +7193,9 @@
   "model": "FZS FI V4",
   "category": "street",
   "status": "on-sale",
-  "priceBDT": 294500,
-  "priceNote": "Older FZS V3 ABS ~৳2,58,500-2,71,000 and FZS V2 ~৳2,29,000 still sold by ACI (May 2026 list).",
-  "priceAsOf": "2026-10",
+  "priceBDT": 294000,
+  "priceNote": "Hybrid adds a starter-generator assist for about 45-50 km/l real mileage (launch price ৳3,47,500). Older FZS V3 ABS ~৳2,58,500-2,71,000 and FZS V2 ~৳2,29,000 still sold by ACI (May 2026 list).",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-fzs-v4",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": true,
@@ -7279,7 +7309,10 @@
   "sources": [
    "https://www.bikebd.com/price/yamaha-fzs-v4",
    "https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/BJE-F819V-E2_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/BJE-F819V-E2_02.pdf",
+   "https://www.bikebd.com/price/yamaha-fz-s-fi-hybrid-2025",
+   "https://online91.thedailystar.net/business/news/aci-motors-launches-yamaha-hybrid-motorcycle-4083056",
+   "https://library.ymcapps.net/library/om/contents/pdf/10/BST-F819V-E1_02.pdf"
   ],
   "bn": {
    "tagline": "বাংলাদেশে 'কোন ১৫০cc কিনব?' — এই প্রশ্নের ডিফল্ট উত্তর।",
@@ -7303,7 +7336,7 @@
     "প্রথম ১৫০cc বাইক",
     "রিসেল ভ্যালু যাদের কাছে জরুরি"
    ],
-   "priceNote": "পুরনো FZS V3 ABS ~৳২,৫৮,৫০০-২,৭১,০০০ আর FZS V2 ~৳২,২৯,০০০ এখনও ACI বিক্রি করে (May ২০২৬ লিস্ট)।",
+   "priceNote": "Hybrid-এ স্টার্টার-জেনারেটর অ্যাসিস্ট, আসল মাইলেজ প্রায় ৪৫-৫০ কিমি/লি (লঞ্চ দাম ৳৩,৪৭,৫০০)। পুরনো FZS V3 ABS ~৳২,৫৮,৫০০-২,৭১,০০০ আর FZS V2 ~৳২,২৯,০০০ এখনও ACI বিক্রি করে (May ২০২৬ লিস্ট)।",
    "partNotes": [
     null,
     null,
@@ -7322,7 +7355,14 @@
    "fzs fi v4",
    "fz v4",
    "fz-s",
-   "এফজেডএস ভি৪"
+   "এফজেডএস ভি৪",
+   "এফজেড এস হাইব্রিড",
+   "এফজেডএস হাইব্রিড",
+   "fzs hybrid",
+   "fz s hybrid",
+   "fz hybrid",
+   "yamaha hybrid",
+   "fz-s hybrid"
   ],
   "usedPrice": {
    "y1": 275000,
@@ -7340,7 +7380,25 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_FZS.jpg"
-  }
+  },
+  "variants": [
+   {
+    "name": "V4",
+    "priceBDT": 294000,
+    "abs": "single",
+    "frontDisc": true,
+    "rearDisc": true,
+    "priceSource": "https://www.yamahabd.com/products/yamaha-fzs-v4"
+   },
+   {
+    "name": "Hybrid (starter-generator assist, better mileage)",
+    "priceBDT": 343500,
+    "abs": "single",
+    "frontDisc": true,
+    "rearDisc": true,
+    "priceSource": "https://www.yamahabd.com/products/yamaha-fzs-fi-hybrid"
+   }
+  ]
  },
  {
   "id": "yamaha-fzs-v2-dd",
@@ -7349,9 +7407,9 @@
   "variant": "FI Double Disc",
   "category": "street",
   "status": "on-sale",
-  "priceBDT": 234000,
+  "priceBDT": 233500,
   "priceNote": "LED edition (Black Metallic, Grey Metallic) ৳2,38,000.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-fzs-v2",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": true,
@@ -7508,178 +7566,14 @@
   ]
  },
  {
-  "id": "yamaha-fzs-fi-hybrid",
-  "brand": "Yamaha",
-  "model": "FZS FI Hybrid",
-  "category": "street",
-  "status": "on-sale",
-  "priceBDT": 347500,
-  "priceNote": "Launch price ৳3,49,500 (pre-booking offer ৳3,43,500); BD's first hybrid motorcycle.",
-  "priceAsOf": "2026-10",
-  "priceSource": "https://www.yamahabd.com/products/yamaha-fzs-fi-hybrid",
-  "distributor": "ACI Motors Ltd",
-  "engine": {
-   "cc": 149,
-   "cylinders": 1,
-   "stroke": 4,
-   "cooling": "air",
-   "valves": 2,
-   "fuel": "fi"
-  },
-  "powerPS": 12.4,
-  "powerRpm": 7250,
-  "torqueNm": 13.3,
-  "torqueRpm": 5500,
-  "gears": 5,
-  "topSpeedKmh": 115,
-  "mileageKmpl": [
-   45,
-   50
-  ],
-  "weightKg": 138,
-  "seatHeightMm": 790,
-  "groundClearanceMm": 165,
-  "fuelTankL": 13,
-  "brakes": {
-   "front": "disc",
-   "rear": "disc",
-   "abs": "single"
-  },
-  "tubeless": true,
-  "tyres": {
-   "front": "100/80-17",
-   "rear": "140/60-17"
-  },
-  "suspension": {
-   "front": "Telescopic fork",
-   "rear": "Monoshock"
-  },
-  "scores": {
-   "reliability": 8,
-   "mechanicFamiliarity": 6,
-   "partsAvailability": 7,
-   "resale": 7,
-   "comfort": 7,
-   "cityHandling": 8,
-   "highway": 6,
-   "pillion": 7,
-   "offroad": 4,
-   "performance": 5,
-   "beginnerFriendly": 9
-  },
-  "tagline": "An FZS that switches itself off at Dhaka signals.",
-  "feel": "Rides exactly like the FZS V4, but silent starts and stop-start make crawling through jams calmer; TFT with navigation is a real upgrade.",
-  "quirks": "Not a true hybrid: the motor-generator only assists starts/acceleration, so mileage gains are modest (a few kmpl in heavy traffic). ৳50k+ premium over the V4. Stop-start system and TFT are new to local mechanics.",
-  "braking": "Same single-channel ABS and dual discs as the FZS V4: safe and predictable.",
-  "mechanicNote": "Engine and chassis are standard FZ, but the SMG/stop-start electrics and TFT should only be touched by ACI service centres.",
-  "pros": [
-   "Stop-start saves fuel in jams",
-   "TFT with turn-by-turn navigation",
-   "FZ reliability",
-   "Silent starter"
-  ],
-  "cons": [
-   "Big premium over FZS V4",
-   "Hybrid electrics dealer-only",
-   "Same modest power"
-  ],
-  "bestFor": [
-   "Daily Dhaka commute in heavy traffic",
-   "Tech-minded commuters"
-  ],
-  "serviceIntervalKm": 3000,
-  "avgServiceCostBDT": 1700,
-  "engineOil": {
-   "grade": "10W-40",
-   "spec": "API SL, JASO MA",
-   "litres": 1,
-   "litresWithFilter": 1.1,
-   "source": "https://library.ymcapps.net/library/om/contents/pdf/10/BST-F819V-E1_02.pdf",
-   "market": "India"
-  },
-  "parts": [
-   {
-    "name": "Brake pads/shoes (front)",
-    "priceBDT": 700,
-    "availability": "everywhere"
-   },
-   {
-    "name": "Chain & sprocket set",
-    "priceBDT": 3200,
-    "availability": "everywhere"
-   },
-   {
-    "name": "Air filter",
-    "priceBDT": 650,
-    "availability": "everywhere"
-   },
-   {
-    "name": "Engine oil change",
-    "priceBDT": 1400,
-    "availability": "everywhere"
-   },
-   {
-    "name": "Clutch plate set",
-    "priceBDT": 2600,
-    "availability": "common"
-   }
-  ],
-  "sources": [
-   "https://www.bikebd.com/price/yamaha-fz-s-fi-hybrid-2025",
-   "https://online91.thedailystar.net/business/news/aci-motors-launches-yamaha-hybrid-motorcycle-4083056",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/BST-F819V-E1_02.pdf"
-  ],
-  "bn": {
-   "tagline": "ঢাকার সিগন্যালে নিজে থেকেই বন্ধ হয়ে যায় এমন একটা FZS।",
-   "feel": "চালাতে হুবহু FZS V4-এর মতো, তবে সাইলেন্ট স্টার্ট আর স্টপ-স্টার্টের কারণে জ্যামে আস্তে আস্তে চলাটা অনেক আরামের; নেভিগেশনসহ TFT সত্যিই একটা বড় আপগ্রেড।",
-   "quirks": "আসল হাইব্রিড না: মোটর-জেনারেটর শুধু স্টার্ট আর এক্সেলারেশনে হেল্প করে, তাই মাইলেজ খুব বেশি বাড়ে না (ভারী জ্যামে কয়েক kmpl)। V4-এর চেয়ে ৳50k+ বেশি দাম। স্টপ-স্টার্ট সিস্টেম আর TFT লোকাল মেকানিকদের কাছে একদম নতুন জিনিস।",
-   "braking": "FZS V4-এর মতোই সিঙ্গেল-চ্যানেল ABS আর ডুয়াল ডিস্ক: সেফ, আর ব্রেক কেমন ধরবে আগে থেকেই বোঝা যায়।",
-   "mechanicNote": "ইঞ্জিন আর চেসিস নরমাল FZ-এর, কিন্তু SMG/স্টপ-স্টার্টের ইলেকট্রিক্যাল আর TFT-তে শুধু ACI সার্ভিস সেন্টারেই হাত দেওয়ানো উচিত।",
-   "pros": [
-    "জ্যামে স্টপ-স্টার্ট তেল বাঁচায়",
-    "টার্ন-বাই-টার্ন নেভিগেশনসহ TFT",
-    "FZ-এর রিলায়েবিলিটি",
-    "সাইলেন্ট স্টার্টার"
-   ],
-   "cons": [
-    "FZS V4-এর চেয়ে অনেক বেশি দাম",
-    "হাইব্রিড ইলেকট্রিক্যাল শুধু ডিলারে",
-    "পাওয়ার আগের মতোই সাধারণ"
-   ],
-   "bestFor": [
-    "ঢাকার ভারী জ্যামে ডেইলি যাতায়াত",
-    "টেক পছন্দ করা কমিউটার"
-   ],
-   "priceNote": "লঞ্চ প্রাইস ৳৩,৪৯,৫০০ (প্রি-বুকিং অফারে ৳৩,৪৩,৫০০); বাংলাদেশের প্রথম হাইব্রিড মোটরসাইকেল।",
-   "partNotes": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "aliases": [
-   "ইয়ামাহা",
-   "এফজেড এস হাইব্রিড",
-   "এফজেডএস হাইব্রিড",
-   "fzs hybrid",
-   "fz s hybrid",
-   "fz hybrid",
-   "yamaha hybrid",
-   "fz-s hybrid"
-  ],
-  "outlierNote": "BD's first hybrid 150cc, priced above the conventional FZS V4 and Gixxer that set the street median; launch price ৳3,49,500, BikeBD now lists ৳3,44,500."
- },
- {
   "id": "yamaha-fz-x",
   "brand": "Yamaha",
   "model": "FZ-X",
   "category": "street",
   "status": "on-sale",
-  "priceBDT": 293500,
+  "priceBDT": 297500,
   "priceNote": "Matte Copper edition ৳3,01,500; Matt Titan offer ৳2,95,000 (May 2026).",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-fz-x",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": true,
@@ -7851,9 +7745,9 @@
   "model": "FZ25",
   "category": "street",
   "status": "on-sale",
-  "priceBDT": 390000,
+  "priceBDT": 385000,
   "priceNote": "A 250cc bike (ACI-imported) listed in a street category dominated by 125-160cc bikes, so it sits far above the median; prices vary by dealer stock and offers.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-fz-25",
   "distributor": "ACI Motors Ltd",
   "engine": {
@@ -8018,7 +7912,7 @@
   "status": "on-sale",
   "priceBDT": 605000,
   "priceNote": "Imported 155cc fully-faired sportbike with VVA, quick-shifter and traction control, priced far above the sport median. Yamaha BD (Oct 2026): Metallic Red ৳6,05,000, Racing Blue ৳6,10,000, Intensity White ৳6,60,000; R15M ৳6,25,000. The ৳6,78,000 'BS7' figure on the same site is for the R15M.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-r15-v4",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": false,
@@ -8198,9 +8092,9 @@
   "variant": "Indian Dual ABS",
   "category": "sport",
   "status": "on-sale",
-  "priceBDT": 525000,
+  "priceBDT": 519000,
   "priceNote": "Dark Knight ৳5,25,000; Racing Blue ~৳5,21,000 (May 2026). Indonesian V3 (USD fork) listed ~৳5,50,000.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-r15-v3",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": false,
@@ -8382,7 +8276,7 @@
   "status": "on-sale",
   "priceBDT": 535000,
   "priceNote": "Imported 155cc VVA naked bike from ACI, priced well above the naked median; older MT-15 (V1) stock still listed at ৳4,60,000.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-mt-15-v2",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": false,
@@ -8562,9 +8456,9 @@
   "model": "XSR155",
   "category": "classic",
   "status": "on-sale",
-  "priceBDT": 545000,
+  "priceBDT": 594000,
   "priceNote": "Launched by ACI on 20 March at an unchanged price; imported neo-retro 155cc priced like the R15 platform it shares, far above the used-heavy classic median.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bikebd.com/price/yamaha-xsr-155-price-in-bangladesh",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": false,
@@ -8735,7 +8629,7 @@
   "status": "on-sale",
   "priceBDT": 270000,
   "priceNote": "Yamaha BD lists the Ray ZR 125 FI at ৳2,70,000 (Oct 2026). The ৳2,25,000 Ray ZR Street Rally is the 113cc model, not a 125 variant.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-ray-zr-125",
   "distributor": "ACI Motors Ltd",
   "engine": {
@@ -8904,7 +8798,7 @@
   "status": "on-sale",
   "priceBDT": 525000,
   "priceNote": "Launched Nov 2023 at ৳5,30,000; a 155cc maxi-scooter with ABS and VVA priced far above the common 110-125cc scooters.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.yamahabd.com/products/yamaha-aerox-155",
   "distributor": "ACI Motors Ltd",
   "assembledInBD": false,
@@ -9075,7 +8969,7 @@
   "category": "commuter",
   "status": "on-sale",
   "priceBDT": 121950,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.suzuki.com.bd/bikes",
   "distributor": "Rancon Motorbikes Ltd",
   "assembledInBD": true,
@@ -9226,7 +9120,7 @@
   "status": "on-sale",
   "priceBDT": 141950,
   "priceNote": "Launched July 2020 at ৳1,34,950.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.suzuki.com.bd/bikes",
   "distributor": "Rancon Motorbikes Ltd",
   "assembledInBD": true,
@@ -9391,7 +9285,7 @@
   "status": "on-sale",
   "priceBDT": 199950,
   "priceNote": "Suzuki BD lists ৳1,99,950, marked down from ৳2,05,950 (Oct 2026); Gixxer Classic Matt ৳2,05,950.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.suzuki.com.bd/bikes",
   "distributor": "Rancon Motorbikes Ltd",
   "assembledInBD": true,
@@ -9582,168 +9476,9 @@
   ]
  },
  {
-  "id": "suzuki-gixxer-carb-dd",
-  "brand": "Suzuki",
-  "model": "Gixxer Carb",
-  "variant": "Carburettor, Double Disc",
-  "category": "street",
-  "status": "on-sale",
-  "priceBDT": 237950,
-  "priceNote": "Gixxer FI Disc ৳2,51,950; FI ABS ৳2,82,950.",
-  "priceAsOf": "2026-11",
-  "priceSource": "https://www.suzuki.com.bd/bikes",
-  "distributor": "Rancon Motorbikes Ltd",
-  "assembledInBD": true,
-  "engine": {
-   "cc": 155,
-   "cylinders": 1,
-   "stroke": 4,
-   "cooling": "air",
-   "valves": 2,
-   "fuel": "carb"
-  },
-  "powerPS": 14.8,
-  "powerRpm": 8000,
-  "torqueNm": 13.8,
-  "torqueRpm": 6000,
-  "gears": 5,
-  "mileageKmpl": [
-   38,
-   45
-  ],
-  "weightKg": 141,
-  "seatHeightMm": 795,
-  "fuelTankL": 12,
-  "brakes": {
-   "front": "disc",
-   "rear": "disc",
-   "abs": "none"
-  },
-  "tubeless": true,
-  "tyres": {
-   "front": "100/80-17",
-   "rear": "140/60-17"
-  },
-  "suspension": {
-   "front": "Telescopic fork",
-   "rear": "Monoshock"
-  },
-  "scores": {
-   "reliability": 8,
-   "mechanicFamiliarity": 9,
-   "partsAvailability": 8,
-   "resale": 7,
-   "comfort": 7,
-   "cityHandling": 8,
-   "highway": 6,
-   "pillion": 7,
-   "offroad": 4,
-   "performance": 6,
-   "beginnerFriendly": 8
-  },
-  "tagline": "The current Gixxer body and twin discs, with a simple carburettor instead of FI and ABS.",
-  "feel": "Eager, rev-happy 155cc engine with light steering; feels the same as the FI Gixxer in town.",
-  "quirks": "No ABS. Carburettor needs occasional tuning and starts less crisply on cold mornings than the FI model. Same rattle and pillion-seat complaints as the FI Gixxer.",
-  "braking": "Discs front and rear with no ABS: good bite, but brake with care in the wet.",
-  "mechanicNote": "Carb Gixxer is easy for any local mechanic; no dealer diagnostics needed.",
-  "pros": [
-   "Cheapest new-shape Gixxer",
-   "Punchy engine",
-   "Twin discs",
-   "Simple to service"
-  ],
-  "cons": [
-   "No ABS",
-   "Carb tuning drift",
-   "Firm pillion seat"
-  ],
-  "bestFor": [
-   "Daily Dhaka commute",
-   "First 150cc bike",
-   "Value-minded buyers"
-  ],
-  "serviceIntervalKm": 3000,
-  "avgServiceCostBDT": 1400,
-  "parts": [
-   {
-    "name": "Brake pads/shoes (front)",
-    "priceBDT": 700,
-    "availability": "everywhere"
-   },
-   {
-    "name": "Chain & sprocket set",
-    "priceBDT": 3200,
-    "availability": "everywhere"
-   },
-   {
-    "name": "Air filter",
-    "priceBDT": 650,
-    "availability": "everywhere"
-   },
-   {
-    "name": "Engine oil change",
-    "priceBDT": 1400,
-    "availability": "everywhere"
-   },
-   {
-    "name": "Clutch plate set",
-    "priceBDT": 2600,
-    "availability": "everywhere"
-   }
-  ],
-  "sources": [
-   "https://www.suzuki.com.bd/",
-   "https://suzuki.com.bd/product/gixxer",
-   "https://www.bikebd.com/price/suzuki-gixxer-carb-disc"
-  ],
-  "bn": {
-   "tagline": "এখনকার Gixxer বডি আর দুই চাকায় ডিস্ক, তবে FI আর ABS-এর বদলে সাধারণ কার্বুরেটর।",
-   "feel": "তেজি, রেভ করতে ভালোবাসে এমন ১৫৫cc ইঞ্জিন আর হালকা স্টিয়ারিং; শহরে FI Gixxer-এর মতোই লাগে।",
-   "quirks": "ABS নেই। কার্বুরেটর মাঝে মাঝে টিউন করতে হয়, শীতের সকালে FI মডেলের মতো এক চাপে স্টার্ট হয় না। FI Gixxer-এর মতোই খটখট শব্দ আর শক্ত পিলিয়ন সিটের অভিযোগ।",
-   "braking": "ABS ছাড়া সামনে-পেছনে ডিস্ক: ভালো ধরে, তবে বৃষ্টিতে সাবধানে ব্রেক করুন।",
-   "mechanicNote": "কার্ব Gixxer যেকোনো লোকাল মেকানিক সহজে সারাতে পারে; ডিলারের ডায়াগনস্টিক লাগে না।",
-   "pros": [
-    "নতুন শেপের সবচেয়ে সস্তা Gixxer",
-    "পাঞ্চি ইঞ্জিন",
-    "দুই চাকায় ডিস্ক",
-    "সার্ভিস করা সহজ"
-   ],
-   "cons": [
-    "ABS নেই",
-    "কার্বুরেটর টিউনিং নড়ে যায়",
-    "পিলিয়ন সিট শক্ত"
-   ],
-   "bestFor": [
-    "ঢাকায় ডেইলি যাতায়াত",
-    "প্রথম ১৫০cc বাইক",
-    "দামের হিসাব করে কেনেন যারা"
-   ],
-   "priceNote": "Gixxer FI Disc ৳2,51,950; FI ABS ৳2,82,950।",
-   "partNotes": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "aliases": [
-   "জিক্সার কার্ব",
-   "জিক্সার ডাবল ডিস্ক",
-   "gixxer carb",
-   "gixxer dd",
-   "gixxer double disc",
-   "gixer",
-   "gixar",
-   "jixer",
-   "zikser",
-   "জিকসার"
-  ]
- },
- {
   "id": "suzuki-gixxer-fi-abs",
   "brand": "Suzuki",
-  "model": "Gixxer FI ABS",
+  "model": "Gixxer",
   "variant": "FI ABS",
   "category": "street",
   "status": "on-sale",
@@ -9856,7 +9591,8 @@
    "https://suzuki.com.bd/product/gixxer",
    "https://www.bikebd.com/price/suzuki-gixxer-abs-price-in-bangladesh",
    "https://www.bikebd.com/price/suzuki-gixxer-fi-disc",
-   "https://www.suzuki.com.bd/"
+   "https://www.suzuki.com.bd/",
+   "https://www.bikebd.com/price/suzuki-gixxer-carb-disc"
   ],
   "bn": {
    "tagline": "FZS-এর প্রতিদ্বন্দ্বী, লুক আরও শার্প আর ইঞ্জিন আরও চটপটে।",
@@ -9902,7 +9638,12 @@
    "jixer",
    "zikser",
    "জিকসার",
-   "gixer fi"
+   "gixer fi",
+   "জিক্সার কার্ব",
+   "জিক্সার ডাবল ডিস্ক",
+   "gixxer carb",
+   "gixxer dd",
+   "gixxer double disc"
   ],
   "usedPrice": {
    "y1": 250000,
@@ -9955,7 +9696,7 @@
   "status": "on-sale",
   "priceBDT": 332950,
   "priceNote": "Gixxer SF FI Disc (no ABS) ৳3,19,950.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.suzuki.com.bd/bikes",
   "distributor": "Rancon Motorbikes Ltd",
   "assembledInBD": true,
@@ -10137,7 +9878,7 @@
   "category": "street",
   "status": "on-sale",
   "priceBDT": 379950,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.suzuki.com.bd/bikes",
   "distributor": "Rancon Motorbikes Ltd",
   "engine": {
@@ -10312,7 +10053,7 @@
   "status": "on-sale",
   "priceBDT": 429950,
   "priceNote": "Special Edition also ৳4,29,950 per BikeBD.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.suzuki.com.bd/bikes",
   "distributor": "Rancon Motorbikes Ltd",
   "engine": {
@@ -10490,9 +10231,9 @@
   "category": "adventure",
   "status": "on-sale",
   "availability": "unconfirmed",
-  "priceBDT": 449950,
+  "priceBDT": 429950,
   "priceNote": "BikeBD lists ৳4,49,950. Not on suzuki.com.bd's model list (Oct 2026).",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.bikebd.com/price/suzuki-v-strom-sx",
   "dataNote": "The site owner reported a ৳4,50,000 regular price at dealers (Oct 2026). Availability: Not on suzuki.com.bd/bikes (10 models, Oct 2026); BikeBD still lists it. Ask the distributor or a showroom, then drop \"availability\" or set status.",
   "distributor": "Rancon Motorbikes Ltd",
@@ -10678,7 +10419,7 @@
   "category": "sport",
   "status": "on-sale",
   "priceBDT": 529950,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.suzuki.com.bd/bikes",
   "distributor": "Rancon Motorbikes Ltd",
   "assembledInBD": false,
@@ -10850,7 +10591,7 @@
   "category": "scooter",
   "status": "on-sale",
   "priceBDT": 214950,
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.suzuki.com.bd/bikes",
   "distributor": "Rancon Motorbikes Ltd",
   "assembledInBD": true,
@@ -11408,7 +11149,7 @@
   "status": "on-sale",
   "priceBDT": 417500,
   "priceNote": "Single listed variant in BD; launched at ~৳4.1 lakh in Oct 2024.",
-  "priceAsOf": "2026-11",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/bullet-350/",
   "distributor": "IFAD Motors Ltd",
   "assembledInBD": true,
@@ -11993,9 +11734,9 @@
   "category": "sport",
   "status": "on-sale",
   "availability": "unconfirmed",
-  "priceBDT": 443000,
+  "priceBDT": 370000,
   "priceNote": "Regular price ৳4,43,000, offer ৳3,70,000 (BikeBD, Oct 2026). KTM India discontinued the RC 125 in 2025; BD availability depends on remaining Runner stock.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://bikebd.com/price/ktm-rc-125-2022",
   "dataNote": "Availability: KTM India discontinued the RC 125 in 2025; Runner stock in BD not confirmed. Ask the distributor or a showroom, then drop \"availability\" or set status.",
   "distributor": "Runner Automobiles Ltd",
@@ -12950,9 +12691,9 @@
   "model": "Demon GR165RR",
   "category": "sport",
   "status": "on-sale",
-  "priceBDT": 370000,
+  "priceBDT": 359999,
   "priceNote": "Da Corsa edition listed at ৳3,59,999 on bikebd's brand page.",
-  "priceAsOf": "2026-10",
+  "priceAsOf": "2026-12",
   "priceSource": "https://bikebd.com/price/gpx-demon-gr165rr",
   "distributor": "Speedoz Ltd (GPX Racing Bangladesh)",
   "assembledInBD": true,
@@ -17218,175 +16959,6 @@
    }
   ],
   "dataNote": "Engine size: BikeBD lists 100cc and 106cc; a Bikroy ad says 105cc."
- },
- {
-  "id": "hero-xpulse-200-4v-pro",
-  "brand": "Hero",
-  "model": "XPulse 200 4V Pro",
-  "category": "adventure",
-  "status": "on-sale",
-  "priceBDT": 365000,
-  "priceNote": "Official launch price ৳3,65,000 (standard XPulse 200 4V is ৳3,35,000); two years of free registration included. Pro adds ৳30,000 for taller, longer-travel off-road hardware.",
-  "priceAsOf": "2026-11",
-  "priceSource": "https://www.heromotocorp.com/en-bd/products/premium/xpulse-200-4v-price-in-bangladesh.html",
-  "distributor": "HMCL Niloy Bangladesh Ltd",
-  "assembledInBD": true,
-  "engine": {
-   "cc": 199.6,
-   "cylinders": 1,
-   "stroke": 4,
-   "cooling": "oil",
-   "valves": 4,
-   "fuel": "fi"
-  },
-  "powerPS": 18.9,
-  "powerRpm": 8500,
-  "torqueNm": 17.35,
-  "torqueRpm": 6500,
-  "gears": 5,
-  "topSpeedKmh": 115,
-  "mileageKmpl": [
-   32,
-   38
-  ],
-  "weightKg": 161,
-  "seatHeightMm": 891,
-  "groundClearanceMm": 270,
-  "fuelTankL": 13,
-  "brakes": {
-   "front": "disc",
-   "rear": "disc",
-   "abs": "single"
-  },
-  "tubeless": false,
-  "tyres": {
-   "front": "90/90-21",
-   "rear": "120/80-18"
-  },
-  "suspension": {
-   "front": "37mm telescopic, adjustable compression/rebound (250mm travel)",
-   "rear": "Monoshock, 10-step preload (220mm travel)"
-  },
-  "scores": {
-   "reliability": 7,
-   "mechanicFamiliarity": 5,
-   "partsAvailability": 6,
-   "resale": 7,
-   "comfort": 7,
-   "cityHandling": 4,
-   "highway": 6,
-   "pillion": 5,
-   "offroad": 10,
-   "performance": 6,
-   "beginnerFriendly": 3
-  },
-  "tagline": "The XPulse with the dial turned to off-road: taller, longer-legged, harder to mount.",
-  "feel": "Same 200cc oil-cooled engine as the standard XPulse, but the 250mm adjustable fork, 270mm ground clearance and handlebar risers make it a proper trail tool. The 891mm seat is a stretch for most riders and it is a handful in Dhaka traffic.",
-  "quirks": "Seat height 891mm means many riders cannot flat-foot at a stop; ~2kg heavier than the standard XPulse; tube-type tyres; same buzz above 90 km/h as the standard bike; dealer-only parts can be slow.",
-  "braking": "Single-channel ABS with Road, Off-Road and Rally modes; the off-road modes release the rear wheel for trail riding.",
-  "mechanicNote": "Serviced at HMCL Niloy centres; the adjustable long-travel suspension and FI parts are dealer territory, while oil, chain and pads are easy at any local garage.",
-  "pros": [
-   "Longest suspension travel in the Hero BD range",
-   "270mm ground clearance",
-   "Adjustable fork and monoshock",
-   "Handlebar risers and off-road gear lever"
-  ],
-  "cons": [
-   "891mm seat is very tall",
-   "Costs ৳30,000 more than the standard XPulse",
-   "Heavy and awkward in city traffic",
-   "Tube-type tyres"
-  ],
-  "bestFor": [
-   "Serious off-road and trail riding",
-   "Tall riders",
-   "Bandarban/Sylhet hill touring"
-  ],
-  "serviceIntervalKm": 3000,
-  "avgServiceCostBDT": 2200,
-  "engineOil": {
-   "grade": "10W-30",
-   "spec": "API SL, JASO MA2",
-   "litres": 1.2,
-   "source": "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xpulse_200_4V_OM.pdf",
-   "market": "BD"
-  },
-  "parts": [
-   {
-    "name": "Brake pads/shoes (front)",
-    "priceBDT": 750,
-    "availability": "common"
-   },
-   {
-    "name": "Chain & sprocket set",
-    "priceBDT": 3000,
-    "availability": "common"
-   },
-   {
-    "name": "Air filter",
-    "priceBDT": 650,
-    "availability": "dealer-only"
-   },
-   {
-    "name": "Engine oil change",
-    "priceBDT": 1200,
-    "availability": "everywhere"
-   },
-   {
-    "name": "Clutch plate set",
-    "priceBDT": 1800,
-    "availability": "dealer-only"
-   }
-  ],
-  "sources": [
-   "https://www.bikebd.com/price/hero-xpulse-200-4v-pro",
-   "https://bikebd.com/price/hero-xpulse-200-4v-pro/specifications",
-   "https://www.bikebd.com/blog/hero-xpulse-200-4v-and-xpulse-200-4v-pro-officially-launched-in-bangladesh",
-   "https://observerbd.com/news/589485",
-   "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xpulse_200_4V_OM.pdf"
-  ],
-  "bn": {
-   "tagline": "অফ-রোডের দিকে ঘুরিয়ে দেওয়া XPulse: আরও উঁচু, আরও লম্বা সাসপেনশন, চড়াও কঠিন।",
-   "feel": "স্ট্যান্ডার্ড XPulse-এর মতোই ২০০cc অয়েল-কুলড ইঞ্জিন, কিন্তু ২৫০mm অ্যাডজাস্টেবল ফর্ক, ২৭০mm গ্রাউন্ড ক্লিয়ারেন্স আর হ্যান্ডেলবার রাইজার একে আসল ট্রেইল বাইক বানিয়েছে। ৮৯১mm সিট বেশিরভাগ রাইডারের জন্য উঁচু, ঢাকার জ্যামে সামলানো কষ্টকর।",
-   "quirks": "৮৯১mm সিটের কারণে অনেকেই থামলে পা পুরো মাটিতে রাখতে পারেন না; স্ট্যান্ডার্ড XPulse-এর চেয়ে প্রায় ২kg ভারী; টিউব-টাইপ টায়ার; ৯০ km/h-এর ওপরে স্ট্যান্ডার্ডের মতোই ভাইব্রেশন; ডিলার-অনলি পার্টস আসতে দেরি হতে পারে।",
-   "braking": "সিঙ্গেল-চ্যানেল ABS, রোড, অফ-রোড ও র‍্যালি মোডসহ; অফ-রোড মোডে পেছনের চাকা ছেড়ে দেয়।",
-   "mechanicNote": "HMCL Niloy সেন্টারে সার্ভিস হয়; অ্যাডজাস্টেবল লং-ট্রাভেল সাসপেনশন ও FI পার্টস ডিলারের কাজ, তবে তেল, চেইন আর প্যাড যেকোনো লোকাল গ্যারেজে সহজে হয়।",
-   "pros": [
-    "Hero BD রেঞ্জে সবচেয়ে লম্বা সাসপেনশন ট্রাভেল",
-    "২৭০mm গ্রাউন্ড ক্লিয়ারেন্স",
-    "অ্যাডজাস্টেবল ফর্ক ও মনোশক",
-    "হ্যান্ডেলবার রাইজার ও অফ-রোড গিয়ার লিভার"
-   ],
-   "cons": [
-    "৮৯১mm সিট অনেক উঁচু",
-    "স্ট্যান্ডার্ড XPulse-এর চেয়ে ৳৩০,০০০ বেশি",
-    "ভারী, শহরের জ্যামে অস্বস্তিকর",
-    "টিউব-টাইপ টায়ার"
-   ],
-   "bestFor": [
-    "সিরিয়াস অফ-রোড ও ট্রেইল রাইডিং",
-    "লম্বা রাইডার",
-    "বান্দরবান/সিলেটের পাহাড়ি ট্যুর"
-   ],
-   "priceNote": "অফিসিয়াল লঞ্চ প্রাইস ৳৩,৬৫,০০০ (স্ট্যান্ডার্ড XPulse 200 4V ৳৩,৩৫,০০০); সঙ্গে দুই বছরের ফ্রি রেজিস্ট্রেশন। উঁচু, লম্বা-ট্রাভেল অফ-রোড হার্ডওয়্যারের জন্য Pro-তে ৳৩০,০০০ বেশি।",
-   "partNotes": [
-    null,
-    null,
-    null,
-    null,
-    null
-   ]
-  },
-  "aliases": [
-   "এক্সপালস প্রো",
-   "এক্সপালস 200 প্রো",
-   "হিরো এক্সপালস প্রো",
-   "xpulse pro",
-   "x pulse pro",
-   "xpulse 200 pro",
-   "xpulse 200 4v pro",
-   "expulse pro"
-  ]
  },
  {
   "id": "yamaha-crux",

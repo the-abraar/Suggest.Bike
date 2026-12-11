@@ -22,7 +22,13 @@ const derive = (b) => {
   return { ...b, mileageKmpl, fuelTankL: Math.round((avgRange / ((mileageKmpl[0] + mileageKmpl[1]) / 2)) * 100) / 100 };
 };
 // dataNote holds editorial and owner notes: dropped here so no page, payload or public JSON ever carries it.
-const bikes = JSON.parse(readFileSync(new URL("src/data/bikes.json", root))).map(({ dataNote, ...b }) => derive(b));
+// priceRange: lowest and highest ex-showroom price across the headline and its variants, for "৳X – ৳Y" on cards and pages.
+const withRange = (b) => {
+  const ps = [b.priceBDT, ...(b.variants ?? []).map((v) => v.priceBDT)];
+  const lo = Math.min(...ps), hi = Math.max(...ps);
+  return b.status === "on-sale" && lo !== hi ? { ...b, priceRange: [lo, hi] } : b;
+};
+const bikes = JSON.parse(readFileSync(new URL("src/data/bikes.json", root))).map(({ dataNote, ...b }) => withRange(derive(b)));
 
 const index = bikes.map((b) => {
   const { feel, quirks, braking, mechanicNote, pros, cons, bestFor, sources, priceNote, priceSource, tyres, suspension, bn, parts, variants, outlierNote, engineOil, ...rest } = b;

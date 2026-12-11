@@ -88,7 +88,14 @@ export function bikeTitle(b: Pick<Bike, "brand" | "model" | "status">, lang: "en
  * /bikes/<id>/ URLs stay as static pages that send readers on to the bike list, never a 404 (tests/seo.test.ts
  * fails if a bike leaves bikes.json without an entry here).
  */
-export const RETIRED_BIKES: readonly string[] = ["honda-cbx-600p", "honda-cbx-750", "honda-cd70", "roadmaster-cd200"];
+/** Trim listings folded into one bike page with its options (12 Dec 2026): old id -> the bike that now lists it as a variant. */
+export const MERGED_BIKES: Readonly<Record<string, string>> = {
+  "suzuki-gixxer-carb-dd": "suzuki-gixxer-fi-abs",
+  "yamaha-fzs-fi-hybrid": "yamaha-fzs-fi-v4",
+  "hero-xpulse-200-4v-pro": "hero-xpulse-200-4v",
+};
+
+export const RETIRED_BIKES: readonly string[] = ["honda-cbx-600p", "honda-cbx-750", "honda-cd70", "roadmaster-cd200", ...Object.keys(MERGED_BIKES)];
 
 export const retiredMetadata = (id: string, lang: "en" | "bn"): Metadata => ({
   title: lang === "bn" ? "এই বাইকটি আর তালিকায় নেই" : "This bike is no longer listed",

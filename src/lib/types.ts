@@ -25,6 +25,7 @@ export interface Bike {
   availability?: "unconfirmed"; // on sale per the data, but missing from the distributor's BD list or with unproven stock; pages say so
   priceBDT: number;         // current official ex-showroom price in BD (Taka). For used-only: typical used market price for decent condition.
   priceNote?: string;       // e.g. "Single-channel ABS variant ৳2,99,000"
+  priceRange?: [number, number]; // derived by build-data (never in bikes.json): min and max of priceBDT and variants, only when they differ
   outlierNote?: string;     // why the price is >40% from its category median (checked against a second source); validate gate
   priceAsOf: string;       // "2026-09" — month of the source you found
   priceSource: string;      // URL where you saw the price (official site, bikebd.com, bikevaly.com etc.). Never invent.

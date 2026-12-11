@@ -161,7 +161,7 @@ export function BikeCard({ bike, footer, badge }: { bike: BikeLite; footer?: Rea
                 t("price.usedAsking")
               ) : (
                 <>
-                  {t("price.onRoad")} · <span className="whitespace-nowrap">{`${t("price.exShowroom")} ${formatLakh(bike.priceBDT, lang)}`}</span>
+                  {t("price.onRoad")} · <span className="whitespace-nowrap">{`${t("price.exShowroom")} ${bike.priceRange ? `${formatLakh(bike.priceRange[0], lang)}–${formatLakh(bike.priceRange[1], lang)}` : formatLakh(bike.priceBDT, lang)}`}</span>
                 </>
               )}
             </p>

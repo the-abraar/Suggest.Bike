@@ -9,3 +9,5 @@ public/data/bikes
 tools/qa/shots
 tools/qa/node_modules
 .claude/worktrees/
+tools/review
+docs/bike-review.html
