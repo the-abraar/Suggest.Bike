@@ -23,8 +23,8 @@ try {
 }
 
 const cssDir = join(OUT, "_next/static/chunks");
-const css = readdirSync(cssDir).find((f) => f.endsWith(".css") && readFileSync(join(cssDir, f), "utf8").includes("Hind Siliguri"));
-if (!css) throw new Error("bn-og: no built CSS with the Hind Siliguri @font-face; run npm run build first");
+const css = readdirSync(cssDir).find((f) => f.endsWith(".css") && readFileSync(join(cssDir, f), "utf8").includes("Noto Sans Bengali"));
+if (!css) throw new Error("bn-og: no built CSS with the Noto Sans Bengali @font-face; run npm run build first");
 const template = readFileSync(new URL("bn-og.html", import.meta.url), "utf8").replace("CSS_HREF", `/_next/static/chunks/${css}`);
 
 const A = art as Record<string, string>;

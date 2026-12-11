@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Hind_Siliguri } from "next/font/google";
+import { Geist, Geist_Mono, Noto_Sans_Bengali } from "next/font/google";
 import "./globals.css";
 import { L, LangProvider } from "@/lib/i18n";
 import { StoreProvider } from "@/lib/store";
@@ -13,7 +13,7 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist", display: "sw
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap", preload: false }); // no font-mono text today; skip the preload
 // Two weights (medium falls back to 400, bold to 600), not preloaded: English pages never use it (৳ comes from the system
 // Bengali font, see --font-sans in globals.css). /bn/ fetches it on first paint; a /bn/-only preload measured no LCP gain.
-const bangla = Hind_Siliguri({ subsets: ["bengali"], weight: ["400", "600"], variable: "--font-bangla", display: "swap", preload: false });
+const bangla = Noto_Sans_Bengali({ subsets: ["bengali"], weight: ["400", "600"], variable: "--font-bangla", display: "swap", preload: false });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
