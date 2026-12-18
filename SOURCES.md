@@ -17,8 +17,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 | heromotocorp.com | 26 |
 | suzuki.com.bd | 24 |
 | yamahabd.com | 20 |
+| royalenfield.com | 20 |
 | library.ymcapps.net | 13 |
-| royalenfield.com | 12 |
 | motorcyclevalley.com | 11 |
 | waltonbd.com | 9 |
 | motorcyclebd.com | 8 |
@@ -396,6 +396,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bikebd.com/brand/royal-enfield
   - https://en.ittefaq.com.bd/9332/bangladesh-welcomes-royal-enfield
   - https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-hunter-350_bsvi-english-2026.pdf
+  - https://www.royalenfield.com/content/dam/royal-enfield/hunter-350/owners-manual/hunter-350-dual-channel.pdf
+  - Maintenance (manual, IN, checked 2026-12): Royal Enfield Hunter 350 Dual Channel Owner’s Manual (BS VI, India) — https://www.royalenfield.com/content/dam/royal-enfield/hunter-350/owners-manual/hunter-350-dual-channel.pdf
   - Used asking prices (2026-10): ~1 yr ৳3,40,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/royal-enfield-hunter-350
   - Photo: Pintu dasaundhi, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hunter_350_side_view_India_Model.png
 - **Classic 350** — ৳4,47,700 as of 2026-10
@@ -404,6 +406,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bikebd.com/price/royal-enfield-classic-350-halcon-greenblack
   - https://en.ittefaq.com.bd/9332/bangladesh-welcomes-royal-enfield
   - https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-classic-350-BSVI-english.pdf
+  - https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-classic-350-dual-channel-abs-owners-manual-bangladesh.pdf
+  - Maintenance (manual, BD, checked 2026-12): Royal Enfield All New Classic 350/Signals 350 Dual Channel ABS Owner’s Manual (Bangladesh) — https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-classic-350-dual-channel-abs-owners-manual-bangladesh.pdf
   - Used asking prices (2026-10): ~1 yr ৳3,75,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/royal-enfield-classic-350
   - Photo: Billyinthedarbies, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022Classic350.jpg
 - **Bullet 350** — ৳4,17,500 as of 2026-12
@@ -412,6 +416,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bikebd.com/brand/royal-enfield
   - https://en.ittefaq.com.bd/9332/bangladesh-welcomes-royal-enfield
   - https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-bullet-350-dual-channel-owners-manual-india.pdf
+  - https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-bullet-350-owners-manual.pdf
+  - Maintenance (manual, Global, checked 2026-12): Royal Enfield Bullet 350 Owner’s Manual, Rest of the World (RAM00767/A, 8 Mar 2024) — https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-bullet-350-owners-manual.pdf
   - Used asking prices (2026-10): ~1 yr ৳4,10,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/royal-enfield-bullet-350
   - Photo: kishjar? from Moscow, Russia (Flickr), CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Royal_Enfield_Bullet_350_(54832566003).jpg
 - **Meteor 350** — ৳4,76,000 as of 2026-10
@@ -420,6 +426,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bikebd.com/price/royal-enfield-meteor-350
   - https://en.ittefaq.com.bd/9332/bangladesh-welcomes-royal-enfield
   - https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-meteor-english.pdf
+  - https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-meteor-350-owners-manual-bangladesh.pdf
+  - Maintenance (manual, BD, checked 2026-12): Royal Enfield Meteor 350 Owner’s Manual, periodic maintenance & warranty pages (Bangladesh, ed. 30 Oct 2025) — https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-meteor-350-owners-manual-bangladesh.pdf
   - Used asking prices (2026-10): ~1 yr ৳4,50,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/royal-enfield-meteor-350
   - Photo: UliBe43, CC0 — https://commons.wikimedia.org/wiki/File:Royal_Enfield_Meteor_2021-2.jpg
 

@@ -10878,7 +10878,8 @@
    "https://bikebd.com/price/royal-enfield-hunter-350-abs",
    "https://bikebd.com/brand/royal-enfield",
    "https://en.ittefaq.com.bd/9332/bangladesh-welcomes-royal-enfield",
-   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-hunter-350_bsvi-english-2026.pdf"
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-hunter-350_bsvi-english-2026.pdf",
+   "https://www.royalenfield.com/content/dam/royal-enfield/hunter-350/owners-manual/hunter-350-dual-channel.pdf"
   ],
   "bn": {
    "tagline": "Royal Enfield-এর থাম্প পাওয়ার সবচেয়ে সস্তা আর হালকা উপায়।",
@@ -10950,7 +10951,77 @@
     "abs": "dual",
     "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/hunter-350/"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Royal Enfield Hunter 350 Dual Channel Owner’s Manual (BS VI, India)",
+    "url": "https://www.royalenfield.com/content/dam/royal-enfield/hunter-350/owners-manual/hunter-350-dual-channel.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 500,
+     "maxDays": 45
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 5000,
+     "maxDays": 180
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 365
+    },
+    {
+     "minKm": 15000,
+     "maxKm": 15000,
+     "maxDays": 540
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000,
+     "days": 365
+    },
+    "oilFilter": {
+     "km": 10000,
+     "days": 365
+    },
+    "airFilter": {
+     "km": 10000,
+     "days": 365
+    },
+    "sparkPlug": {
+     "km": 20000,
+     "days": 720
+    },
+    "valveClearance": {
+     "km": 10000,
+     "days": 365
+    },
+    "chain": {
+     "km": 500
+    },
+    "chainTension": {
+     "km": 5000
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 180
+    },
+    "brakeFluid": {
+     "km": 20000,
+     "days": 720
+    },
+    "throttleCables": {
+     "km": 5000
+    }
+   }
+  }
  },
  {
   "id": "royal-enfield-classic-350",
@@ -11078,7 +11149,8 @@
    "https://bikebd.com/brand/royal-enfield",
    "https://bikebd.com/price/royal-enfield-classic-350-halcon-greenblack",
    "https://en.ittefaq.com.bd/9332/bangladesh-welcomes-royal-enfield",
-   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-classic-350-BSVI-english.pdf"
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-classic-350-BSVI-english.pdf",
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-classic-350-dual-channel-abs-owners-manual-bangladesh.pdf"
   ],
   "bn": {
    "tagline": "যে বাইক অফিশিয়ালি কেনার জন্য বাংলাদেশিরা বছরের পর বছর অপেক্ষা করেছে।",
@@ -11139,6 +11211,76 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:2022Classic350.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Royal Enfield All New Classic 350/Signals 350 Dual Channel ABS Owner’s Manual (Bangladesh)",
+    "url": "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-classic-350-dual-channel-abs-owners-manual-bangladesh.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 500,
+     "maxDays": 45
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 5000,
+     "maxDays": 180
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 365
+    },
+    {
+     "minKm": 15000,
+     "maxKm": 15000,
+     "maxDays": 540
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000,
+     "days": 365
+    },
+    "oilFilter": {
+     "km": 10000,
+     "days": 365
+    },
+    "airFilter": {
+     "km": 10000,
+     "days": 365
+    },
+    "sparkPlug": {
+     "km": 20000,
+     "days": 720
+    },
+    "valveClearance": {
+     "km": 10000,
+     "days": 365
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 5000
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 180
+    },
+    "brakeFluid": {
+     "km": 20000,
+     "days": 720
+    },
+    "throttleCables": {
+     "km": 5000
+    }
+   }
   }
  },
  {
@@ -11266,7 +11408,8 @@
    "https://bikebd.com/price/royal-enfield-bullet-350",
    "https://bikebd.com/brand/royal-enfield",
    "https://en.ittefaq.com.bd/9332/bangladesh-welcomes-royal-enfield",
-   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-bullet-350-dual-channel-owners-manual-india.pdf"
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-bullet-350-dual-channel-owners-manual-india.pdf",
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-bullet-350-owners-manual.pdf"
   ],
   "bn": {
    "tagline": "পুরনো দিনের বুলেট লুক, সাথে নতুন J-series-এর স্মুথনেস।",
@@ -11336,7 +11479,55 @@
     "priceBDT": 437500,
     "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/bullet-350/"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Royal Enfield Bullet 350 Owner’s Manual, Rest of the World (RAM00767/A, 8 Mar 2024)",
+    "url": "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-bullet-350-owners-manual.pdf",
+    "region": "Global",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 10000,
+     "days": 365
+    },
+    "oilFilter": {
+     "km": 10000,
+     "days": 365
+    },
+    "airFilter": {
+     "km": 10000,
+     "days": 365
+    },
+    "sparkPlug": {
+     "km": 20000,
+     "days": 720
+    },
+    "valveClearance": {
+     "km": 10000,
+     "days": 365
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 5000
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 180
+    },
+    "brakeFluid": {
+     "km": 20000,
+     "days": 720
+    },
+    "throttleCables": {
+     "km": 5000
+    }
+   }
+  }
  },
  {
   "id": "royal-enfield-meteor-350",
@@ -11463,7 +11654,8 @@
    "https://bikebd.com/brand/royal-enfield",
    "https://bikebd.com/price/royal-enfield-meteor-350",
    "https://en.ittefaq.com.bd/9332/bangladesh-welcomes-royal-enfield",
-   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-meteor-english.pdf"
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-owners-manual-meteor-english.pdf",
+   "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-meteor-350-owners-manual-bangladesh.pdf"
   ],
   "bn": {
    "tagline": "বাংলাদেশে ৳৫ লাখের নিচে নতুন কেনা যায় এমন সবচেয়ে আরামদায়ক হাইওয়ে বাইক।",
@@ -11545,7 +11737,77 @@
     "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/meteor-350/"
    }
   ],
-  "outlierNote": "A 350cc imported cruiser; the cruiser median is set by 150-165cc budget cruisers. Price confirmed on Royal Enfield's own BD page (Oct 2026), which supersedes bikebd's older ৳4,83,000."
+  "outlierNote": "A 350cc imported cruiser; the cruiser median is set by 150-165cc budget cruisers. Price confirmed on Royal Enfield's own BD page (Oct 2026), which supersedes bikebd's older ৳4,83,000.",
+  "maintenance": {
+   "source": {
+    "title": "Royal Enfield Meteor 350 Owner’s Manual, periodic maintenance & warranty pages (Bangladesh, ed. 30 Oct 2025)",
+    "url": "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-meteor-350-owners-manual-bangladesh.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 500,
+     "maxDays": 45
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 5000,
+     "maxDays": 180
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 365
+    },
+    {
+     "minKm": 15000,
+     "maxKm": 15000,
+     "maxDays": 540
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000,
+     "days": 365
+    },
+    "oilFilter": {
+     "km": 10000,
+     "days": 365
+    },
+    "airFilter": {
+     "km": 10000,
+     "days": 365
+    },
+    "sparkPlug": {
+     "km": 20000,
+     "days": 720
+    },
+    "valveClearance": {
+     "km": 10000,
+     "days": 365
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 5000
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 180
+    },
+    "brakeFluid": {
+     "km": 20000,
+     "days": 720
+    },
+    "throttleCables": {
+     "km": 5000
+    }
+   }
+  }
  },
  {
   "id": "ktm-duke-125",
