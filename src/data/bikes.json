@@ -4523,6 +4523,40 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Hero Splendor+ Xtec Owner's Manual (HMCL Niloy Bangladesh)",
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/spleplusxtec.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 6000
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 3000,
+     "days": 90
+    },
+    "chain": {
+     "km": 2000
+    },
+    "chainTension": {
+     "km": 2000
+    },
+    "rearDrumPads": {
+     "km": 3000,
+     "days": 90
+    }
+   }
   }
  },
  {
@@ -4689,7 +4723,41 @@
    "hf delux",
    "hf dlx",
    "hero hf"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Hero HF Deluxe Owner's Manual (HMCL Niloy Bangladesh)",
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hf-deluxe-new-om.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 6000
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 3000,
+     "days": 90
+    },
+    "chain": {
+     "km": 2000
+    },
+    "chainTension": {
+     "km": 2000
+    },
+    "rearDrumPads": {
+     "km": 3000,
+     "days": 90
+    }
+   }
+  }
  },
  {
   "id": "hero-glamour-x-125",
@@ -4850,7 +4918,75 @@
    "glamour x",
    "glamor x",
    "glamour 125"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Hero Glamour X 125 Owner's Manual (BD edition)",
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Glamour-x.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 60
+    },
+    {
+     "minKm": 3000,
+     "maxKm": 3500,
+     "maxDays": 100
+    },
+    {
+     "minKm": 6000,
+     "maxKm": 6500,
+     "maxDays": 100
+    },
+    {
+     "minKm": 9000,
+     "maxKm": 9500,
+     "maxDays": 100
+    },
+    {
+     "minKm": 12000,
+     "maxKm": 12500,
+     "maxDays": 100
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 6000
+    },
+    "oilFilter": {
+     "km": 12000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    },
+    "chain": {
+     "km": 2000
+    },
+    "chainTension": {
+     "km": 2000
+    },
+    "frontDiscPads": {
+     "km": 3000,
+     "days": 90
+    },
+    "rearDrumPads": {
+     "km": 3000,
+     "days": 90
+    }
+   }
+  }
  },
  {
   "id": "hero-xtreme-125r",
@@ -5027,6 +5163,74 @@
    "sources": [
     "https://bikroy.com/bn/motorcycles-and-scooters/hero-xtreme-125r"
    ]
+  },
+  "maintenance": {
+   "source": {
+    "title": "Hero Xtreme 125R Owner's Manual (Feb 2024, India edition)",
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/in/service-owner-manual/24_xtreme_125r_feb_2024.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 60
+    },
+    {
+     "minKm": 3000,
+     "maxKm": 3500,
+     "maxDays": 100
+    },
+    {
+     "minKm": 6000,
+     "maxKm": 6500,
+     "maxDays": 100
+    },
+    {
+     "minKm": 9000,
+     "maxKm": 9500,
+     "maxDays": 100
+    },
+    {
+     "minKm": 12000,
+     "maxKm": 12500,
+     "maxDays": 100
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 6000
+    },
+    "oilFilter": {
+     "km": 12000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 1000
+    },
+    "frontDiscPads": {
+     "km": 3000,
+     "days": 90
+    },
+    "rearDrumPads": {
+     "km": 3000,
+     "days": 90
+    }
+   }
   }
  },
  {
@@ -5215,7 +5419,45 @@
     "rearDisc": true,
     "priceSource": "https://www.heromotocorp.com/en-bd/products/premium/hunk-150r-price-in-bangladesh.html"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Hero Hunk 150R Owner's Manual (HMCL Niloy Bangladesh)",
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hunk_150r_bangladesh_om.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 6000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 3000,
+     "days": 90
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 1000
+    },
+    "frontDiscPads": {
+     "km": 3000,
+     "days": 90
+    }
+   }
+  }
  },
  {
   "id": "hero-thriller-160r-4v",
@@ -5391,6 +5633,47 @@
    "sources": [
     "https://bikroy.com/bn/motorcycles-and-scooters/hero-thriller-160r-4v"
    ]
+  },
+  "maintenance": {
+   "source": {
+    "title": "Hero Thriller 160R 4V Owner's Manual (HMCL Niloy Bangladesh)",
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Thriller%20160R%204V_Owner's%20Manual.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 6000
+    },
+    "oilFilter": {
+     "km": 12000
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 3000,
+     "days": 90
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 1000
+    },
+    "frontDiscPads": {
+     "km": 3000,
+     "days": 90
+    }
+   }
   }
  },
  {
@@ -5595,7 +5878,45 @@
     "rearDisc": true,
     "priceSource": "https://www.heromotocorp.com/en-bd/products/premium/xpulse-200-4v-price-in-bangladesh.html"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Hero Xpulse 200 4V Owner's Manual (BD edition)",
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xpulse_200_4V_OM.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 12000
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 3000,
+     "days": 90
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    },
+    "chain": {
+     "km": 700
+    },
+    "chainTension": {
+     "km": 700
+    },
+    "frontDiscPads": {
+     "km": 3000,
+     "days": 90
+    }
+   }
+  }
  },
  {
   "id": "hero-karizma-xmr-210",
@@ -5759,7 +6080,51 @@
    "karizma 210",
    "karishma",
    "xmr 210"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Hero Karizma XMR 210 Owner's Manual (BD edition)",
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Karizma%20XMR_Owner's%20Manual.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 12000
+    },
+    "oilFilter": {
+     "km": 12000
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 12000
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    },
+    "radiatorCoolant": {
+     "km": 24000,
+     "days": 730
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 1000
+    },
+    "frontDiscPads": {
+     "km": 6000,
+     "days": 180
+    }
+   }
+  }
  },
  {
   "id": "hero-xoom-125r",
@@ -5928,7 +6293,46 @@
    "zoom 125r",
    "hero xoom",
    "hero zoom"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Hero Xoom 125R Fi Owner's Manual (BD edition)",
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xoom_125R%20FI.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 6000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 3000,
+     "days": 90
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    },
+    "driveBelt": {
+     "km": 24000
+    },
+    "frontDiscPads": {
+     "km": 3000,
+     "days": 90
+    },
+    "rearDrumPads": {
+     "km": 3000,
+     "days": 90
+    }
+   }
+  }
  },
  {
   "id": "honda-shine-100",
@@ -6094,7 +6498,43 @@
    "sine 100",
    "shain"
   ],
-  "dataNote": "engineOil: Honda BD Bangla manual, spec table (page images): 10W-30, API SJ or higher (not energy-conserving), JASO T903 MA; 0.75 L draining, 0.80 L with filter, 0.90 L disassembly."
+  "dataNote": "engineOil: Honda BD Bangla manual, spec table (page images): 10W-30, API SJ or higher (not energy-conserving), JASO T903 MA; 0.75 L draining, 0.80 L with filter, 0.90 L disassembly.",
+  "maintenance": {
+   "source": {
+    "title": "Honda Shine 100 Owner's Manual (Bangladesh Honda, Bangla)",
+    "url": "https://bdhonda.com/public/uploads/2026/09/6ab0b1ffebc7e_Shine100_2025.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 365
+    },
+    "oilFilter": {
+     "km": 8000
+    },
+    "airFilter": {
+     "km": 16000
+    },
+    "sparkPlug": {
+     "km": 8000
+    },
+    "valveClearance": {
+     "km": 4000
+    },
+    "chain": {
+     "km": 500
+    },
+    "chainTension": {
+     "km": 500
+    },
+    "rearDrumPads": {
+     "km": 4000
+    }
+   }
+  }
  },
  {
   "id": "honda-dream-110",
@@ -6438,7 +6878,51 @@
     "priceSource": "https://www.bdhonda.com/products/livo"
    }
   ],
-  "dataNote": "engineOil: Honda BD Bangla manual (outlined text, read from the page images): 10W-30, 0.9 L after draining, 1.0 L at disassembly; its API/JASO wording is garbled (\"API service classification MA\"), so spec left out."
+  "dataNote": "engineOil: Honda BD Bangla manual (outlined text, read from the page images): 10W-30, 0.9 L after draining, 1.0 L at disassembly; its API/JASO wording is garbled (\"API service classification MA\"), so spec left out.",
+  "maintenance": {
+   "source": {
+    "title": "Honda Livo 110 Owner's Manual (Bangladesh Honda, Bangla)",
+    "url": "https://bdhonda.com/public/uploads/2026/09/6ab0b1d6af45c_Livo.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 16000,
+     "days": 480
+    },
+    "sparkPlug": {
+     "km": 8000,
+     "days": 240
+    },
+    "valveClearance": {
+     "km": 4000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 1000
+    },
+    "frontDiscPads": {
+     "km": 4000,
+     "days": 120
+    },
+    "rearDrumPads": {
+     "km": 4000,
+     "days": 120
+    }
+   }
+  }
  },
  {
   "id": "honda-sp125",
@@ -6615,6 +7099,48 @@
    "sources": [
     "https://bikroy.com/bn/motorcycles-and-scooters/honda-sp-125"
    ]
+  },
+  "maintenance": {
+   "source": {
+    "title": "Honda SP125 Owner's Manual (Bangladesh Honda, Bangla)",
+    "url": "https://bdhonda.com/public/uploads/2026/09/6ab0b156738a3_SP125_2026.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 365
+    },
+    "oilFilter": {
+     "km": 8000
+    },
+    "airFilter": {
+     "km": 16000
+    },
+    "sparkPlug": {
+     "km": 8000
+    },
+    "valveClearance": {
+     "km": 4000
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 1000
+    },
+    "frontDiscPads": {
+     "km": 4000
+    },
+    "rearDrumPads": {
+     "km": 4000
+    }
+   }
   }
  },
  {
@@ -6817,7 +7343,47 @@
     "rearDisc": true,
     "priceSource": "https://www.bdhonda.com/products/sp160"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Honda SP160 Owner's Manual (Bangladesh Honda, Bangla)",
+    "url": "https://bdhonda.com/public/uploads/2026/09/6ab0b1b8a4172_SP160.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 16000,
+     "days": 480
+    },
+    "sparkPlug": {
+     "km": 8000,
+     "days": 240
+    },
+    "valveClearance": {
+     "km": 4000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 500
+    },
+    "chainTension": {
+     "km": 500
+    },
+    "frontDiscPads": {
+     "km": 4000,
+     "days": 120
+    }
+   }
+  }
  },
  {
   "id": "honda-x-blade-160",
@@ -6994,6 +7560,46 @@
    "sources": [
     "https://bikroy.com/bn/motorcycles-and-scooters/honda-x-blade"
    ]
+  },
+  "maintenance": {
+   "source": {
+    "title": "Honda X-Blade 160 Fi Owner's Manual (Bangladesh Honda, Bangla)",
+    "url": "https://bdhonda.com/public/uploads/2026/09/6ab0b0e1d2cb0_XBLADE_FI.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 16000,
+     "days": 480
+    },
+    "sparkPlug": {
+     "km": 8000,
+     "days": 240
+    },
+    "valveClearance": {
+     "km": 4000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 1000
+    },
+    "frontDiscPads": {
+     "km": 4000,
+     "days": 120
+    }
+   }
   }
  },
  {
@@ -7178,6 +7784,46 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Hornet_2.0_Repsol_Edition.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Honda Hornet 2.0 Owner's Manual (Bangladesh Honda, Bangla)",
+    "url": "https://bdhonda.com/public/uploads/2026/09/6ab0b2cf2a019_HORNET_2.0.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 16000,
+     "days": 480
+    },
+    "sparkPlug": {
+     "km": 8000,
+     "days": 240
+    },
+    "valveClearance": {
+     "km": 4000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 1000
+    },
+    "frontDiscPads": {
+     "km": 4000,
+     "days": 120
+    }
+   }
   }
  },
  {
@@ -7349,6 +7995,46 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB200X_4.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Honda NX200 Owner's Manual (Bangladesh Honda, Bangla)",
+    "url": "https://bdhonda.com/public/uploads/2026/09/6ab0b23f05743_NX200.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 16000,
+     "days": 480
+    },
+    "sparkPlug": {
+     "km": 8000,
+     "days": 240
+    },
+    "valveClearance": {
+     "km": 4000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 1000
+    },
+    "frontDiscPads": {
+     "km": 4000,
+     "days": 120
+    }
+   }
   }
  },
  {
@@ -7467,7 +8153,8 @@
    "https://www.bdhonda.com/products/cbr150r",
    "https://www.bikebd.com/price/new-honda-cbr150r",
    "https://bikebd.com/blog/2021-honda-cbr150-r-officially-launched",
-   "https://www.bdhonda.com/product/cbr-150r/index"
+   "https://www.bdhonda.com/product/cbr-150r/index",
+   "https://2rom-prd-data.hondamotopub.com/om/HPI/CBR150R/2018/CBR150R_32K45B000_1.pdf"
   ],
   "bn": {
    "tagline": "যারা R15 চান না, তাদের জন্য Honda-র রেসার-রেপ্লিকা।",
@@ -7516,7 +8203,46 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:2021_Honda_CBR150R_ABS.jpg"
   },
-  "outlierNote": "Imported Indonesian fully-faired CBR150R; price confirmed on BHL's own page (bdhonda.com, ৳650,000, Oct 2026)."
+  "outlierNote": "Imported Indonesian fully-faired CBR150R; price confirmed on BHL's own page (bdhonda.com, ৳650,000, Oct 2026).",
+  "maintenance": {
+   "source": {
+    "title": "Honda CBR150R (32K45B000) Owner's Manual, 2016 edition, Honda Philippines",
+    "url": "https://2rom-prd-data.hondamotopub.com/om/HPI/CBR150R/2018/CBR150R_32K45B000_1.pdf",
+    "region": "PH",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 6000,
+     "days": 365
+    },
+    "airFilter": {
+     "km": 18000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 24000
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "radiatorCoolant": {
+     "days": 1095
+    },
+    "chain": {
+     "km": 500
+    },
+    "chainTension": {
+     "km": 500
+    },
+    "frontDiscPads": {
+     "km": 6000
+    }
+   }
+  }
  },
  {
   "id": "honda-dio",

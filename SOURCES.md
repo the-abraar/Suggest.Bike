@@ -13,8 +13,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 | bikebd.com | 208 |
 | bikroy.com | 88 |
 | bajajauto.com | 40 |
-| bdhonda.com | 33 |
-| heromotocorp.com | 26 |
+| bdhonda.com | 40 |
+| heromotocorp.com | 35 |
 | yamaha-motor-india.com | 24 |
 | suzuki.com.bd | 24 |
 | yamahabd.com | 20 |
@@ -39,6 +39,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 | mrp.com.bd | 2 |
 | deshibiker.com | 2 |
 | bikestall.com | 2 |
+| 2rom-prd-data.hondamotopub.com | 2 |
 | motorcyclefair.com | 2 |
 | thedailystar.net | 2 |
 | banglamotor.net | 1 |
@@ -209,28 +210,33 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/hero-splendor-plus
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/spleplusxtec.pdf
+  - Maintenance (manual, BD, checked 2026-12): Hero Splendor+ Xtec Owner's Manual (HMCL Niloy Bangladesh) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/spleplusxtec.pdf
   - Photo: Sonachalam 2k Ramalingame, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png
 - **HF Deluxe** (Tubeless) — ৳1,14,500 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/commuter/hf-deluxe-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-hf-deluxe-price-in-bangladesh
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hf-deluxe-new-om.pdf
+  - Maintenance (manual, BD, checked 2026-12): Hero HF Deluxe Owner's Manual (HMCL Niloy Bangladesh) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hf-deluxe-new-om.pdf
 - **Glamour X 125** — ৳1,65,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/executive/glamour-x-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-glamour-x-125
   - https://www.dhakatribune.com/business/403965/hero-bangladesh-unveils-glamour-x-125-motorcycle
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Glamour-x.pdf
+  - Maintenance (manual, BD, checked 2026-12): Hero Glamour X 125 Owner's Manual (BD edition) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Glamour-x.pdf
 - **Xtreme 125R** (Single Channel ABS) — ৳1,76,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/executive/xtreme-125r-abs-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xtreme-125r
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/in/service-owner-manual/24_xtreme_125r_feb_2024.pdf
+  - Maintenance (manual, IN, checked 2026-12): Hero Xtreme 125R Owner's Manual (Feb 2024, India edition) — https://www.heromotocorp.com/content/dam/hero-aem-website/in/service-owner-manual/24_xtreme_125r_feb_2024.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,55,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/hero-xtreme-125r
 - **Hunk 150R** (Dual Disc ABS) — ৳2,10,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/premium/hunk-150r-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-hunk-150-price-in-bangladesh
   - https://www.bikebd.com/price/hero-hunk-150r-xtec
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hunk_150r_bangladesh_om.pdf
+  - Maintenance (manual, BD, checked 2026-12): Hero Hunk 150R Owner's Manual (HMCL Niloy Bangladesh) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hunk_150r_bangladesh_om.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,75,000, ~3 yr ৳1,35,000 — https://bikroy.com/bn/motorcycles-and-scooters/hero-hunk-150r
 - **Thriller 160R 4V** — ৳2,20,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/premium/thriller-160r-4v-price-in-bangladesh.html
@@ -239,6 +245,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/hero-xtreme-160r
   - https://www.bikewale.com/hero-bikes/xtreme-160r-4v/reviews/1152746/
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Thriller%20160R%204V_Owner's%20Manual.pdf
+  - Maintenance (manual, BD, checked 2026-12): Hero Thriller 160R 4V Owner's Manual (HMCL Niloy Bangladesh) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Thriller%20160R%204V_Owner's%20Manual.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,80,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/hero-thriller-160r-4v
 - **XPulse 200 4V** — ৳3,35,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/premium/xpulse-200-4v-price-in-bangladesh.html
@@ -249,17 +256,20 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bikebd.com/price/hero-xpulse-200-4v-pro/specifications
   - https://www.bikebd.com/blog/hero-xpulse-200-4v-and-xpulse-200-4v-pro-officially-launched-in-bangladesh
   - https://observerbd.com/news/589485
+  - Maintenance (manual, BD, checked 2026-12): Hero Xpulse 200 4V Owner's Manual (BD edition) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xpulse_200_4V_OM.pdf
   - Photo: MotorideSA, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hero_Xpulse_200_4V_Pro.jpg
 - **Karizma XMR 210** — ৳4,25,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/premium/karizma-xmr-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-karizma-xmr-210
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Karizma%20XMR_Owner's%20Manual.pdf
+  - Maintenance (manual, BD, checked 2026-12): Hero Karizma XMR 210 Owner's Manual (BD edition) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Karizma%20XMR_Owner's%20Manual.pdf
 - **Xoom 125R** (Fi) — ৳2,17,000 as of 2026-12
   - Price: https://www.heromotocorp.com/en-bd/products/scooter/xoom-125r-fi-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xoom-125r
   - https://www.bikebd.com/brand/hero
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xoom_125R%20FI.pdf
+  - Maintenance (manual, BD, checked 2026-12): Hero Xoom 125R Fi Owner's Manual (BD edition) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xoom_125R%20FI.pdf
 
 ### Hero Honda
 
@@ -276,6 +286,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/honda-shine-100-dlx
   - https://bdhonda.com/media-center/pr-details/280
   - https://bdhonda.com/public/uploads/2026/09/6ab0b1ffebc7e_Shine100_2025.pdf
+  - Maintenance (manual, BD, checked 2026-12): Honda Shine 100 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b1ffebc7e_Shine100_2025.pdf
 - **Dream 110** — ৳1,25,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/dream110
   - https://www.bikebd.com/price/honda-dream-110-price-in-bangladesh
@@ -285,6 +296,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/honda-livo-price-in-bd
   - https://www.bdhonda.com/product/livo/index
   - https://bdhonda.com/public/uploads/2026/09/6ab0b1d6af45c_Livo.pdf
+  - Maintenance (manual, BD, checked 2026-12): Honda Livo 110 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b1d6af45c_Livo.pdf
   - Used asking prices (2026-10): ~1 yr —, ~3 yr ৳1,15,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-livo
 - **SP125** (Disc) — ৳1,67,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/sp125
@@ -292,6 +304,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/blog/honda-sp125-mileage-technology
   - https://www.dhakatribune.com/business/331429/honda-launches-its-first-bs-vi-motorcycle
   - https://bdhonda.com/public/uploads/2026/09/6ab0b156738a3_SP125_2026.pdf
+  - Maintenance (manual, BD, checked 2026-12): Honda SP125 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b156738a3_SP125_2026.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,45,000, ~3 yr ৳1,35,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-sp-125
 - **SP160** (Double Disc ABS) — ৳2,25,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/sp160
@@ -301,6 +314,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.motobikebd.com/bikes/honda-sp160
   - https://www.motorcyclevalley.com/overview/honda-sp-160/
   - https://bdhonda.com/public/uploads/2026/09/6ab0b1b8a4172_SP160.pdf
+  - Maintenance (manual, BD, checked 2026-12): Honda SP160 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b1b8a4172_SP160.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,90,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/honda-sp160
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_SP160.jpg
 - **X-Blade 160** (Fi ABS) — ৳2,40,000 as of 2026-10
@@ -309,6 +323,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/blog/honda-special-world-cup-discounts
   - https://bdhonda.com/media-center/pr-details/191
   - https://bdhonda.com/public/uploads/2026/09/6ab0b0e1d2cb0_XBLADE_FI.pdf
+  - Maintenance (manual, BD, checked 2026-12): Honda X-Blade 160 Fi Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b0e1d2cb0_XBLADE_FI.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,10,000, ~3 yr ৳1,70,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-x-blade
 - **Hornet 2.0** — ৳2,89,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/hornet20
@@ -316,6 +331,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/blog/honda-special-world-cup-discounts
   - https://bikewale.com/honda-bikes/hornet/reviews/page/2
   - https://bdhonda.com/public/uploads/2026/09/6ab0b2cf2a019_HORNET_2.0.pdf
+  - Maintenance (manual, BD, checked 2026-12): Honda Hornet 2.0 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b2cf2a019_HORNET_2.0.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,40,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/honda-hornet-2-0, https://bikroy.com/bn/motorcycles-and-scooters/honda-hornet-2023
   - Photo: Birmallow, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_Hornet_2.0_Repsol_Edition.jpg
 - **NX200** — ৳3,15,000 as of 2026-12
@@ -324,12 +340,15 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/honda-nx200
   - https://bikebd.com/blog/honda-nx200-officially-launched-in-bangladesh
   - https://bdhonda.com/public/uploads/2026/09/6ab0b23f05743_NX200.pdf
+  - Maintenance (manual, BD, checked 2026-12): Honda NX200 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b23f05743_NX200.pdf
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_CB200X_4.jpg
 - **CBR150R** (ABS (Indonesian)) — ৳6,50,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/cbr150r
   - https://www.bikebd.com/price/new-honda-cbr150r
   - https://bikebd.com/blog/2021-honda-cbr150-r-officially-launched
   - https://www.bdhonda.com/product/cbr-150r/index
+  - https://2rom-prd-data.hondamotopub.com/om/HPI/CBR150R/2018/CBR150R_32K45B000_1.pdf
+  - Maintenance (manual, PH, checked 2026-12): Honda CBR150R (32K45B000) Owner's Manual, 2016 edition, Honda Philippines — https://2rom-prd-data.hondamotopub.com/om/HPI/CBR150R/2018/CBR150R_32K45B000_1.pdf
   - Photo: Chanokchon, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Honda_CBR150R_ABS.jpg
 - **Dio** (110) — ৳1,57,000 as of 2026-12
   - Price: https://www.bdhonda.com/products/dio
