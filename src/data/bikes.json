@@ -172,7 +172,60 @@
    "bajaj platina",
    "platena",
    "প্লাটিনা ১০০"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Platina 100 / 110 BS VI Owner's Manual (Doc 71120243 Rev 01, Jul 2025)",
+    "url": "https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 45
+    },
+    {
+     "minKm": 4500,
+     "maxKm": 5000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 9500,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 30000
+    },
+    "valveClearance": {
+     "km": 5000,
+     "days": 120
+    },
+    "chain": {
+     "km": 5000,
+     "days": 120
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 120
+    },
+    "rearDrumPads": {
+     "km": 5000,
+     "days": 120
+    }
+   }
+  }
  },
  {
   "id": "bajaj-platina-110-h",
@@ -292,7 +345,8 @@
   "sources": [
    "https://www.bajajauto.com/en-bd/bikes/platina-110-h",
    "https://bikebd.com/price/bajaj-platina-110cc-price-in-bangladesh",
-   "https://www.bajajauto.com/pdf/platina.pdf"
+   "https://www.bajajauto.com/pdf/platina.pdf",
+   "https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf"
   ],
   "bn": {
    "tagline": "Platina-র আরামদায়ক রাইড, সাথে পঞ্চম গিয়ার আর সামনে ডিস্ক।",
@@ -332,7 +386,60 @@
    "platina 110 h",
    "platena",
    "প্লাটিনা"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Platina 100 / 110 BS VI Owner's Manual (Doc 71120243 Rev 01, Jul 2025)",
+    "url": "https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 45
+    },
+    {
+     "minKm": 4500,
+     "maxKm": 5000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 9500,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 30000
+    },
+    "valveClearance": {
+     "km": 5000,
+     "days": 120
+    },
+    "chain": {
+     "km": 5000,
+     "days": 120
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 120
+    },
+    "rearDrumPads": {
+     "km": 5000,
+     "days": 120
+    }
+   }
+  }
  },
  {
   "id": "bajaj-ct100",
@@ -505,7 +612,63 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bajaj_CT100.JPG"
   },
-  "dataNote": "engineOil: Bajaj India CT 100/110 BS VI manual names only \"Bajaj DTS-i 10000 10W30 BSVI compliant\", no API/JASO class."
+  "dataNote": "engineOil: Bajaj India CT 100/110 BS VI manual names only \"Bajaj DTS-i 10000 10W30 BSVI compliant\", no API/JASO class.",
+  "maintenance": {
+   "source": {
+    "title": "Bajaj CT 100 / CT 110 BS VI Owner's Manual (Rev 04, Mar 2021)",
+    "url": "https://cdn.bajajauto.com/pdf/owners-manul-CT%20100%20-110-BSVI-New.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 45
+    },
+    {
+     "minKm": 4500,
+     "maxKm": 5000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 9500,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000
+    },
+    "oilFilter": {
+     "km": 10000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 30000
+    },
+    "valveClearance": {
+     "km": 5000,
+     "days": 120
+    },
+    "chain": {
+     "km": 5000,
+     "days": 120
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 120
+    },
+    "rearDrumPads": {
+     "km": 5000,
+     "days": 120
+    }
+   }
+  }
  },
  {
   "id": "bajaj-discover-125",
@@ -696,7 +859,40 @@
     "priceSource": "https://www.bajajauto.com/en-bd/bikes/discover-125-disc"
    }
   ],
-  "dataNote": "engineOil: from the Bajaj BD Discover 110 Disc manual, whose oil table also lists Discover 125 (20W50 API SL / JASO MA)."
+  "dataNote": "engineOil: from the Bajaj BD Discover 110 Disc manual, whose oil table also lists Discover 125 (20W50 API SL / JASO MA).",
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Discover 110 / Discover 125 Owner's Manual (Bajaj Auto Bangladesh)",
+    "url": "https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 5000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "valveClearance": {
+     "km": 5000
+    },
+    "chain": {
+     "km": 5000
+    },
+    "chainTension": {
+     "km": 5000
+    },
+    "rearDrumPads": {
+     "km": 5000
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    }
+   }
+  }
  },
  {
   "id": "bajaj-discover-110",
@@ -860,7 +1056,40 @@
    "discovar",
    "diskovar",
    "ডিসকভার"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Discover 110 / Discover 125 Owner's Manual (Bajaj Auto Bangladesh)",
+    "url": "https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 5000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "valveClearance": {
+     "km": 5000
+    },
+    "chain": {
+     "km": 5000
+    },
+    "chainTension": {
+     "km": 5000
+    },
+    "rearDrumPads": {
+     "km": 5000
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    }
+   }
+  }
  },
  {
   "id": "bajaj-pulsar-ns125",
@@ -1053,7 +1282,69 @@
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bajaj_pulsar_NS_125.jpg"
   },
   "priceNote": "Entry 125cc naked bike priced below the naked category median, which is pulled up by 150-250cc imports.",
-  "outlierNote": "A 125cc naked bike below a naked median pulled up by 155-250cc imports; price confirmed on Bajaj BD's own page (Oct 2026)."
+  "outlierNote": "A 125cc naked bike below a naked median pulled up by 155-250cc imports; price confirmed on Bajaj BD's own page (Oct 2026).",
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Pulsar NS125 BS VI Owner's Manual (Doc 71120197 Rev 06, Jan 2026)",
+    "url": "https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-ns125.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 45
+    },
+    {
+     "minKm": 4500,
+     "maxKm": 5000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 9500,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000
+    },
+    "oilFilter": {
+     "km": 10000
+    },
+    "airFilter": {
+     "km": 20000
+    },
+    "sparkPlug": {
+     "km": 30000
+    },
+    "valveClearance": {
+     "km": 15000
+    },
+    "chain": {
+     "km": 5000,
+     "days": 120
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 120
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 120
+    },
+    "rearDrumPads": {
+     "km": 5000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "km": 30000
+    }
+   }
+  }
  },
  {
   "id": "bajaj-pulsar-150",
@@ -1281,7 +1572,40 @@
     "rearDisc": true,
     "priceSource": "https://www.bajajauto.com/en-bd/bikes/pulsar-150-td-abs"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Pulsar 150 (Classic/Twin Disc) Owner's Manual (Bajaj Auto Bangladesh)",
+    "url": "https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/pulsar/150-td.pdf",
+    "region": "BD",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 5000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "valveClearance": {
+     "km": 10000
+    },
+    "chain": {
+     "km": 5000
+    },
+    "chainTension": {
+     "km": 5000
+    },
+    "rearDrumPads": {
+     "km": 5000
+    },
+    "brakeFluid": {
+     "km": 30000,
+     "days": 730
+    }
+   }
+  }
  },
  {
   "id": "bajaj-pulsar-n160",
@@ -1499,7 +1823,62 @@
     "rearDisc": true,
     "priceSource": "https://www.bajajauto.com/en-bd/bikes/pulsar-n160"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Pulsar N160 Twin Disc Owner's Manual (Doc 71120211 Rev 06, Jan 2026)",
+    "url": "https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-n160_twin_disc.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 45
+    },
+    {
+     "minKm": 4500,
+     "maxKm": 5000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 9500,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000
+    },
+    "oilFilter": {
+     "km": 10000
+    },
+    "airFilter": {
+     "km": 20000
+    },
+    "sparkPlug": {
+     "km": 30000
+    },
+    "chain": {
+     "km": 5000,
+     "days": 120
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 120
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "km": 30000
+    }
+   }
+  }
  },
  {
   "id": "bajaj-pulsar-ns160",
@@ -1614,7 +1993,8 @@
   "sources": [
    "https://bikebd.com/price/bajaj-pulsar-ns160-fi-abs",
    "https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-ns-160",
-   "https://www.bikebd.com/info/bajaj-pulsar-ns160-bike-price-in-bd"
+   "https://www.bikebd.com/info/bajaj-pulsar-ns160-bike-price-in-bd",
+   "https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/pulsar_ns160_single-channel_om.pdf"
   ],
   "bn": {
    "tagline": "১৬০ ইঞ্জিন আর সিঙ্গেল-চ্যানেল ABS-সহ স্পোর্টি NS লুক, এখন ইউজড মার্কেটের বাইক।",
@@ -1670,6 +2050,64 @@
    "sources": [
     "https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-ns-160"
    ]
+  },
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Pulsar NS160 BS VI Owner's Manual (Doc 71120234 Rev 01, Jul 2025)",
+    "url": "https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/pulsar_ns160_single-channel_om.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 45
+    },
+    {
+     "minKm": 4500,
+     "maxKm": 5000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 9500,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000
+    },
+    "oilFilter": {
+     "km": 10000
+    },
+    "airFilter": {
+     "km": 20000
+    },
+    "sparkPlug": {
+     "km": 30000
+    },
+    "valveClearance": {
+     "km": 15000
+    },
+    "chain": {
+     "km": 5000,
+     "days": 120
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 120
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "km": 30000
+    }
+   }
   }
  },
  {
@@ -1839,7 +2277,66 @@
    "avenger 160",
    "avenger street",
    "avanger"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Avenger 160 Street BS VI Owner's Manual (Doc 71120139 Rev 08, Jan 2026)",
+    "url": "https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/avenger-160_pd39.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 45
+    },
+    {
+     "minKm": 4500,
+     "maxKm": 5000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 9500,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 30000
+    },
+    "valveClearance": {
+     "km": 10000
+    },
+    "chain": {
+     "km": 5000,
+     "days": 120
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 120
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 120
+    },
+    "rearDrumPads": {
+     "km": 5000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "km": 30000
+    }
+   }
+  }
  },
  {
   "id": "bajaj-pulsar-n250",
@@ -2019,6 +2516,61 @@
    "sources": [
     "https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-n250"
    ]
+  },
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Pulsar N250 BS VI Owner's Manual (Doc 71120215 Rev 05, Jan 2026)",
+    "url": "https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-n250.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 45
+    },
+    {
+     "minKm": 4500,
+     "maxKm": 5000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 9500,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000
+    },
+    "oilFilter": {
+     "km": 10000
+    },
+    "airFilter": {
+     "km": 20000
+    },
+    "sparkPlug": {
+     "km": 30000
+    },
+    "chain": {
+     "km": 5000,
+     "days": 120
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 120
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "km": 30000
+    }
+   }
   }
  },
  {
@@ -2532,7 +3084,67 @@
    "tvs radeon",
    "redeon",
    "radion"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "TVS Radeon User Manual",
+    "url": "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/Radeon/TVS-Radeon.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 30
+    },
+    {
+     "minKm": 2500,
+     "maxKm": 3000,
+     "maxDays": 90
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 6000,
+     "maxDays": 180
+    },
+    {
+     "minKm": 8500,
+     "maxKm": 9000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 11500,
+     "maxKm": 12000,
+     "maxDays": 365
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 6000,
+     "days": 180
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 6000,
+     "days": 180
+    },
+    "chain": {
+     "km": 3000,
+     "days": 90
+    },
+    "chainTension": {
+     "km": 3000,
+     "days": 90
+    }
+   }
+  }
  },
  {
   "id": "tvs-stryker-125",
@@ -2876,6 +3488,60 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:TVS_Raider_125.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "TVS Raider 125 User Manual",
+    "url": "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/Raider/TVS-Raider.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 750,
+     "maxKm": 1000,
+     "maxDays": 45
+    },
+    {
+     "minKm": 6000,
+     "maxKm": 6000,
+     "maxDays": 180
+    },
+    {
+     "minKm": 12000,
+     "maxKm": 12000,
+     "maxDays": 365
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 6000,
+     "days": 180
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 6000,
+     "days": 180
+    },
+    "chain": {
+     "km": 6000,
+     "days": 180
+    },
+    "chainTension": {
+     "km": 6000,
+     "days": 180
+    },
+    "brakeFluid": {
+     "km": 21000,
+     "days": 730
+    }
+   }
   }
  },
  {
@@ -3001,7 +3667,8 @@
    "https://www.bikebd.com/price/rtr-160-2v-refresh",
    "https://www.bikebd.com/brand/tvs",
    "https://deshibiker.com/tvs-apache-rtr-160-2v-xonnect-edition/",
-   "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-2V---with-Ride-Mode---Non-Connected-Cluster.pdf"
+   "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-2V---with-Ride-Mode---Non-Connected-Cluster.pdf",
+   "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-2V.pdf"
   ],
   "bn": {
    "tagline": "Pulsar 150-এর দামে হালকা, চটপটে Apache হ্যান্ডলিং।",
@@ -3078,7 +3745,79 @@
     "priceBDT": 199900,
     "priceSource": "https://www.bikebd.com/price/rtr-160-2v-refresh"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "TVS Apache RTR 160 2V User Manual",
+    "url": "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-2V.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 30
+    },
+    {
+     "minKm": 2500,
+     "maxKm": 3000,
+     "maxDays": 90
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 6000,
+     "maxDays": 180
+    },
+    {
+     "minKm": 8500,
+     "maxKm": 9000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 11500,
+     "maxKm": 12000,
+     "maxDays": 365
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 6000,
+     "days": 180
+    },
+    "oilFilter": {
+     "km": 6000,
+     "days": 180
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 6000,
+     "days": 180
+    },
+    "chain": {
+     "km": 3000,
+     "days": 90
+    },
+    "chainTension": {
+     "km": 3000,
+     "days": 90
+    },
+    "frontDiscPads": {
+     "km": 3000,
+     "days": 90
+    },
+    "rearDrumPads": {
+     "km": 3000,
+     "days": 90
+    }
+   }
+  }
  },
  {
   "id": "tvs-apache-rtr-160-4v",
@@ -3205,7 +3944,8 @@
    "https://www.bikebd.com/price/tvs-apache-rtr-160-4v-fi",
    "https://www.bikebd.com/brand/tvs",
    "https://www.motorcyclebd.com/tvs-apache-rtr-160-4v-smartxconnect-abs/",
-   "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-4V---with-Ride-Mode---Non-Connected-Cluster.pdf"
+   "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-4V---with-Ride-Mode---Non-Connected-Cluster.pdf",
+   "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-4V---with-Ride-Mode---Connected-Cluster.pdf"
   ],
   "bn": {
    "tagline": "বাইকপ্রেমীদের ১৬০ — শার্প হ্যান্ডলিং আর রেভ করতে ভালোবাসা ইঞ্জিন।",
@@ -3296,7 +4036,80 @@
     "priceBDT": 274900,
     "priceSource": "https://www.bikebd.com/brand/tvs"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "TVS Apache RTR 160 4V (Ride Mode, Connected Cluster) User Manual",
+    "url": "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-4V---with-Ride-Mode---Connected-Cluster.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 30
+    },
+    {
+     "minKm": 2500,
+     "maxKm": 3000,
+     "maxDays": 90
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 6000,
+     "maxDays": 180
+    },
+    {
+     "minKm": 8500,
+     "maxKm": 9000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 11500,
+     "maxKm": 12000,
+     "maxDays": 365
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 6000,
+     "days": 180
+    },
+    "oilFilter": {
+     "km": 6000,
+     "days": 180
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000,
+     "days": 365
+    },
+    "valveClearance": {
+     "km": 6000,
+     "days": 180
+    },
+    "chain": {
+     "km": 3000,
+     "days": 90
+    },
+    "chainTension": {
+     "km": 3000,
+     "days": 90
+    },
+    "frontDiscPads": {
+     "km": 3000,
+     "days": 90
+    },
+    "brakeFluid": {
+     "km": 21000,
+     "days": 730
+    }
+   }
+  }
  },
  {
   "id": "tvs-ntorq-125",
@@ -3483,6 +4296,56 @@
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:TVS_Ntorq_125_blue.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "TVS Ntorq 125 (Non-Connected Cluster) User Manual",
+    "url": "https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Scooters/Ntorq/TVS-Ntorq---Non-Connected-cluster.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 60
+    },
+    {
+     "minKm": 2500,
+     "maxKm": 3000,
+     "maxDays": 120
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 6000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 8500,
+     "maxKm": 9000,
+     "maxDays": 365
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 6000,
+     "days": 240
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 12000
+    },
+    "valveClearance": {
+     "km": 6000,
+     "days": 240
+    },
+    "driveBelt": {
+     "km": 24000
+    }
+   }
   }
  },
  {
@@ -18628,7 +19491,8 @@
   ],
   "sources": [
    "https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-135-ls",
-   "https://bikebd.com/price/bajaj-pulsar-135/specifications"
+   "https://bikebd.com/price/bajaj-pulsar-135/specifications",
+   "https://cdn.bajajauto.com/pdf/pulsar_135.pdf"
   ],
   "collections": [
    "old-school"
@@ -18674,7 +19538,66 @@
    "pulsar135",
    "palsar 135",
    "pulser 135"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Bajaj Pulsar 135 LS Owner's Manual (BS IV edition)",
+    "url": "https://cdn.bajajauto.com/pdf/pulsar_135.pdf",
+    "region": "IN",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 500,
+     "maxKm": 750,
+     "maxDays": 45
+    },
+    {
+     "minKm": 4500,
+     "maxKm": 5000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 9500,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 10000
+    },
+    "oilFilter": {
+     "km": 10000
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 30000
+    },
+    "valveClearance": {
+     "km": 5000,
+     "days": 120
+    },
+    "chain": {
+     "km": 5000,
+     "days": 120
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 120
+    },
+    "rearDrumPads": {
+     "km": 5000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "km": 30000
+    }
+   }
+  }
  },
  {
   "category": "classic",

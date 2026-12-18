@@ -12,23 +12,23 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 | --- | ---: |
 | bikebd.com | 208 |
 | bikroy.com | 88 |
-| bajajauto.com | 37 |
+| bajajauto.com | 40 |
 | bdhonda.com | 33 |
 | heromotocorp.com | 26 |
 | yamaha-motor-india.com | 24 |
 | suzuki.com.bd | 24 |
 | yamahabd.com | 20 |
 | royalenfield.com | 20 |
+| cdn.bajajauto.com | 18 |
 | library.ymcapps.net | 13 |
+| tvsmotor.com | 12 |
 | motorcyclevalley.com | 11 |
 | mc.suzuki.com.ph | 10 |
 | waltonbd.com | 9 |
 | motorcyclebd.com | 8 |
-| cdn.bajajauto.com | 6 |
 | motorcycle.com.bd | 6 |
 | tbsnews.net | 6 |
 | motorcycles.runnerautomobiles.com | 6 |
-| tvsmotor.com | 5 |
 | en.ittefaq.com.bd | 4 |
 | bikewale.com | 3 |
 | dhakatribune.com | 3 |
@@ -72,28 +72,34 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/brand/bajaj
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf
+  - Maintenance (manual, IN, checked 2026-12): Bajaj Platina 100 / 110 BS VI Owner's Manual (Doc 71120243 Rev 01, Jul 2025) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf
 - **Platina 110 H** — ৳1,40,100 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/platina-110-h
   - https://bikebd.com/price/bajaj-platina-110cc-price-in-bangladesh
   - https://www.bajajauto.com/pdf/platina.pdf
+  - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf
+  - Maintenance (manual, IN, checked 2026-12): Bajaj Platina 100 / 110 BS VI Owner's Manual (Doc 71120243 Rev 01, Jul 2025) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf
 - **CT 100** (ES) — ৳1,20,100 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/ct-100-es
   - https://www.bikebd.com/price/bajaj-ct-100-price-in-bangladesh
   - https://www.bikebd.com/brand/bajaj
   - https://www.banglamotor.net/bajaj-ct100-es.html
   - https://cdn.bajajauto.com/pdf/owners-manul-CT%20100%20-110-BSVI-New.pdf
+  - Maintenance (manual, IN, checked 2026-12): Bajaj CT 100 / CT 110 BS VI Owner's Manual (Rev 04, Mar 2021) — https://cdn.bajajauto.com/pdf/owners-manul-CT%20100%20-110-BSVI-New.pdf
   - Photo: Cherubino, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bajaj_CT100.JPG
 - **Discover 125** (Disc) — ৳1,62,000 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/discover-125-disc
   - https://www.bikebd.com/price/discover-125-price-in-bangladesh
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
+  - Maintenance (manual, BD, checked 2026-12): Bajaj Discover 110 / Discover 125 Owner's Manual (Bajaj Auto Bangladesh) — https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,40,000, ~3 yr ৳1,25,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-discover-125, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-discover-125-2025, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-discover-125-2023
 - **Discover 110** (Disc) — ৳1,49,600 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/discover-110-disc
   - https://www.bikebd.com/price/bajaj-discover-110-disc
   - https://www.bikebd.com/price/bajaj-discover-110-disc/specifications
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
+  - Maintenance (manual, BD, checked 2026-12): Bajaj Discover 110 / Discover 125 Owner's Manual (Bajaj Auto Bangladesh) — https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
 - **Pulsar NS125** — ৳1,69,850 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-ns125
   - https://www.bikebd.com/price/bajaj-pulsar-ns-125
@@ -102,6 +108,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.motorcycle.com.bd/bajaj-pulsar-ns125/
   - https://www.motorcyclebd.com/specs/bajaj-pulsar-ns125/
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-ns125.pdf
+  - Maintenance (manual, IN, checked 2026-12): Bajaj Pulsar NS125 BS VI Owner's Manual (Doc 71120197 Rev 06, Jan 2026) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-ns125.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,50,000, ~3 yr ৳1,40,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-ns125
   - Photo: Kolomoiskii, CC0 — https://commons.wikimedia.org/wiki/File:Bajaj_pulsar_NS_125.jpg
 - **Pulsar 150** (Single Disc) — ৳2,05,200 as of 2026-12
@@ -109,6 +116,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/pulsar-150-price-in-bangladesh
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/pulsar/150-td.pdf
+  - Maintenance (manual, BD, checked 2026-12): Bajaj Pulsar 150 (Classic/Twin Disc) Owner's Manual (Bajaj Auto Bangladesh) — https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/pulsar/150-td.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,70,000, ~3 yr ৳1,50,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-150, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-150-2025, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-150-2023
   - Photo: CAPTAIN RAJU, CC0 — https://commons.wikimedia.org/wiki/File:Bajaj_Pulsar_150_motorcycle_with_a_cat_sitting_on_the_seat_in_2025.02.jpg
 - **Pulsar N160** (Fi ABS (Dual Channel)) — ৳2,73,600 as of 2026-12
@@ -120,22 +128,27 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bajajauto.com/en-bd/bikes/pulsar-n160-single-seat
   - https://www.bajajauto.com/en-bd/bikes/pulsar-n160-td
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-n160_twin_disc.pdf
+  - Maintenance (manual, IN, checked 2026-12): Bajaj Pulsar N160 Twin Disc Owner's Manual (Doc 71120211 Rev 06, Jan 2026) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-n160_twin_disc.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,25,000, ~3 yr ৳2,10,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-n160
 - **Pulsar NS160** (FI ABS) — ৳1,20,000 as of 2026-10 (used market)
   - Price: https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-ns-160
   - https://bikebd.com/price/bajaj-pulsar-ns160-fi-abs
   - https://www.bikebd.com/info/bajaj-pulsar-ns160-bike-price-in-bd
+  - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/pulsar_ns160_single-channel_om.pdf
+  - Maintenance (manual, IN, checked 2026-12): Bajaj Pulsar NS160 BS VI Owner's Manual (Doc 71120234 Rev 01, Jul 2025) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/pulsar_ns160_single-channel_om.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,95,000, ~3 yr ৳1,30,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-ns-160
 - **Avenger Street 160** (ABS) — ৳2,74,000 as of 2026-09
   - Price: https://www.bikebd.com/price/bajaj-avenger-160-abs
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/avenger-160_pd39.pdf
+  - Maintenance (manual, IN, checked 2026-12): Bajaj Avenger 160 Street BS VI Owner's Manual (Doc 71120139 Rev 08, Jan 2026) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/avenger-160_pd39.pdf
 - **Pulsar N250** — ৳3,60,000 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-n250
   - https://www.bikebd.com/price/bajaj-pulsar-n250
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-n250.pdf
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/pulsar/250.pdf
+  - Maintenance (manual, IN, checked 2026-12): Bajaj Pulsar N250 BS VI Owner's Manual (Doc 71120215 Rev 05, Jan 2026) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-n250.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,85,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-n250
 - **Pulsar F250** — ৳3,45,100 as of 2026-12
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-f250
@@ -160,6 +173,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 - **Pulsar 135 LS** — ৳48,000 as of 2026-10 (used market)
   - Price: https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-135-ls
   - https://bikebd.com/price/bajaj-pulsar-135/specifications
+  - https://cdn.bajajauto.com/pdf/pulsar_135.pdf
+  - Maintenance (manual, IN, checked 2026-12): Bajaj Pulsar 135 LS Owner's Manual (BS IV edition) — https://cdn.bajajauto.com/pdf/pulsar_135.pdf
 
 ### GPX
 
@@ -556,6 +571,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/brand/tvs
   - https://www.motorcycle.com.bd/tvs-radeon-110/
   - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/Radeon/TVS-Radeon.pdf
+  - Maintenance (manual, IN, checked 2026-12): TVS Radeon User Manual — https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/Radeon/TVS-Radeon.pdf
 - **Stryker 125** — ৳1,44,999 as of 2026-09
   - Price: https://www.bikebd.com/price/tvs-stryker-price-in-bangladesh
   - https://www.bikebd.com/brand/tvs
@@ -567,6 +583,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikewale.com/tvs-bikes/raider-125/mileage/
   - https://www.bikebd.com/brand/tvs
   - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/Raider/TVS-Raider.pdf
+  - Maintenance (manual, IN, checked 2026-12): TVS Raider 125 User Manual — https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/Raider/TVS-Raider.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,30,000, ~3 yr ৳1,15,000 — https://bikroy.com/bn/motorcycles-and-scooters/tvs-raider-125, https://bikroy.com/bn/motorcycles-and-scooters/tvs-raider-125-2025
   - Photo: MotorideSA, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:TVS_Raider_125.jpg
 - **Apache RTR 160 2V** (Refresh (X-Connect)) — ৳1,99,900 as of 2026-09
@@ -574,6 +591,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/brand/tvs
   - https://deshibiker.com/tvs-apache-rtr-160-2v-xonnect-edition/
   - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-2V---with-Ride-Mode---Non-Connected-Cluster.pdf
+  - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-2V.pdf
+  - Maintenance (manual, IN, checked 2026-12): TVS Apache RTR 160 2V User Manual — https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-2V.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,65,000, ~3 yr ৳1,35,000 — https://bikroy.com/bn/motorcycles-and-scooters/tvs-apache-rtr-160-2v-2025, https://bikroy.com/bn/motorcycles-and-scooters/tvs-apache-rtr-160-2v-2023
 - **Apache RTR 160 4V** (Single Channel ABS) — ৳2,47,900 as of 2026-09
   - Price: https://www.bikebd.com/price/new-tvs-apache-rtr-160-4v-single-channel-abs
@@ -581,6 +600,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/brand/tvs
   - https://www.motorcyclebd.com/tvs-apache-rtr-160-4v-smartxconnect-abs/
   - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-4V---with-Ride-Mode---Non-Connected-Cluster.pdf
+  - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-4V---with-Ride-Mode---Connected-Cluster.pdf
+  - Maintenance (manual, IN, checked 2026-12): TVS Apache RTR 160 4V (Ride Mode, Connected Cluster) User Manual — https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-4V---with-Ride-Mode---Connected-Cluster.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,85,000, ~3 yr ৳1,50,000 — https://bikroy.com/bn/motorcycles-and-scooters/tvs-apache-rtr-160-4v, https://bikroy.com/bn/motorcycles-and-scooters/tvs-apache-rtr-160-4v-2025
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Apache_RTR_160_4V.jpg
 - **Ntorq 125** — ৳2,04,900 as of 2026-09
@@ -588,6 +609,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/brand/tvs
   - https://www.motorcyclebd.com/tvs-ntorq-125/
   - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Scooters/Ntorq/TVS-Ntorq---Non-Connected-cluster.pdf
+  - Maintenance (manual, IN, checked 2026-12): TVS Ntorq 125 (Non-Connected Cluster) User Manual — https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Scooters/Ntorq/TVS-Ntorq---Non-Connected-cluster.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,85,000, ~3 yr ৳1,70,000 — https://bikroy.com/bn/motorcycles-and-scooters/tvs-ntorq-125-2025, https://bikroy.com/bn/motorcycles-and-scooters/tvs-ntorq-125-2023
   - Photo: M.parvage, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:TVS_Ntorq_125_blue.jpg
 
