@@ -6955,7 +6955,8 @@
    "https://www.yamahabd.com/products/yamaha-saluto-125-ubs",
    "https://www.bikebd.com/price/yamaha-saluto-125-ubs",
    "https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/2LP-F8199-EF_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/2LP-F8199-EF_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "প্রতিটা লিটার যারা হিসাব করেন, তাদের জন্য Yamaha-র সাশ্রয়ী ১২৫।",
@@ -7012,6 +7013,43 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:2015_Yamaha_YC125-4_Saluto.JPG"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (Saluto page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 4000,
+     "maxKm": 4000,
+     "maxDays": 120
+    },
+    {
+     "minKm": 8000,
+     "maxKm": 8000,
+     "maxDays": 240
+    },
+    {
+     "minKm": 12000,
+     "maxKm": 12000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 3000,
+     "days": 100
+    }
+   }
   }
  },
  {
@@ -7135,7 +7173,8 @@
   "sources": [
    "https://www.bikebd.com/price/yamaha-fazer-price-in-bangladesh",
    "https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/2WS-F8199-E5_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/2WS-F8199-E5_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "যারা প্রতি মাসে হাইওয়েতে যান, তাদের জন্য হাফ-ফেয়ার্ড FZ।",
@@ -7185,6 +7224,53 @@
    "sources": [
     "https://bikroy.com/bn/motorcycles-and-scooters/yamaha-fazer-fi-v2"
    ]
+  },
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (Fazer FI page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 3000,
+     "maxKm": 3000,
+     "maxDays": 130
+    },
+    {
+     "minKm": 6000,
+     "maxKm": 6000,
+     "maxDays": 230
+    },
+    {
+     "minKm": 9000,
+     "maxKm": 9000,
+     "maxDays": 330
+    },
+    {
+     "minKm": 12000,
+     "maxKm": 12000,
+     "maxDays": 430
+    },
+    {
+     "minKm": 15000,
+     "maxKm": 15000,
+     "maxDays": 530
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 3000,
+     "days": 100
+    }
+   }
   }
  },
  {
@@ -7312,7 +7398,8 @@
    "https://library.ymcapps.net/library/om/contents/pdf/10/BJE-F819V-E2_02.pdf",
    "https://www.bikebd.com/price/yamaha-fz-s-fi-hybrid-2025",
    "https://online91.thedailystar.net/business/news/aci-motors-launches-yamaha-hybrid-motorcycle-4083056",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/BST-F819V-E1_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/BST-F819V-E1_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "বাংলাদেশে 'কোন ১৫০cc কিনব?' — এই প্রশ্নের ডিফল্ট উত্তর।",
@@ -7398,7 +7485,59 @@
     "rearDisc": true,
     "priceSource": "https://www.yamahabd.com/products/yamaha-fzs-fi-hybrid"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (FZS-FI V4 page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 4000,
+     "maxKm": 4000,
+     "maxDays": 150
+    },
+    {
+     "minKm": 7000,
+     "maxKm": 7000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 390
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 3000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 16000
+    },
+    "sparkPlug": {
+     "km": 13000
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 500
+    },
+    "chainTension": {
+     "km": 500
+    }
+   }
+  }
  },
  {
   "id": "yamaha-fzs-v2-dd",
@@ -7523,7 +7662,8 @@
    "https://bikebd.com/price/fzs-v2-price-in-bd",
    "https://bikebd.com/price/fzs-v2-price-in-bd/color",
    "https://www.yamahabd.com/products",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/2GS-F8199-EC_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/2GS-F8199-EC_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "FZ পাওয়ার সবচেয়ে সস্তা পথ: পুরনো ডিজাইন, একই সহজ ইঞ্জিন, ABS নেই।",
@@ -7563,7 +7703,44 @@
    "fz v2",
    "fzs dd",
    "fzs double disc"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (FZ-S FI page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 4000,
+     "maxKm": 4000,
+     "maxDays": 150
+    },
+    {
+     "minKm": 7000,
+     "maxKm": 7000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 390
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 3000,
+     "days": 120
+    }
+   }
+  }
  },
  {
   "id": "yamaha-fz-x",
@@ -7687,7 +7864,8 @@
   "sources": [
    "https://www.bikebd.com/price/yamaha-fz-x-price-in-bangladesh",
    "https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/BKH-F819V-E1_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/BKH-F819V-E1_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "নিও-রেট্রো সাজে একটা FZ, সিটটা আরও আরামের।",
@@ -7737,6 +7915,58 @@
    "sources": [
     "https://bikroy.com/bn/motorcycles-and-scooters/yamaha-fz-x"
    ]
+  },
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (FZ-X page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 4000,
+     "maxKm": 4000,
+     "maxDays": 150
+    },
+    {
+     "minKm": 7000,
+     "maxKm": 7000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 390
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 3000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 16000
+    },
+    "sparkPlug": {
+     "km": 13000
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 500
+    },
+    "chainTension": {
+     "km": 500
+    }
+   }
   }
  },
  {
@@ -7860,7 +8090,8 @@
    "https://www.bikebd.com/price/yamaha-fz-25",
    "https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/",
    "https://www.yamahabd.com/products/yamaha-fz-25/",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/B9X-F819V-E1_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/B9X-F819V-E1_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "স্পোর্টবাইকের কষ্ট ছাড়া হাইওয়েতে আরামে ক্রুজ করার ২৫০।",
@@ -7901,7 +8132,39 @@
    "fz 250",
    "yamaha fz25"
   ],
-  "outlierNote": "A 250cc bike in a street category dominated by 125-160cc bikes; Yamaha BD's page shows ৳3,99,000 against bikebd's ৳4,02,000, so it is genuinely premium, not a data error."
+  "outlierNote": "A 250cc bike in a street category dominated by 125-160cc bikes; Yamaha BD's page shows ৳3,99,000 against bikebd's ৳4,02,000, so it is genuinely premium, not a data error.",
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (FZ25 page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 60
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 5000,
+     "maxDays": 180
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 360
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 5000,
+     "days": 180
+    }
+   }
+  }
  },
  {
   "id": "yamaha-r15-v4",
@@ -8029,7 +8292,8 @@
    "https://www.bikebd.com/price/r15-v4-price-in-bangladesh",
    "https://www.bikebd.com/price/yamaha-r15m-price-in-bangladesh",
    "https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/BPD-F819V-E3_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/BPD-F819V-E3_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "বাংলাদেশের ড্রিম বাইক: ১৫০cc স্পোর্টবাইকের বেঞ্চমার্ক।",
@@ -8083,6 +8347,61 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_R15_v4_bike.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (R15 V4 page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 5000,
+     "maxDays": 150
+    },
+    {
+     "minKm": 9000,
+     "maxKm": 9000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 13000,
+     "maxKm": 13000,
+     "maxDays": 390
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 17000
+    },
+    "sparkPlug": {
+     "km": 17000
+    },
+    "radiatorCoolant": {
+     "days": 730
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 500
+    },
+    "chainTension": {
+     "km": 500
+    }
+   }
   }
  },
  {
@@ -8208,7 +8527,8 @@
    "https://www.yamahabd.com/products/yamaha-r15-v3",
    "https://www.bikebd.com/price/r15-v3-indian-version-price-in-bd",
    "https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/B9E-F8199-E1_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/B9E-F8199-E1_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "V4-এর চেয়ে ~৳85k কমে R15-এর থ্রিল।",
@@ -8266,6 +8586,48 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_R15_V3.0.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (R15 V3 page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 4000,
+     "maxKm": 4000,
+     "maxDays": 120
+    },
+    {
+     "minKm": 7000,
+     "maxKm": 7000,
+     "maxDays": 210
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 300
+    },
+    {
+     "minKm": 13000,
+     "maxKm": 13000,
+     "maxDays": 390
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 3000,
+     "days": 90
+    }
+   }
   }
  },
  {
@@ -8391,7 +8753,8 @@
    "https://www.bikebd.com/price/yamaha-mt-15-version-20",
    "https://www.bikebd.com/price/yamaha-mt-15-price-in-bangladesh",
    "https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/BXF-F819V-E6_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/BXF-F819V-E6_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "R15-এর ইঞ্জিন, সোজা হ্যান্ডেলবার, আর হুইলি মারার মেজাজ।",
@@ -8448,6 +8811,61 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_MT_15_Green_version.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (MT-15 page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 5000,
+     "maxDays": 150
+    },
+    {
+     "minKm": 9000,
+     "maxKm": 9000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 13000,
+     "maxKm": 13000,
+     "maxDays": 390
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 17000
+    },
+    "sparkPlug": {
+     "km": 17000
+    },
+    "radiatorCoolant": {
+     "days": 730
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 500
+    },
+    "chainTension": {
+     "km": 500
+    }
+   }
   }
  },
  {
@@ -8571,7 +8989,8 @@
   "sources": [
    "https://www.bikebd.com/price/yamaha-xsr-155-price-in-bangladesh",
    "https://www.tbsnews.net/companies/aci-motors-introduces-yamaha-xsr-155-220432",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/DD4-F819V-E0_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/DD4-F819V-E0_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "নিও-রেট্রো লুক, ভেতরে R15-এর হার্ট।",
@@ -8618,6 +9037,61 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_XSR_155.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (XSR 155 page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 5000,
+     "maxKm": 5000,
+     "maxDays": 150
+    },
+    {
+     "minKm": 9000,
+     "maxKm": 9000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 13000,
+     "maxKm": 13000,
+     "maxDays": 390
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 17000
+    },
+    "sparkPlug": {
+     "km": 17000
+    },
+    "radiatorCoolant": {
+     "days": 730
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "chain": {
+     "km": 500
+    },
+    "chainTension": {
+     "km": 500
+    }
+   }
   }
  },
  {
@@ -8747,7 +9221,8 @@
    "https://www.motorcycle.com.bd/yamaha-ray-zr-street-rally-125-fi/",
    "https://www.motorcyclefair.com/yamaha-ray-zr-street-rally-125-fi/",
    "https://www.motorcyclebd.com/yamaha-ray-zr-street-rally-125-fi/",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/BKX-F819V-E2_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/BKX-F819V-E2_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "জ্যামে ভরা ঢাকার জন্য হালকা, স্পোর্টি একটা ১২৫ স্কুটার।",
@@ -8788,7 +9263,55 @@
    "rayzr",
    "ray zr 125",
    "ray z"
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (RayZR 125 Fi Hybrid page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 4000,
+     "maxKm": 4000,
+     "maxDays": 150
+    },
+    {
+     "minKm": 7000,
+     "maxKm": 7000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 390
+    }
+   ],
+   "items": {
+    "oilChange": {
+     "km": 6000
+    },
+    "airFilter": {
+     "km": 16000
+    },
+    "valveClearance": {
+     "km": 6000
+    },
+    "driveBelt": {
+     "km": 24000
+    },
+    "brakeFluid": {
+     "days": 730
+    }
+   }
+  }
  },
  {
   "id": "yamaha-aerox-155",
@@ -8913,7 +9436,8 @@
    "https://www.yamahabd.com/products/yamaha-aerox-155",
    "https://www.bikebd.com/price/yamaha-aerox-155",
    "https://www.tbsnews.net/node/748346",
-   "https://library.ymcapps.net/library/om/contents/pdf/10/BLV-F819V-E2_02.pdf"
+   "https://library.ymcapps.net/library/om/contents/pdf/10/BLV-F819V-E2_02.pdf",
+   "https://www.yamaha-motor-india.com/service-schedule.html"
   ],
   "bn": {
    "tagline": "গিয়ার বদলাতে যাদের বিরক্তি, তাদের জন্য R15-এর টেকওয়ালা ম্যাক্সি-স্কুটার।",
@@ -8960,6 +9484,57 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:2021_Yamaha_Aerox_155_ABS.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (Aerox 155 page)",
+    "url": "https://www.yamaha-motor-india.com/service-schedule.html",
+    "region": "IN",
+    "kind": "coupon",
+    "checkedAt": "2026-12"
+   },
+   "freeServices": [
+    {
+     "minKm": 1000,
+     "maxKm": 1000,
+     "maxDays": 30
+    },
+    {
+     "minKm": 4000,
+     "maxKm": 4000,
+     "maxDays": 150
+    },
+    {
+     "minKm": 7000,
+     "maxKm": 7000,
+     "maxDays": 270
+    },
+    {
+     "minKm": 10000,
+     "maxKm": 10000,
+     "maxDays": 390
+    }
+   ],
+   "items": {
+    "airFilter": {
+     "km": 16000
+    },
+    "sparkPlug": {
+     "km": 13000
+    },
+    "valveClearance": {
+     "km": 6000
+    },
+    "driveBelt": {
+     "km": 25000
+    },
+    "radiatorCoolant": {
+     "days": 730
+    },
+    "brakeFluid": {
+     "days": 730
+    }
+   }
   }
  },
  {
@@ -9592,7 +10167,8 @@
    "https://www.bikebd.com/price/suzuki-gixxer-abs-price-in-bangladesh",
    "https://www.bikebd.com/price/suzuki-gixxer-fi-disc",
    "https://www.suzuki.com.bd/",
-   "https://www.bikebd.com/price/suzuki-gixxer-carb-disc"
+   "https://www.bikebd.com/price/suzuki-gixxer-carb-disc",
+   "https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-150.pdf"
   ],
   "bn": {
    "tagline": "FZS-এর প্রতিদ্বন্দ্বী, লুক আরও শার্প আর ইঞ্জিন আরও চটপটে।",
@@ -9685,7 +10261,58 @@
     "rearDisc": true,
     "priceSource": "https://suzuki.com.bd/product/gixxer"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Suzuki Philippines GSX150FZA/GSX150RL/GSX150FRL (Gixxer 150) Owner's Manual, Maintenance Chart p.6-4",
+    "url": "https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-150.pdf",
+    "region": "PH",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "oilFilter": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 8000
+    },
+    "valveClearance": {
+     "km": 4000,
+     "days": 120
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 4000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "frontDiscPads": {
+     "km": 4000,
+     "days": 120
+    },
+    "clutchCable": {
+     "km": 4000,
+     "days": 120
+    },
+    "throttleCables": {
+     "km": 4000,
+     "days": 120
+    }
+   }
+  }
  },
  {
   "id": "suzuki-gixxer-sf-fi-abs",
@@ -9802,7 +10429,8 @@
   "sources": [
    "https://suzuki.com.bd/product/gixxer-sf",
    "https://www.bikebd.com/price/suzuki-gixxer-sf-price-in-bangladesh",
-   "https://www.suzuki.com.bd/"
+   "https://www.suzuki.com.bd/",
+   "https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-150.pdf"
   ],
   "bn": {
    "tagline": "R15-এর অর্ধেক দামে ফুল-ফেয়ারিং লুক।",
@@ -9869,7 +10497,58 @@
     "priceBDT": 332950,
     "priceSource": "https://www.suzuki.com.bd/bikes"
    }
-  ]
+  ],
+  "maintenance": {
+   "source": {
+    "title": "Suzuki Philippines GSX150FZA/GSX150RL/GSX150FRL (Gixxer 150) Owner's Manual, Maintenance Chart p.6-4",
+    "url": "https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-150.pdf",
+    "region": "PH",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "oilFilter": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 12000
+    },
+    "sparkPlug": {
+     "km": 8000
+    },
+    "valveClearance": {
+     "km": 4000,
+     "days": 120
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 4000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "frontDiscPads": {
+     "km": 4000,
+     "days": 120
+    },
+    "clutchCable": {
+     "km": 4000,
+     "days": 120
+    },
+    "throttleCables": {
+     "km": 4000,
+     "days": 120
+    }
+   }
+  }
  },
  {
   "id": "suzuki-gixxer-250",
@@ -9987,7 +10666,8 @@
    "https://www.suzuki.com.bd/news/suzuki-bangladesh-unveils-motogp-inspired-fastest-250cc-bikes-the-suzuki-gixxer-250-and-gixxer-sf-250-qx80cbtw",
    "https://www.rokomari.com/product/358551/suzuki-ecstar-r5000-10w-40-mineral-1-liter",
    "https://bongshal.com/product/suzuki-ecstar-10w-40-4t-engine-oil",
-   "https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/"
+   "https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/",
+   "https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-250FSF.pdf"
   ],
   "bn": {
    "tagline": "বাংলাদেশের লিগ্যাল মার্কেটে সবচেয়ে ভ্যালু-ফর-মানি ২৫০।",
@@ -10043,7 +10723,58 @@
    ]
   },
   "priceNote": "A 250cc bike in a street category dominated by 125-160cc bikes; Suzuki BD lists it from ৳3,79,950 (launch article Dec 2024 said ৳3,99,950), and the SF 250 is higher.",
-  "outlierNote": "A 250cc bike in a street category dominated by 125-160cc bikes; price confirmed on Suzuki BD's own price list (Oct 2026)."
+  "outlierNote": "A 250cc bike in a street category dominated by 125-160cc bikes; price confirmed on Suzuki BD's own price list (Oct 2026).",
+  "maintenance": {
+   "source": {
+    "title": "Suzuki Philippines GSX250RL/RLX (Gixxer 250 / SF 250) Owner's Manual, Maintenance Chart p.6-4",
+    "url": "https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-250FSF.pdf",
+    "region": "PH",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "oilFilter": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 10000
+    },
+    "valveClearance": {
+     "km": 4000,
+     "days": 120
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 4000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "frontDiscPads": {
+     "km": 4000,
+     "days": 120
+    },
+    "clutchCable": {
+     "km": 4000,
+     "days": 120
+    },
+    "throttleCables": {
+     "km": 4000,
+     "days": 120
+    }
+   }
+  }
  },
  {
   "id": "suzuki-gixxer-sf-250",
@@ -10161,7 +10892,8 @@
    "https://www.bikebd.com/price/suzuki-gixxer-sf-250",
    "https://www.rokomari.com/product/358551/suzuki-ecstar-r5000-10w-40-mineral-1-liter",
    "https://bongshal.com/product/suzuki-ecstar-10w-40-4t-engine-oil",
-   "https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/"
+   "https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/",
+   "https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-250FSF.pdf"
   ],
   "bn": {
    "tagline": "R15-এর চেয়ে কম দামে আসল ২৫০cc স্পোর্ট-ট্যুরার।",
@@ -10222,6 +10954,57 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_Gixxer_Sf250_%E3%83%88%E3%83%AA%E3%83%88%E3%83%B3%E3%83%96%E3%83%AB%E3%83%BC.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Suzuki Philippines GSX250RL/RLX (Gixxer 250 / SF 250) Owner's Manual, Maintenance Chart p.6-4",
+    "url": "https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-250FSF.pdf",
+    "region": "PH",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 4000,
+     "days": 120
+    },
+    "oilFilter": {
+     "km": 4000,
+     "days": 120
+    },
+    "airFilter": {
+     "km": 15000
+    },
+    "sparkPlug": {
+     "km": 10000
+    },
+    "valveClearance": {
+     "km": 4000,
+     "days": 120
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 4000,
+     "days": 120
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "frontDiscPads": {
+     "km": 4000,
+     "days": 120
+    },
+    "clutchCable": {
+     "km": 4000,
+     "days": 120
+    },
+    "throttleCables": {
+     "km": 4000,
+     "days": 120
+    }
+   }
   }
  },
  {
@@ -10354,7 +11137,8 @@
    "https://www.rokomari.com/product/358551/suzuki-ecstar-r5000-10w-40-mineral-1-liter",
    "https://bongshal.com/product/suzuki-ecstar-10w-40-4t-engine-oil",
    "https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/",
-   "https://www.suzukimotorcycle.co.in/owner-manuals/download/1"
+   "https://www.suzukimotorcycle.co.in/owner-manuals/download/1",
+   "https://mc.suzuki.com.ph/wp-content/uploads/2023/11/DS250-V-Strom-250SX.pdf"
   ],
   "bn": {
    "tagline": "Gixxer 250-এর ইঞ্জিন, লম্বা আর আরামদায়ক ট্যুরিং বডিতে।",
@@ -10409,6 +11193,59 @@
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_507.jpg"
+  },
+  "maintenance": {
+   "source": {
+    "title": "Suzuki Philippines DS250 (V-Strom 250SX) Owner's Manual, Maintenance Chart p.3-6",
+    "url": "https://mc.suzuki.com.ph/wp-content/uploads/2023/11/DS250-V-Strom-250SX.pdf",
+    "region": "PH",
+    "kind": "manual",
+    "checkedAt": "2026-12"
+   },
+   "items": {
+    "oilChange": {
+     "km": 5000,
+     "days": 365
+    },
+    "oilFilter": {
+     "km": 10000,
+     "days": 730
+    },
+    "airFilter": {
+     "km": 15000,
+     "days": 1095
+    },
+    "sparkPlug": {
+     "km": 10000,
+     "days": 730
+    },
+    "valveClearance": {
+     "km": 5000,
+     "days": 365
+    },
+    "chain": {
+     "km": 1000
+    },
+    "chainTension": {
+     "km": 5000,
+     "days": 365
+    },
+    "brakeFluid": {
+     "days": 730
+    },
+    "frontDiscPads": {
+     "km": 5000,
+     "days": 365
+    },
+    "clutchCable": {
+     "km": 5000,
+     "days": 365
+    },
+    "throttleCables": {
+     "km": 5000,
+     "days": 365
+    }
+   }
   }
  },
  {

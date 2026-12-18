@@ -15,11 +15,13 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 | bajajauto.com | 37 |
 | bdhonda.com | 33 |
 | heromotocorp.com | 26 |
+| yamaha-motor-india.com | 24 |
 | suzuki.com.bd | 24 |
 | yamahabd.com | 20 |
 | royalenfield.com | 20 |
 | library.ymcapps.net | 13 |
 | motorcyclevalley.com | 11 |
+| mc.suzuki.com.ph | 10 |
 | waltonbd.com | 9 |
 | motorcyclebd.com | 8 |
 | cdn.bajajauto.com | 6 |
@@ -479,6 +481,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/suzuki-gixxer-fi-disc
   - https://www.suzuki.com.bd/
   - https://www.bikebd.com/price/suzuki-gixxer-carb-disc
+  - https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-150.pdf
+  - Maintenance (manual, PH, checked 2026-12): Suzuki Philippines GSX150FZA/GSX150RL/GSX150FRL (Gixxer 150) Owner's Manual, Maintenance Chart p.6-4 — https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-150.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,50,000, ~3 yr ৳2,15,000 — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-fi-abs
   - Photo: NahidHossain, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Suzuki_Gixxer_155cc_DD_black_edition.jpg
 - **Gixxer SF** (FI ABS) — ৳3,32,950 as of 2026-12
@@ -486,6 +490,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://suzuki.com.bd/product/gixxer-sf
   - https://www.bikebd.com/price/suzuki-gixxer-sf-price-in-bangladesh
   - https://www.suzuki.com.bd/
+  - https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-150.pdf
+  - Maintenance (manual, PH, checked 2026-12): Suzuki Philippines GSX150FZA/GSX150RL/GSX150FRL (Gixxer 150) Owner's Manual, Maintenance Chart p.6-4 — https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-150.pdf
   - Used asking prices (2026-10): ~1 yr ৳3,00,000, ~3 yr ৳2,65,000 — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-sf
 - **Gixxer 250** — ৳3,79,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
@@ -495,6 +501,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.rokomari.com/product/358551/suzuki-ecstar-r5000-10w-40-mineral-1-liter
   - https://bongshal.com/product/suzuki-ecstar-10w-40-4t-engine-oil
   - https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/
+  - https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-250FSF.pdf
+  - Maintenance (manual, PH, checked 2026-12): Suzuki Philippines GSX250RL/RLX (Gixxer 250 / SF 250) Owner's Manual, Maintenance Chart p.6-4 — https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-250FSF.pdf
   - Used asking prices (2026-10): ~1 yr ৳3,40,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-250
 - **Gixxer SF 250** — ৳4,29,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
@@ -503,6 +511,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.rokomari.com/product/358551/suzuki-ecstar-r5000-10w-40-mineral-1-liter
   - https://bongshal.com/product/suzuki-ecstar-10w-40-4t-engine-oil
   - https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/
+  - https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-250FSF.pdf
+  - Maintenance (manual, PH, checked 2026-12): Suzuki Philippines GSX250RL/RLX (Gixxer 250 / SF 250) Owner's Manual, Maintenance Chart p.6-4 — https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-250FSF.pdf
   - Used asking prices (2026-10): ~1 yr ৳3,55,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-sf-250
   - Photo: ShunyaIshiwatari, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Suzuki_Gixxer_Sf250_%E3%83%88%E3%83%AA%E3%83%88%E3%83%B3%E3%83%96%E3%83%AB%E3%83%BC.jpg
 - **V-Strom SX 250** — ৳4,29,950 as of 2026-12
@@ -514,6 +524,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bongshal.com/product/suzuki-ecstar-10w-40-4t-engine-oil
   - https://www.bikepartsbd.com/product/suzuki-gixxer-front-brake-pads/
   - https://www.suzukimotorcycle.co.in/owner-manuals/download/1
+  - https://mc.suzuki.com.ph/wp-content/uploads/2023/11/DS250-V-Strom-250SX.pdf
+  - Maintenance (manual, PH, checked 2026-12): Suzuki Philippines DS250 (V-Strom 250SX) Owner's Manual, Maintenance Chart p.3-6 — https://mc.suzuki.com.ph/wp-content/uploads/2023/11/DS250-V-Strom-250SX.pdf
   - Photo: RuinDig/Yuki Uchida, CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_507.jpg
 - **GSX-R150** (ABS) — ৳5,29,950 as of 2026-12
   - Price: https://www.suzuki.com.bd/bikes
@@ -608,6 +620,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/yamaha-saluto-125-ubs
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/2LP-F8199-EF_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (Saluto page) — https://www.yamaha-motor-india.com/service-schedule.html
   - Used asking prices (2026-10): ~1 yr —, ~3 yr ৳1,15,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-saluto-125
   - Photo: Rainmaker47, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2015_Yamaha_YC125-4_Saluto.JPG
 - **Fazer FI V2** — ৳2,59,000 as of 2026-12
@@ -615,6 +629,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/yamaha-fazer-price-in-bangladesh
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/2WS-F8199-E5_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (Fazer FI page) — https://www.yamaha-motor-india.com/service-schedule.html
   - Used asking prices (2026-10): ~1 yr ৳2,55,000, ~3 yr ৳2,05,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-fazer-fi-v2
 - **FZS FI V4** — ৳2,94,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-fzs-v4
@@ -624,6 +640,8 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/yamaha-fz-s-fi-hybrid-2025
   - https://online91.thedailystar.net/business/news/aci-motors-launches-yamaha-hybrid-motorcycle-4083056
   - https://library.ymcapps.net/library/om/contents/pdf/10/BST-F819V-E1_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (FZS-FI V4 page) — https://www.yamaha-motor-india.com/service-schedule.html
   - Used asking prices (2026-10): ~1 yr ৳2,75,000, ~3 yr ৳2,50,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-fzs-fi-v4, https://bikroy.com/bn/motorcycles-and-scooters/yamaha-yzf-r15-v4
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yamaha_FZS.jpg
 - **FZS V2** (FI Double Disc) — ৳2,33,500 as of 2026-12
@@ -632,11 +650,15 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bikebd.com/price/fzs-v2-price-in-bd/color
   - https://www.yamahabd.com/products
   - https://library.ymcapps.net/library/om/contents/pdf/10/2GS-F8199-EC_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (FZ-S FI page) — https://www.yamaha-motor-india.com/service-schedule.html
 - **FZ-X** — ৳2,97,500 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-fz-x
   - https://www.bikebd.com/price/yamaha-fz-x-price-in-bangladesh
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/BKH-F819V-E1_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (FZ-X page) — https://www.yamaha-motor-india.com/service-schedule.html
   - Used asking prices (2026-10): ~1 yr ৳2,40,000, ~3 yr ৳2,30,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-fz-x
 - **FZ25** — ৳3,85,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-fz-25
@@ -644,18 +666,24 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://www.yamahabd.com/products/yamaha-fz-25/
   - https://library.ymcapps.net/library/om/contents/pdf/10/B9X-F819V-E1_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (FZ25 page) — https://www.yamaha-motor-india.com/service-schedule.html
 - **R15 V4** (Indian-spec) — ৳6,05,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-r15-v4
   - https://www.bikebd.com/price/r15-v4-price-in-bangladesh
   - https://www.bikebd.com/price/yamaha-r15m-price-in-bangladesh
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/BPD-F819V-E3_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (R15 V4 page) — https://www.yamaha-motor-india.com/service-schedule.html
   - Photo: Kamalnath P, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yamaha_R15_v4_bike.jpg
 - **R15 V3** (Indian Dual ABS) — ৳5,19,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-r15-v3
   - https://www.bikebd.com/price/r15-v3-indian-version-price-in-bd
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/B9E-F8199-E1_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (R15 V3 page) — https://www.yamaha-motor-india.com/service-schedule.html
   - Used asking prices (2026-10): ~1 yr ৳4,85,000, ~3 yr ৳4,10,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-r15-v3, https://bikroy.com/bn/motorcycles-and-scooters/yamaha-r15-v3-2025, https://bikroy.com/bn/motorcycles-and-scooters/yamaha-r15-v3-2023
   - Photo: Akshayanil919, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yamaha_R15_V3.0.jpg
 - **MT-15 V2** — ৳5,35,000 as of 2026-12
@@ -664,12 +692,16 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bikebd.com/price/yamaha-mt-15-price-in-bangladesh
   - https://www.motorcyclevalley.com/news/yamaha-bike-price-before-eid-ul-adha-2026/
   - https://library.ymcapps.net/library/om/contents/pdf/10/BXF-F819V-E6_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (MT-15 page) — https://www.yamaha-motor-india.com/service-schedule.html
   - Used asking prices (2026-10): ~1 yr ৳4,25,000, ~3 yr ৳3,55,000 — https://bikroy.com/bn/motorcycles-and-scooters/yamaha-mt-15, https://bikroy.com/bn/motorcycles-and-scooters/yamaha-mt-15-v2
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yamaha_MT_15_Green_version.jpg
 - **XSR155** — ৳5,94,000 as of 2026-12
   - Price: https://www.bikebd.com/price/yamaha-xsr-155-price-in-bangladesh
   - https://www.tbsnews.net/companies/aci-motors-introduces-yamaha-xsr-155-220432
   - https://library.ymcapps.net/library/om/contents/pdf/10/DD4-F819V-E0_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (XSR 155 page) — https://www.yamaha-motor-india.com/service-schedule.html
   - Photo: Bonel14, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yamaha_XSR_155.jpg
 - **Ray ZR 125 Fi** (Hybrid) — ৳2,70,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-ray-zr-125
@@ -679,11 +711,15 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.motorcyclefair.com/yamaha-ray-zr-street-rally-125-fi/
   - https://www.motorcyclebd.com/yamaha-ray-zr-street-rally-125-fi/
   - https://library.ymcapps.net/library/om/contents/pdf/10/BKX-F819V-E2_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (RayZR 125 Fi Hybrid page) — https://www.yamaha-motor-india.com/service-schedule.html
 - **Aerox 155** — ৳5,25,000 as of 2026-12
   - Price: https://www.yamahabd.com/products/yamaha-aerox-155
   - https://www.bikebd.com/price/yamaha-aerox-155
   - https://www.tbsnews.net/node/748346
   - https://library.ymcapps.net/library/om/contents/pdf/10/BLV-F819V-E2_02.pdf
+  - https://www.yamaha-motor-india.com/service-schedule.html
+  - Maintenance (coupon, IN, checked 2026-12): Yamaha Motor India: Recommended Service Schedule & Periodic Maintenance Chart (Aerox 155 page) — https://www.yamaha-motor-india.com/service-schedule.html
   - Photo: Chanokchon, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Yamaha_Aerox_155_ABS.jpg
 - **RX100** — ৳45,000 as of 2026-10 (used market)
   - Price: https://bikroy.com/bn/ads/bangladesh/motorbikes-scooters/yamaha/rx
