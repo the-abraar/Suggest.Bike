@@ -6,7 +6,10 @@ import { AlertTriangle, ArrowRight, Calculator, Check, ChevronRight, ExternalLin
 import {
   CATEGORIES,
   SCORE_LABELS,
+  MAINTENANCE_ITEM_LABELS,
+  MAINTENANCE_ITEM_ORDER,
   absLabel,
+  bnDigits,
   bnNumerals,
   brakeLabel,
   ccLabel,
@@ -15,8 +18,10 @@ import {
   formatLakh,
   fullName,
   HAS_NETWORKS,
+  maintenanceIntervalText,
   networkFor,
   partLabel,
+  periodicServiceIntervalKm,
   similarBikes,
 } from "@/lib/bikes";
 import { DEFAULT_COST_INPUT, onRoadPrice, ownershipCost } from "@/lib/cost";
@@ -70,6 +75,7 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
     const reportHref = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent(reportTitle)}&body=${encodeURIComponent(reportBody)}`;
   const ev = bike.ev;
   const oil = bike.engineOil;
+  const serviceKm = periodicServiceIntervalKm(bike);
   const braking: [string, string] = [tx("Braking", "ব্রেকিং"), bike.brakes.abs === "none" ? tx("No ABS", "ABS নেই") : bike.brakes.abs === "cbs" ? "CBS" : bike.brakes.abs === "dual" ? tx("2-ch ABS", "২-চ্যানেল ABS") : tx("1-ch ABS", "১-চ্যানেল ABS")];
   const keySpecs: [string, string, string?][] = ev ? [
     [tx("Real range (estimate)", "আসল রেঞ্জ (অনুমান)"), `${ev.realRangeKm[0]}–${ev.realRangeKm[1]}`, "km"],
@@ -483,7 +489,7 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
                     <td className="px-4 py-3.5 text-ink">
                       {tx("Periodic service", "নিয়মিত সার্ভিস")}
                       <span className="mt-0.5 block text-[12.5px] text-muted">
-                        {tx(`every ~${bike.serviceIntervalKm.toLocaleString("en-IN")} km, incl. engine oil`, `প্রতি ~${bike.serviceIntervalKm.toLocaleString("en-IN")} km, ইঞ্জিন অয়েলসহ`)}
+                        {tx(`every ~${serviceKm.toLocaleString("en-IN")} km, incl. engine oil`, `প্রতি ~${bnDigits(serviceKm.toLocaleString("en-IN"))} km, ইঞ্জিন অয়েলসহ`)}
                       </span>
                       {oil && (
                         <span className="mt-1 block text-[12.5px] leading-snug text-muted">
@@ -508,6 +514,8 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
               </table>
             </div>
           </Section>
+
+          <ServiceScheduleSection bike={bike} />
 
           <BuyAndReport bike={bike} />
 
@@ -600,6 +608,103 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
         </div>
       </section>
     </div>
+  );
+}
+
+const REGION_LABELS: Record<string, { en: string; bn: string }> = {
+  BD: { en: "Bangladesh", bn: "বাংলাদেশ" },
+  IN: { en: "India", bn: "ভারত" },
+  ID: { en: "Indonesia", bn: "ইন্দোনেশিয়া" },
+  TH: { en: "Thailand", bn: "থাইল্যান্ড" },
+  MY: { en: "Malaysia", bn: "মালয়েশিয়া" },
+  JP: { en: "Japan", bn: "জাপান" },
+  CN: { en: "China", bn: "চীন" },
+  TW: { en: "Taiwan", bn: "তাইওয়ান" },
+  UK: { en: "UK", bn: "যুক্তরাজ্য" },
+  EU: { en: "Europe", bn: "ইউরোপ" },
+  US: { en: "USA", bn: "যুক্তরাষ্ট্র" },
+  Global: { en: "Global", bn: "গ্লোবাল" },
+};
+
+/** Owner's manual (or clearly labelled fallback) periodic service schedule and warranty free-service windows. */
+function ServiceScheduleSection({ bike }: { bike: Bike }) {
+  const { lang } = useLang();
+  const tx = useTx();
+  const m = bike.maintenance;
+  if (!m) return null;
+  const s = m.source;
+  const isManual = s.kind === "manual";
+  const reg = REGION_LABELS[s.region]?.[lang] ?? s.region;
+  const kindNote = isManual
+    ? s.region === "BD"
+      ? tx(`${reg} manual`, `${reg} ম্যানুয়াল`)
+      : tx(`${reg} manual — check your BD booklet`, `${reg} ম্যানুয়াল — বাংলাদেশের বইয়ের সাথে মিলিয়ে নিন`)
+    : s.kind === "coupon"
+      ? tx(`Dealer service coupons (${reg}, approx.)`, `ডিলার সার্ভিস কুপন (${reg}, আনুমানিক)`)
+      : tx(`Approximate from owner & dealer reports (${reg})`, `মালিক ও ডিলারদের রিপোর্ট থেকে আনুমানিক (${reg})`);
+  const rows = MAINTENANCE_ITEM_ORDER.filter((k) => m.items[k] !== undefined);
+  return (
+    <Section
+      title={
+        isManual ? (
+          tx("Service schedule (from the owner's manual)", "সার্ভিস সিডিউল (ওনার্স ম্যানুয়াল থেকে)")
+        ) : (
+          <>
+            {tx("Service schedule", "সার্ভিস সিডিউল")}
+            <EstimateBadge />
+          </>
+        )
+      }
+      sub={
+        <>
+          <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-ink">
+            {s.title}
+          </a>
+          {" · "}
+          <span>{kindNote}</span>
+          {" · "}
+          <span>{tx(`checked ${s.checkedAt}`, `যাচাই ${bnDigits(s.checkedAt)}`)}</span>
+        </>
+      }
+    >
+      {m.freeServices && m.freeServices.length > 0 && (
+        <div className="mb-4 flex flex-wrap gap-2">
+          {m.freeServices.map((fs, i) => {
+            const kmRange = `${fs.minKm.toLocaleString("en-IN")}–${fs.maxKm.toLocaleString("en-IN")} km`;
+            const daysPart = fs.maxDays ? (lang === "bn" ? ` / ${bnDigits(String(fs.maxDays))} দিন` : ` / ${fs.maxDays} days`) : "";
+            return (
+              <span key={`${fs.minKm}-${fs.maxKm}`} className="rounded-lg border border-line bg-surface-2/60 px-3 py-1.5 text-[12.5px] text-ink-2 tnum">
+                {lang === "bn"
+                  ? `ফ্রি #${bnDigits(String(i + 1))}: ${bnDigits(kmRange)}${daysPart}`
+                  : `Free #${i + 1}: ${kmRange}${daysPart}`}
+              </span>
+            );
+          })}
+        </div>
+      )}
+      <div className="overflow-hidden rounded-2xl border border-line bg-surface">
+        <table className="w-full text-left text-[14.5px]">
+          <thead>
+            <tr className="border-b border-line bg-surface-2/60 text-[12.5px] text-muted">
+              <th className="px-4 py-3 font-medium">{tx("Check", "কাজ")}</th>
+              <th className="px-4 py-3 text-right font-medium">{tx("Interval", "ব্যবধান")}</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-line">
+            {rows.map((k) => {
+              const label = MAINTENANCE_ITEM_LABELS[k]?.[lang] ?? k;
+              const interval = m.items[k]!;
+              return (
+                <tr key={k}>
+                  <td className="px-4 py-3 text-ink">{label}</td>
+                  <td className="px-4 py-3 text-right font-medium text-ink-2 tnum">{maintenanceIntervalText(interval, lang)}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </Section>
   );
 }
 

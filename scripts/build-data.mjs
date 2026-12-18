@@ -31,9 +31,13 @@ const withRange = (b) => {
 const bikes = JSON.parse(readFileSync(new URL("src/data/bikes.json", root))).map(({ dataNote, ...b }) => withRange(derive(b)));
 
 const index = bikes.map((b) => {
-  const { feel, quirks, braking, mechanicNote, pros, cons, bestFor, sources, priceNote, priceSource, tyres, suspension, bn, parts, variants, outlierNote, engineOil, ...rest } = b;
+  const { feel, quirks, braking, mechanicNote, pros, cons, bestFor, sources, priceNote, priceSource, tyres, suspension, bn, parts, variants, outlierNote, engineOil, maintenance, ...rest } = b;
+  const slimMaintenance = maintenance?.items?.oilChange
+    ? { source: maintenance.source, items: { oilChange: maintenance.items.oilChange } }
+    : undefined;
   return {
     ...rest,
+    ...(slimMaintenance ? { maintenance: slimMaintenance } : {}),
     taglineBn: bn?.tagline,
     parts: parts.map(({ name, priceBDT, availability }) => ({ name, priceBDT, availability })),
   };

@@ -1,6 +1,6 @@
 import guide from "@/data/guide.json";
 import type { BikeLite, Category } from "./types";
-import { avgMileage } from "./bike-utils";
+import { avgMileage, periodicServiceIntervalKm } from "./bike-utils";
 
 export const FUEL = {
   octane: guide.fuel.octane,
@@ -85,9 +85,10 @@ export const DEFAULT_COST_INPUT: CostInput = {
 
 /** Fraction of purchase price kept per year, driven by the resale score (5 → 0.86/yr, 10 → 0.92/yr). */
 /** The fields the cost model reads — satisfied by both full and slim bike records. */
-export type CostBike = Pick<BikeLite, "ev" | "mileageKmpl" | "serviceIntervalKm" | "avgServiceCostBDT" | "engine" | "status" | "priceBDT" | "scores" | "category" | "brakes" | "gears" | "tyrePairBDT" | "usedPrice"> & {
-  parts: Pick<BikeLite["parts"][number], "name" | "priceBDT">[];
-};
+export type CostBike = Pick<BikeLite, "ev" | "mileageKmpl" | "serviceIntervalKm" | "avgServiceCostBDT" | "engine" | "status" | "priceBDT" | "scores" | "category" | "brakes" | "gears" | "tyrePairBDT" | "usedPrice"> &
+  Partial<Pick<BikeLite, "maintenance">> & {
+    parts: Pick<BikeLite["parts"][number], "name" | "priceBDT">[];
+  };
 
 export const yearlyRetention = (b: CostBike) => 0.8 + b.scores.resale * 0.012;
 
@@ -176,7 +177,8 @@ export function ownershipCost(b: CostBike, inp: CostInput) {
   const W = WEAR_KM;
 
   // Wear is pro-rated: a tyre half worn out has cost you half a tyre, even if you haven't replaced it yet.
-  const services = Math.max(km / b.serviceIntervalKm, inp.years * W.minOilChangesPerYear);
+  const serviceKm = periodicServiceIntervalKm(b);
+  const services = Math.max(km / serviceKm, inp.years * W.minOilChangesPerYear);
   const service = services * b.avgServiceCostBDT;
 
   const part = (needle: string) => b.parts.find((p) => p.name.toLowerCase().includes(needle))?.priceBDT;

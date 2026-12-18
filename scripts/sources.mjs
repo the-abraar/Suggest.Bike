@@ -25,7 +25,7 @@ out.push(
 );
 
 // Domain summary
-const allUrls = bikes.flatMap((b) => [b.priceSource, ...b.sources, ...(b.usedPrice?.sources ?? [])]).filter((u) => u?.startsWith("http"));
+const allUrls = bikes.flatMap((b) => [b.priceSource, ...b.sources, ...(b.usedPrice?.sources ?? []), b.maintenance?.source?.url]).filter((u) => u?.startsWith("http"));
 const counts = {};
 for (const u of allUrls) counts[host(u)] = (counts[host(u)] || 0) + 1;
 out.push("## Bike data — by website", "", "| Site | References |", "| --- | ---: |");
@@ -49,6 +49,10 @@ for (const brand of brands) {
     out.push(`  - Price: ${b.priceSource}`);
     const rest = [...new Set(b.sources)].filter((u) => u !== b.priceSource);
     rest.forEach((u) => out.push(`  - ${u}`));
+    if (b.maintenance) {
+      const s = b.maintenance.source;
+      out.push(`  - Maintenance (${s.kind}, ${s.region}, checked ${s.checkedAt}): ${s.title} — ${s.url}`);
+    }
     if (b.usedPrice) {
       const { y1, y3, asOf, sources } = b.usedPrice;
       const fmt = (n) => (n ? `৳${n.toLocaleString("en-IN")}` : "—");

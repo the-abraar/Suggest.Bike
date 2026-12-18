@@ -3,7 +3,7 @@
 import Link from "@/components/LangLink";
 import { useEffect, useMemo, useState } from "react";
 import { Plus, Search, X } from "lucide-react";
-import { BIKES, SCORE_LABELS, avgMileage, bnNumerals, ccLabel, formatBDT, formatLakh, fullName, getBike, mileageText, partLabel, tagline } from "@/lib/bikes";
+import { BIKES, SCORE_LABELS, avgMileage, bnNumerals, ccLabel, formatBDT, formatLakh, fullName, getBike, mileageText, partLabel, periodicServiceIntervalKm, tagline } from "@/lib/bikes";
 import { DEFAULT_COST_INPUT, onRoadPrice, ownershipCost } from "@/lib/cost";
 import { cardEmi } from "@/lib/fund";
 import { isUsedOption } from "@/lib/match";
@@ -269,7 +269,7 @@ function Table({ bikes }: { bikes: BikeLite[] }) {
         { label: tx("Est. resale after 3 years", "৩ বছর পর আনুমানিক রিসেল"), values: costs.map((c) => formatBDT(c.resaleValue, lang)) },
         {
           label: tx("Periodic service", "নিয়মিত সার্ভিস"),
-          values: bikes.map((b) => `${formatBDT(b.avgServiceCostBDT, lang)} / ${b.serviceIntervalKm.toLocaleString("en-IN")} km`),
+          values: bikes.map((b) => `${formatBDT(b.avgServiceCostBDT, lang)} / ${periodicServiceIntervalKm(b).toLocaleString("en-IN")} km`),
         },
       ],
     },
