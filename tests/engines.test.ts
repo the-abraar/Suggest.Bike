@@ -264,11 +264,19 @@ test("payPaths: cash is cheapest, card adds only the fee, loan adds interest; ze
   for (const k of ["cash", "card", "loan"] as const) assert.ok(Number.isFinite(z[k].total) && z[k].total === 0, k);
 });
 test("BRTA: registrationFor picks the right band and totals grow with size", () => {
-  assert.equal(registrationFor(100).totalBDT, 10664);
-  assert.equal(registrationFor(101).totalBDT, 11764);
+  assert.equal(registrationFor(100).totalBDT, 10463);
+  assert.equal(registrationFor(101).totalBDT, 12073);
   assert.equal(registrationFor(0).ccMax, 100);
   assert.equal(registrationFor(99999).ccMax, 375); // above the top band falls back to the last
   for (const cc of [80, 110, 160, 300]) assert.ok(registrationFor(cc).totalBDT10yr > registrationFor(cc).totalBDT);
+});
+test("BRTA: 90 kg or less pays the lighter package, by weight not cc", () => {
+  assert.equal(registrationFor(80, 82).totalBDT, 9313);
+  assert.equal(registrationFor(0, 79).totalBDT10yr, 13913);
+  assert.equal(registrationFor(110, 90).totalBDT, 10923);
+  assert.equal(registrationFor(110, 90).totalBDT10yr, 15523);
+  assert.equal(registrationFor(100, 91).totalBDT, 10463);
+  assert.equal(registrationFor(100).totalBDT, 10463); // unknown weight counts as heavier
 });
 test("cost: retention curve known answers and used-price default", () => {
   const s = (resale: number) => ({ scores: { resale } }) as unknown as CostBike;
@@ -278,6 +286,10 @@ test("cost: retention curve known answers and used-price default", () => {
   assert.equal(defaultUsedPrice(stub), 125000); // 200000*0.86^3 = 127,219 -> nearest 5,000
   assert.equal(defaultUsedPrice({ ...stub, usedPrice: { y1: null, y3: 111000, asOf: "", sources: [] } } as CostBike), 111000);
   assert.equal(defaultUsedPrice({ ...stub, status: "used-only" } as CostBike), 200000);
+  // a ~1-year ask is not a ~3-year price: the curve stands in, capped at y1
+  const y1 = (ask: number) => defaultUsedPrice({ ...stub, usedPrice: { y1: ask, y3: null, asOf: "", sources: [] } } as CostBike);
+  assert.equal(y1(180000), 125000);
+  assert.equal(y1(120000), 120000);
 });
 test("cost: ownershipCost is monotonic in km, years, fuel price; paperwork rules hold", () => {
   const b = bike("bajaj-platina-100");
@@ -291,9 +303,12 @@ test("cost: ownershipCost is monotonic in km, years, fuel price; paperwork rules
   assert.equal(c({ includeDepreciation: false }).depreciation, 0);
   const x = c();
   assert.ok(Math.abs(x.perMonth * 36 - x.total) < 1e-6);
-  // used: no registration cost, hidden-repair reserve = 5% (air-cooled) of what you pay
+  // used: no registration, only road-tax renewals; hidden-repair reserve = 5% (air-cooled) of what you pay
   const u = c({ used: true });
-  assert.equal(u.paperwork, 0);
+  assert.equal(u.paperwork, 2 * 2300); // 3 years, above 100cc
+  assert.equal(c({ used: true, years: 10 }).paperwork, 4 * 2300); // ~3 years old: road tax stops at 10 years from registration
+  const classic = bike("yamaha-rx100"); // used-only classic: past its 10 years of road tax
+  assert.equal(ownershipCost(classic, { ...DEFAULT_COST_INPUT, years: 10 }).paperwork, 0);
   assert.equal(u.hiddenRepairs, u.price * 0.05);
   assert.ok(u.price < b.priceBDT);
   assert.equal(u.hiddenRepairs > 0, true);
@@ -349,8 +364,8 @@ test("cost: 2-year plan renews road tax every 2 years after the first registrati
   for (const id of ["bajaj-platina-100", "bajaj-pulsar-n160"]) {
     const b = bike(id);
     const paper = (years: number) => ownershipCost(b, { ...DEFAULT_COST_INPUT, taxPlan: "2yr", years }).paperwork;
-    const renewal = b.engine.cc <= 100 ? 1150 : 2300; // ROAD_TAX_2YR in src/lib/cost.ts
-    assert.equal(paper(1), registrationFor(b.engine.cc).totalBDT);
+    const renewal = b.weightKg! <= 90 ? 1150 : 2300; // ROAD_TAX_2YR in src/lib/cost.ts
+    assert.equal(paper(1), registrationFor(b.engine.cc, b.weightKg).totalBDT);
     assert.equal(paper(2), paper(1));
     assert.equal(paper(3), paper(1) + renewal);
     assert.equal(paper(4), paper(1) + renewal);
@@ -386,11 +401,11 @@ const n160 = () => {
   return { b, brta: onRoadPrice(b) - b.priceBDT, paths: payPaths({ price: b.priceBDT, brta: onRoadPrice(b) - b.priceBDT, feePct: DEFAULT_FEE_PCT, ...PAY_TERMS }) };
 };
 const near = (x: number, y: number, what: string) => assert.ok(Math.abs(x - y) < 1e-6, `${what}: ${x} vs ${y}`);
-test("B2 scenario: Pulsar N160, 30% down, 24 months — /cost and the quiz both say ৳9,195/mo after ৳96,717 upfront", () => {
+test("B2 scenario: Pulsar N160, 30% down, 24 months — /cost and the quiz both say ৳9,195/mo after ৳97,026 upfront", () => {
   const { b, brta, paths } = n160();
   assert.equal(b.priceBDT, 273600, "fixture: update the expected figures when the N160 price changes");
   assert.equal(Math.round(paths.loan.emi), 9195);
-  assert.equal(Math.round(paths.loan.upfront), 96717);
+  assert.equal(Math.round(paths.loan.upfront), 97026);
   const quiz = emiPlan(b.priceBDT, brta, paths.loan.emi, 24);
   near(quiz.emi, paths.loan.emi, "emi");
   near(quiz.upfront, paths.loan.upfront, "upfront");
@@ -412,17 +427,17 @@ test("N2: a loan (over 12 months) finances at most 70% of the price, so the quiz
   // the ceiling never promises more than ৳20k cash can put down
   assert.ok(emiCeiling(20000, 20000, 24) < 20000 / 0.3);
 });
-test("B2 scenario: 12-month card, no cash — ৳22,800/mo plus ৳15,868 upfront, so a zero-cash buyer cannot get it", () => {
+test("B2 scenario: 12-month card, no cash — ৳22,800/mo plus ৳16,177 upfront, so a zero-cash buyer cannot get it", () => {
   const { b, brta, paths } = n160();
   assert.equal(Math.round(paths.card.emi), 22800);
-  assert.equal(Math.round(paths.card.upfront), 15868); // BRTA 11,764 + 1.5% fee 4,104
+  assert.equal(Math.round(paths.card.upfront), 16177); // BRTA 12,073 + 1.5% fee 4,104
   const quiz = emiPlan(b.priceBDT, brta, 22800, 12);
   assert.equal(quiz.emi, paths.card.emi);
   assert.equal(quiz.upfront, paths.card.upfront);
   const has = (down: number) =>
     matchBikes(A({ payMode: "monthly", down, monthly: 22800, tenure: 12, budget: emiCeiling(down, 22800, 12) }), 1000).some((m) => m.bike.id === b.id);
   assert.equal(has(0), false);
-  assert.equal(has(15868), true);
+  assert.equal(has(16177), true);
 });
 test("quiz and /cost agree: the quiz's plan for a bike equals payPaths for the same price, cash and term", () => {
   for (const id of ["bajaj-platina-100", "bajaj-pulsar-n160", "yamaha-fzs-v2-dd"]) {

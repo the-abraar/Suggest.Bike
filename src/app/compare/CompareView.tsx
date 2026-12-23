@@ -69,7 +69,7 @@ function Compare({ params, pair }: { params: URLSearchParams; pair?: string[] })
             {tx("Side by side, including the things spec sheets leave out. The lowest and highest measured values are marked.", "পাশাপাশি তুলনা — স্পেক শিটে যা থাকে না সেটাও। মাপা মানগুলোর সর্বনিম্ন ও সর্বোচ্চ চিহ্নিত।")}
           </p>
         </div>
-        {bikes.length >= 2 && <ShareButton title={`${bikes.map((b) => b.model).join(" vs ")} — Suggest.Bike`} className="border border-line-strong bg-surface" />}
+        {bikes.length >= 2 && <ShareButton title={`${bikes.map((b) => b.model).join(" vs ")} — Suggest.Bike`} event="share-compare" className="border border-line-strong bg-surface" />}
       </div>
 
       {/* slots */}
@@ -276,9 +276,10 @@ function Table({ bikes }: { bikes: BikeLite[] }) {
     {
       title: tx("Engine & performance", "ইঞ্জিন ও পারফরম্যান্স"),
       rows: [
-        { label: tx("Engine", "ইঞ্জিন"), values: bikes.map((b) => (b.ev ? tx(`Electric · ${b.ev.motorW / 1000} kW motor`, `ইলেকট্রিক · ${b.ev.motorW / 1000} kW মোটর`) : `${ccLabel(b)} · ${b.engine.fuel === "fi" ? "FI" : tx("Carb", "কার্ব")} · ${b.engine.cooling === "oil" ? "air- and oil" : b.engine.cooling}-cooled`)) },
+        { label: tx("Engine", "ইঞ্জিন"), values: bikes.map((b) => (b.ev ? tx(`Electric · ${b.ev.motorW / 1000} kW motor`, `ইলেকট্রিক · ${b.ev.motorW / 1000} kW মোটর`) : `${ccLabel(b)} · ${b.engine.fuel === "fi" ? "FI" : tx("Carb", "কার্ব")} · ${{ air: tx("air-cooled", "এয়ার-কুলড"), oil: tx("air- and oil-cooled", "এয়ার ও অয়েল-কুলড"), liquid: tx("liquid-cooled", "লিকুইড-কুলড") }[b.engine.cooling]}`)) },
         { label: tx("Power", "পাওয়ার"), values: bikes.map((b) => `${b.powerPS} PS`), nums: bikes.map((b) => b.powerPS), better: "high" },
-        { label: tx("Torque", "টর্ক"), values: bikes.map((b) => `${b.torqueNm} Nm`), nums: bikes.map((b) => b.torqueNm), better: "high" },
+        // An EV figure is torque at the wheel, an engine figure is at the crank (before gearing): never rank one against the other.
+        { label: tx("Torque", "টর্ক"), values: bikes.map((b) => (b.ev ? tx(`${b.torqueNm} Nm at the wheel`, `${b.torqueNm} Nm (চাকায়)`) : `${b.torqueNm} Nm`)), nums: bikes.map((b) => (b.ev ? null : b.torqueNm)), better: "high" },
         {
           label: tx("Power-to-weight", "পাওয়ার-টু-ওয়েট"),
           values: bikes.map((b) => `${Math.round((b.powerPS / b.weightKg) * 1000)} PS/t`),

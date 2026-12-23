@@ -115,6 +115,7 @@ function Matchmaker({ params }: { params: URLSearchParams }) {
   const [loaded, setLoaded] = useState(() => !params.toString());
   const tracked = useRef(false); // one "match-results" event per completed quiz; a shared results link is not one
   const vs = getBike(params.get("vs") ?? "");
+  const advance = useRef<ReturnType<typeof setTimeout>>(undefined); // one pending advance, so a double tap cannot skip a question
 
   useEffect(() => {
     const decoded = decodeAnswers(params);
@@ -162,7 +163,8 @@ function Matchmaker({ params }: { params: URLSearchParams }) {
   const shownStep = HAS_NETWORKS || step < WHERE_STEP ? step : step - 1;
   const pickAndNext = <K extends keyof Answers>(k: K, v: Answers[K]) => {
     set(k, v);
-    setTimeout(next, 180);
+    clearTimeout(advance.current);
+    advance.current = setTimeout(next, 180);
   };
 
   return (
@@ -439,7 +441,7 @@ function BudgetStep({ a, set }: { a: Answers; set: <K extends keyof Answers>(k: 
         />
         <div className="mt-4 flex flex-wrap justify-center gap-2">
           {presets.map((v) => (
-            <button key={v} className="chip" data-active={value === v} onClick={() => setValue(v)}>
+            <button key={v} className="chip" data-active={value === v} aria-pressed={value === v} onClick={() => setValue(v)}>
               {monthly ? `${formatBDT(v, lang)}${tx("/mo", "/মাস")}` : formatLakh(v, lang)}
             </button>
           ))}

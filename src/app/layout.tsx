@@ -6,6 +6,7 @@ import { StoreProvider } from "@/lib/store";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CompareTray } from "@/components/CompareTray";
+import { RouteCount } from "@/components/RouteCount";
 import { GOATCOUNTER_CODE, OG_BASE, SITE } from "@/lib/site";
 import { BIKES } from "@/lib/bikes"; // server component: read at build time, not shipped
 
@@ -52,6 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         )}
       </head>
       <body className="min-h-dvh font-sans">
+        {GOATCOUNTER_CODE && <RouteCount />}
         <LangProvider>
           <StoreProvider>
             <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] btn-primary">

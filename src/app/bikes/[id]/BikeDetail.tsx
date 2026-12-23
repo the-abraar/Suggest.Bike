@@ -28,7 +28,7 @@ import { DEFAULT_COST_INPUT, onRoadPrice, ownershipCost } from "@/lib/cost";
 import { cardEmi } from "@/lib/fund";
 import { FuelAgeNote, OfferBox, OfferTag, PriceBadge } from "@/components/Dated";
 import { useLang, useTx } from "@/lib/i18n";
-import { SITE, issueUrl } from "@/lib/site";
+import { SITE, issueUrl, track } from "@/lib/site";
 import { pairBySlug, pairHref, pairSlug, pairsForBike } from "@/lib/curated";
 import type { Bike, Part, ScoreKey } from "@/lib/types";
 import type { PricePoint } from "@/lib/history";
@@ -57,6 +57,11 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
   const tx = useTx();
   const [showPhoto, setShowPhoto] = useState(true);
   const used = bike.status === "used-only";
+  /** "−12%" below the new price; nothing when a used ask is not below it. */
+  const offNew = (ask: number) => {
+    const pct = Math.round((1 - ask / bike.priceBDT) * 100);
+    return pct > 0 ? `−${pct}%` : undefined;
+  };
   const bn = lang === "bn" && bike.bn ? bike.bn : null;
   const txt = {
     tagline: bn?.tagline ?? bike.tagline,
@@ -276,11 +281,11 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
                   </>
                 )}
                 {" · "}
-                <a href={reportHref} className="inline-flex items-center gap-1 underline decoration-line-strong underline-offset-2 hover:text-ink">
+                <a href={reportHref} onClick={() => track("report-price")} className="inline-flex items-center gap-1 underline decoration-line-strong underline-offset-2 hover:text-ink">
                   <Flag size={11} /> {tx("Report wrong price", "ভুল দাম জানান")}
                 </a>
                 {" · "}
-                <a href={issueUrl(reportTitle, reportBody)} target="_blank" rel="noopener noreferrer" className="underline decoration-line-strong underline-offset-2 hover:text-ink">
+                <a href={issueUrl(reportTitle, reportBody)} onClick={() => track("report-price")} target="_blank" rel="noopener noreferrer" className="underline decoration-line-strong underline-offset-2 hover:text-ink">
                   {tx("or on GitHub", "অথবা GitHub-এ")}
                 </a>
               </p>
@@ -291,7 +296,7 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
                 <Link href={`/cost/?bike=${bike.id}`} className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-surface-2 px-3.5 text-[14px] font-medium text-ink-2 hover:bg-surface-3">
                   <Calculator size={16} /> {tx("True cost", "আসল খরচ")}
                 </Link>
-                <ShareButton title={`${fullName(bike)} — Suggest.Bike`} text={txt.tagline} />
+                <ShareButton title={`${fullName(bike)} — Suggest.Bike`} text={txt.tagline} event="share-bike" />
               </div>
             </div>
           </div>
@@ -437,12 +442,12 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
             </div>
           </Section>
 
-          {bike.usedPrice && (bike.usedPrice.y1 || bike.usedPrice.y3) && (
+          {!used && bike.usedPrice && (bike.usedPrice.y1 || bike.usedPrice.y3) && (
             <Section title={tx("Buying it used", "পুরনো কিনলে")} sub={tx("Typical asking prices on bikroy.com for clean bikes with papers. Deals usually close 5–10% lower.", "bikroy.com-এ কাগজসহ ভালো অবস্থার বাইকের সাধারণ চাওয়া দাম। আসল দাম সাধারণত ৫–১০% কমে ঠিক হয়।")}>
               <div className="grid grid-cols-3 gap-px overflow-hidden rounded-2xl border border-line bg-line">
                 <UsedCell k={tx("New", "নতুন")} v={formatBDT(bike.priceBDT, lang)} />
-                <UsedCell k={tx("~1 year old", "~১ বছরের পুরনো")} v={bike.usedPrice.y1 ? formatBDT(bike.usedPrice.y1, lang) : "—"} sub={bike.usedPrice.y1 ? `−${Math.round((1 - bike.usedPrice.y1 / bike.priceBDT) * 100)}%` : undefined} />
-                <UsedCell k={tx("~3 years old", "~৩ বছরের পুরনো")} v={bike.usedPrice.y3 ? formatBDT(bike.usedPrice.y3, lang) : "—"} sub={bike.usedPrice.y3 ? `−${Math.round((1 - bike.usedPrice.y3 / bike.priceBDT) * 100)}%` : undefined} />
+                <UsedCell k={tx("~1 year old", "~১ বছরের পুরনো")} v={bike.usedPrice.y1 ? formatBDT(bike.usedPrice.y1, lang) : "—"} sub={bike.usedPrice.y1 ? offNew(bike.usedPrice.y1) : undefined} />
+                <UsedCell k={tx("~3 years old", "~৩ বছরের পুরনো")} v={bike.usedPrice.y3 ? formatBDT(bike.usedPrice.y3, lang) : "—"} sub={bike.usedPrice.y3 ? offNew(bike.usedPrice.y3) : undefined} />
               </div>
               <p className="mt-2 text-[12.5px] text-faint">
                 {tx("Checked", "যাচাই")} {monthLabel(bike.usedPrice.asOf, lang)} ·{" "}
@@ -782,7 +787,7 @@ function SpecTable({ bike }: { bike: Bike }) {
     [tx("Claimed range", "দাবি করা রেঞ্জ"), `${ev.rangeKm} km`],
     [tx("Real range (estimate)", "আসল রেঞ্জ (অনুমান)"), `${ev.realRangeKm[0]}–${ev.realRangeKm[1]} km`],
     [tx("Charge time", "চার্জ সময়"), tx(`${ev.chargeHours} hours`, `${ev.chargeHours} ঘণ্টা`)],
-    [tx("Max torque", "সর্বোচ্চ টর্ক"), `${bike.torqueNm} Nm`],
+    [tx("Max torque at the wheel", "চাকায় সর্বোচ্চ টর্ক"), `${bike.torqueNm} Nm`],
     [tx("Top speed", "সর্বোচ্চ গতি"), bike.topSpeedKmh ? `${bike.topSpeedKmh} km/h` : undefined],
     [tx("Kerb weight", "কার্ব ওজন"), `${bike.weightKg} kg`],
     [tx("Seat height", "সিটের উচ্চতা"), `${bike.seatHeightMm} mm`],

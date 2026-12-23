@@ -25,12 +25,16 @@ export function FeedbackForm({ kind, bike, post }: { kind: ReportKind; bike?: { 
   const [gotcha, setGotcha] = useState("");
   const [errs, setErrs] = useState<string[]>([]);
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [mailed, setMailed] = useState(false);
+  const [copied, setCopied] = useState(false);
   const set = (k: keyof ReportInput) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => setR({ ...r, [k]: e.target.value });
   const subject = kind === "owner" ? `Owner report: ${bike?.name ?? ""}` : kind === "comment" ? `Comment: ${post?.title ?? ""}` : "Suggest.Bike feedback";
   const body = reportBody(kind, r, bike ?? (post && { id: post.slug, name: post.title }));
   const mailto = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   const route = formRoute(kind, FORM_ENDPOINT);
-  const wa = whatsappUrl(kind === "owner" ? `Owner report: ${bike?.name ?? ""}\n` : "Suggest.Bike feedback:\n");
+  // Whatever is already typed goes along, so switching to WhatsApp does not lose it.
+  const typed = r.message || r.onRoadBDT || r.kmpl || r.showroom || r.month;
+  const wa = whatsappUrl(typed ? `${subject}\n${body}` : kind === "owner" ? `Owner report: ${bike?.name ?? ""}\n` : "Suggest.Bike feedback:\n");
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -43,7 +47,13 @@ export function FeedbackForm({ kind, bike, post }: { kind: ReportKind; bike?: { 
     setErrs(v);
     if (v.length) return;
     track(`form-${kind}`);
-    if (route !== "endpoint") return void (window.location.href = mailto); // "closed" never renders the form
+    if (route !== "endpoint") {
+      // "closed" never renders the form. A phone with no mail app does nothing with mailto:, so show the address too.
+      setMailed(true);
+      setCopied(false);
+      window.location.href = mailto;
+      return;
+    }
     setState("sending");
     try {
       const res = await fetch(FORM_ENDPOINT, {
@@ -130,12 +140,21 @@ export function FeedbackForm({ kind, bike, post }: { kind: ReportKind; bike?: { 
       <div className="flex flex-wrap items-center gap-3">
         <button type="submit" disabled={state === "sending"} className="btn-primary">{state === "sending" ? tx("Sending…", "পাঠানো হচ্ছে…") : tx("Send", "পাঠান")}</button>
         {wa && kind !== "comment" && (
-          <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-secondary">
+          <a href={wa} onClick={() => track("whatsapp-click")} target="_blank" rel="noopener noreferrer" className="btn-secondary">
             {tx("Or message on WhatsApp", "অথবা হোয়াটসঅ্যাপে লিখুন")}
           </a>
         )}
         <span className="text-[12.5px] text-faint">{FORM_ENDPOINT ? (kind === "comment" ? tx("No account needed. Comments are checked before they appear.", "অ্যাকাউন্ট লাগবে না। মন্তব্য যাচাইয়ের পর দেখানো হয়।") : tx("No account needed. No name or phone asked.", "অ্যাকাউন্ট লাগবে না। নাম বা ফোন চাওয়া হয় না।")) : tx("Opens your email app with this filled in.", "এগুলো লেখা অবস্থায় আপনার ইমেইল অ্যাপ খুলবে।")}</span>
       </div>
+      {mailed && (
+        <p role="status" className="text-[14px] text-ink-2">
+          {tx("No email app opened? Send your message to ", "ইমেইল অ্যাপ খোলেনি? আপনার বার্তাটি পাঠান এই ঠিকানায়: ")}
+          <span className="select-all font-medium text-ink">{SITE.contactEmail}</span>{" "}
+          <button type="button" className="text-brand underline underline-offset-2" onClick={() => navigator.clipboard?.writeText(body).then(() => setCopied(true), () => {})}>
+            {copied ? tx("Copied", "কপি হয়েছে") : tx("Copy message", "বার্তা কপি করুন")}
+          </button>
+        </p>
+      )}
       {state === "error" && (
         <p role="alert" className="text-[14px] text-ink-2">
           {tx("Could not send. ", "পাঠানো যায়নি। ")}

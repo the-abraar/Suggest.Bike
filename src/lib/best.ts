@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import guide from "@/data/guide.json";
+import guideBn from "@/data/guide.bn.json";
 import { BIKES, bnDigits, bnNumerals, ccLabel, formatBDT, fullName, mileageText } from "./bikes";
 import { DEFAULT_COST_INPUT, onRoadPrice, ownershipCost, registrationFor } from "./cost";
 import { DEFAULT_ANSWERS, encodeAnswers, matchBikes, registrable, type Answers } from "./match";
@@ -100,8 +101,8 @@ const month = (ym: string, lang: Lang) => new Date(`${ym}-01T00:00:00`).toLocale
 const list = (xs: string[], lang: Lang) => xs.join(lang === "bn" ? ", " : "; ");
 const onRoadLine = (lang: Lang) =>
   pick(lang, [
-    `On-road = ex-showroom price + BRTA registration with a 2-year tax token (${money(REG_ABOVE.totalBDT, "en")} above 100cc, ${money(REG_100.totalBDT, "en")} up to 100cc, as of ${regDay("en")}). Confirm with the showroom before you pay.`,
-    `অন-রোড = শোরুম মূল্য + ২ বছরের ট্যাক্স টোকেনসহ BRTA রেজিস্ট্রেশন (১০০cc-এর বেশি ${money(REG_ABOVE.totalBDT, "bn")}, ১০০cc পর্যন্ত ${money(REG_100.totalBDT, "bn")}, ${regDay("bn")} অনুযায়ী)। টাকা দেওয়ার আগে শোরুমে নিশ্চিত হোন।`,
+    `On-road = ex-showroom price + BRTA registration with a 2-year tax token (bikes over 90 kg: ${money(REG_ABOVE.totalBDT, "en")} above 100cc, ${money(REG_100.totalBDT, "en")} up to 100cc; lighter bikes pay less; as of ${regDay("en")}). Confirm with the showroom before you pay.`,
+    `অন-রোড = শোরুম মূল্য + ২ বছরের ট্যাক্স টোকেনসহ BRTA রেজিস্ট্রেশন (৯০ কেজির বেশি বাইকে ১০০cc-এর বেশি ${money(REG_ABOVE.totalBDT, "bn")}, ১০০cc পর্যন্ত ${money(REG_100.totalBDT, "bn")}; হালকা বাইকে কম; ${regDay("bn")} অনুযায়ী)। টাকা দেওয়ার আগে শোরুমে নিশ্চিত হোন।`,
   ]);
 
 /** The engine's top 5 for an intent, or undefined for an unknown slug. */
@@ -191,7 +192,7 @@ export function list150Page(lang: Lang): Landing {
     ]),
     head: lang === "bn" ? ["বাইক", "cc", "অন-রোড দাম", "শোরুম মূল্য", "মাইলেজ", "দাম যাচাই"] : ["Bike", "cc", "On-road price", "Ex-showroom", "Mileage", "Price checked"],
     rows: bs.map((b) => ({
-      name: fullName(b),
+      name: b.availability === "unconfirmed" ? `${fullName(b)} (${pick(lang, ["availability unconfirmed", "পাওয়া যাবে কিনা অনিশ্চিত"])})` : fullName(b),
       href: `/bikes/${b.id}/`,
       cells: [lang === "bn" ? bnDigits(ccLabel(b)) : ccLabel(b), money(onRoadPrice(b), lang), money(b.priceBDT, lang), lang === "bn" ? bnDigits(mileageText(b)) : mileageText(b), month(b.priceAsOf, lang)],
     })),
@@ -222,41 +223,41 @@ export function regCostPage(lang: Lang): Landing {
     path: REG_PATH,
     title: h1,
     description: pick(lang, [
-      `Registering a new bike: ${money(REG_100.totalBDT, lang)} up to 100cc and ${money(REG_ABOVE.totalBDT, lang)} above 100cc with a 2-year tax token, or ${money(REG_ABOVE.totalBDT10yr, lang)} with a 10-year token. As of ${regDay("en")}.`,
-      `নতুন বাইকের রেজিস্ট্রেশন: ২ বছরের ট্যাক্স টোকেনসহ ১০০cc পর্যন্ত ${money(REG_100.totalBDT, lang)}, ১০০cc-এর বেশি ${money(REG_ABOVE.totalBDT, lang)}; ১০ বছরের টোকেনে ${money(REG_ABOVE.totalBDT10yr, lang)}। ${regDay("bn")} অনুযায়ী।`,
+      `Registering a new bike over 90 kg: ${money(REG_100.totalBDT, lang)} up to 100cc and ${money(REG_ABOVE.totalBDT, lang)} above 100cc with a 2-year tax token, or ${money(REG_ABOVE.totalBDT10yr, lang)} with a 10-year token. As of ${regDay("en")}.`,
+      `৯০ কেজির বেশি ওজনের নতুন বাইকের রেজিস্ট্রেশন: ২ বছরের ট্যাক্স টোকেনসহ ১০০cc পর্যন্ত ${money(REG_100.totalBDT, lang)}, ১০০cc-এর বেশি ${money(REG_ABOVE.totalBDT, lang)}; ১০ বছরের টোকেনে ${money(REG_ABOVE.totalBDT10yr, lang)}। ${regDay("bn")} অনুযায়ী।`,
     ]),
     h1,
     intro: pick(lang, [
-      `The BRTA package a buyer pays on top of the ex-showroom price, by engine size, as of ${regDay("en")}. BRTA's own fee has two slabs (up to 100cc, above 100cc); the rest is inspection, the smart card, the RFID plate, the tax token, the Trustee Board fee and VAT. Dealers may add a service charge: ask for an itemised receipt.`,
-      `শোরুম মূল্যের ওপর ক্রেতা যে BRTA প্যাকেজ দেন, ইঞ্জিনের সাইজ অনুযায়ী, ${regDay("bn")} অনুযায়ী। BRTA-র নিজের ফি দুই ধাপের (১০০cc পর্যন্ত, ১০০cc-এর বেশি); বাকিটা পরিদর্শন, স্মার্ট কার্ড, RFID নম্বরপ্লেট, ট্যাক্স টোকেন, ট্রাস্টি বোর্ড ফি ও ভ্যাট। ডিলার সার্ভিস চার্জ যোগ করতে পারে: খাতওয়ারি রসিদ চেয়ে নিন।`,
+      `The BRTA package a buyer pays on top of the ex-showroom price, by engine size, as of ${regDay("en")}. The totals here are for bikes over 90 kg kerb weight; at 90 kg or less the package is ${money(REG_100.lightTotalBDT, lang)} up to 100cc and ${money(REG_ABOVE.lightTotalBDT, lang)} above, with a 2-year token. BRTA's own fee has two slabs (up to 100cc, above 100cc); the rest is inspection, the smart card, the RFID plate, the tax token, the Trustee Board fee and VAT. Dealers may add a service charge: ask for an itemised receipt.`,
+      `শোরুম মূল্যের ওপর ক্রেতা যে BRTA প্যাকেজ দেন, ইঞ্জিনের সাইজ অনুযায়ী, ${regDay("bn")} অনুযায়ী। এখানের অঙ্কগুলো ৯০ কেজির বেশি ওজনের (কার্ব ওয়েট) বাইকের; ৯০ কেজি বা কম হলে ২ বছরের টোকেনে ১০০cc পর্যন্ত ${money(REG_100.lightTotalBDT, lang)}, ১০০cc-এর বেশি ${money(REG_ABOVE.lightTotalBDT, lang)}। BRTA-র নিজের ফি দুই ধাপের (১০০cc পর্যন্ত, ১০০cc-এর বেশি); বাকিটা পরিদর্শন, স্মার্ট কার্ড, RFID নম্বরপ্লেট, ট্যাক্স টোকেন, ট্রাস্টি বোর্ড ফি ও ভ্যাট। ডিলার সার্ভিস চার্জ যোগ করতে পারে: খাতওয়ারি রসিদ চেয়ে নিন।`,
     ]),
-    head: lang === "bn" ? ["ইঞ্জিন", "২ বছরের ট্যাক্স টোকেনসহ", "১০ বছরের ট্যাক্স টোকেনসহ"] : ["Engine", "With 2-year tax token", "With 10-year tax token"],
+    head: lang === "bn" ? ["ইঞ্জিন (৯০ কেজির বেশি বাইক)", "২ বছরের ট্যাক্স টোকেনসহ", "১০ বছরের ট্যাক্স টোকেনসহ"] : ["Engine (bike over 90 kg)", "With 2-year tax token", "With 10-year tax token"],
     rows: REG.bands.map((b) => ({
       name: lang === "bn" ? bnDigits(`${b.ccMin}-${b.ccMax}cc`) : `${b.ccMin}-${b.ccMax}cc`,
       cells: [money(b.totalBDT, lang), money(b.totalBDT10yr, lang)],
     })),
-    note: guide.meta.disclaimer,
+    note: lang === "bn" ? guideBn.meta.disclaimer : guide.meta.disclaimer,
     cta: { href: "/guide/#registration", label: pick(lang, ["Line-by-line breakdown and the process", "খাতওয়ারি হিসাব ও প্রক্রিয়া"]) },
     faq: [
       [
         pick(lang, [`How much does it cost to register a motorcycle in ${REG.asOf.slice(0, 4)}?`, `${REG.asOf.slice(0, 4)} সালে মোটরসাইকেল রেজিস্ট্রেশনে কত লাগে?`]),
         pick(lang, [
-          `With a 2-year tax token: ${money(REG_100.totalBDT, lang)} up to 100cc, ${money(REG_ABOVE.totalBDT, lang)} above 100cc (as of ${regDay("en")}).`,
-          `২ বছরের ট্যাক্স টোকেনসহ: ১০০cc পর্যন্ত ${money(REG_100.totalBDT, lang)}, ১০০cc-এর বেশি ${money(REG_ABOVE.totalBDT, lang)} (${regDay("bn")} অনুযায়ী)।`,
+          `For a bike over 90 kg with a 2-year tax token: ${money(REG_100.totalBDT, lang)} up to 100cc, ${money(REG_ABOVE.totalBDT, lang)} above 100cc (as of ${regDay("en")}). At 90 kg or less: ${money(REG_100.lightTotalBDT, lang)} and ${money(REG_ABOVE.lightTotalBDT, lang)}.`,
+          `৯০ কেজির বেশি বাইকে ২ বছরের ট্যাক্স টোকেনসহ: ১০০cc পর্যন্ত ${money(REG_100.totalBDT, lang)}, ১০০cc-এর বেশি ${money(REG_ABOVE.totalBDT, lang)} (${regDay("bn")} অনুযায়ী)। ৯০ কেজি বা কম হলে ${money(REG_100.lightTotalBDT, lang)} ও ${money(REG_ABOVE.lightTotalBDT, lang)}।`,
         ]),
       ],
       [
         pick(lang, ["Is a 150cc bike's registration dearer than a 125cc's?", "১৫০cc বাইকের রেজিস্ট্রেশন কি ১২৫cc-এর চেয়ে বেশি?"]),
         pick(lang, [
-          `No. Every bike above 100cc up to ${REG_ABOVE.ccMax}cc pays the same package: ${money(REG_ABOVE.totalBDT, lang)} with a 2-year token.`,
-          `না। ১০০cc-এর বেশি থেকে ${REG_ABOVE.ccMax}cc পর্যন্ত সব বাইকের প্যাকেজ একই: ২ বছরের টোকেনে ${money(REG_ABOVE.totalBDT, lang)}।`,
+          `No. Every bike over 90 kg above 100cc up to ${REG_ABOVE.ccMax}cc pays the same package: ${money(REG_ABOVE.totalBDT, lang)} with a 2-year token.`,
+          `না। ১০০cc-এর বেশি থেকে ${REG_ABOVE.ccMax}cc পর্যন্ত, ৯০ কেজির বেশি সব বাইকের প্যাকেজ একই: ২ বছরের টোকেনে ${money(REG_ABOVE.totalBDT, lang)}।`,
         ]),
       ],
       [
         pick(lang, ["2-year or 10-year tax token?", "২ বছর না ১০ বছরের ট্যাক্স টোকেন?"]),
         pick(lang, [
-          `Above 100cc the 10-year token costs ${money(tenYrSaving, lang)} more upfront (${money(REG_ABOVE.totalBDT10yr, lang)}) and needs no renewal for a decade.`,
-          `১০০cc-এর বেশি হলে ১০ বছরের টোকেনে শুরুতে ${money(tenYrSaving, lang)} বেশি লাগে (${money(REG_ABOVE.totalBDT10yr, lang)}), দশ বছর নবায়ন লাগে না।`,
+          `Above 100cc (over 90 kg) the 10-year token costs ${money(tenYrSaving, lang)} more upfront (${money(REG_ABOVE.totalBDT10yr, lang)}) and needs no renewal for a decade.`,
+          `১০০cc-এর বেশি (৯০ কেজির বেশি) হলে ১০ বছরের টোকেনে শুরুতে ${money(tenYrSaving, lang)} বেশি লাগে (${money(REG_ABOVE.totalBDT10yr, lang)}), দশ বছর নবায়ন লাগে না।`,
         ]),
       ],
     ],

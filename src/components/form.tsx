@@ -5,6 +5,7 @@ import { formatBDT, formatLakh, fullName } from "@/lib/bike-utils";
 import { useLang, useTx } from "@/lib/i18n";
 import { BikeArt } from "@/components/BikeArt";
 import { searchBikes } from "@/lib/search";
+import { onRoadPrice } from "@/lib/cost";
 import type { BikeLite } from "@/lib/types";
 
 /** Form controls shared by the calculator page (/cost). */
@@ -16,7 +17,7 @@ export function BikePicker({ bike, onPick }: { bike: BikeLite; onPick: (b: BikeL
   const [open, setOpen] = useState(false);
   const results = useMemo(() => searchBikes(q, 6), [q]);
   return (
-    <div className="relative">
+    <div className="relative" onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setOpen(false)}>
       <p className="mb-2 text-[13px] font-medium text-ink-2">{tx("Bike", "বাইক")}</p>
       {!open ? (
         <button onClick={() => setOpen(true)} className="flex w-full items-center gap-3 rounded-xl border border-line-strong p-2.5 text-left transition-colors hover:border-ink/30">
@@ -25,7 +26,7 @@ export function BikePicker({ bike, onPick }: { bike: BikeLite; onPick: (b: BikeL
           </span>
           <span className="min-w-0 flex-1">
             <span className="block truncate text-[14.5px] font-semibold text-ink">{fullName(bike)}</span>
-            <span className="block text-[12.5px] text-muted tnum">{formatBDT(bike.priceBDT, lang)}</span>
+            <span className="block text-[12.5px] text-muted tnum">{formatBDT(onRoadPrice(bike), lang)} {bike.status === "used-only" ? tx("used", "পুরনো") : tx("on-road", "অন-রোড")}</span>
           </span>
           <span className="text-[12.5px] font-medium text-brand">{tx("Change", "বদলান")}</span>
         </button>
@@ -35,7 +36,6 @@ export function BikePicker({ bike, onPick }: { bike: BikeLite; onPick: (b: BikeL
             autoFocus
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            onBlur={() => setTimeout(() => setOpen(false), 150)}
             onKeyDown={(e) => {
               if (e.key === "Enter" && results[0]) {
                 onPick(results[0]);
@@ -53,7 +53,8 @@ export function BikePicker({ bike, onPick }: { bike: BikeLite; onPick: (b: BikeL
               {results.map((b) => (
                 <button
                   key={b.id}
-                  onMouseDown={() => {
+                  onMouseDown={(e) => e.preventDefault()} // keep focus in the input so the onBlur above does not close the list mid-click
+                  onClick={() => {
                     onPick(b);
                     setOpen(false);
                     setQ("");
@@ -61,7 +62,7 @@ export function BikePicker({ bike, onPick }: { bike: BikeLite; onPick: (b: BikeL
                   className="flex w-full items-center gap-3 px-3 py-2.5 text-left hover:bg-surface-2"
                 >
                   <span className="min-w-0 flex-1 truncate text-[14px] font-medium text-ink">{fullName(b)}</span>
-                  <span className="text-[13px] text-muted tnum">{formatLakh(b.priceBDT, lang)}</span>
+                  <span className="text-[13px] text-muted tnum">{formatLakh(onRoadPrice(b), lang)}</span>
                 </button>
               ))}
             </div>

@@ -5,7 +5,7 @@ import { WithSearchParams } from "@/components/ui";
 import { useEffect, useId, useMemo, useState } from "react";
 import { Info } from "lucide-react";
 import { BIKES, bnDigits, formatBDT, formatLakh, fullName, getBike, periodicServiceIntervalKm } from "@/lib/bikes";
-import { DEFAULT_COST_INPUT, EV_BATTERY, FUEL, OVERHAUL_YEARS, OWNERSHIP_YEARS, WEAR_KM, defaultUsedPrice, ownershipCost, registrationFor, type CostBreakdown, type CostInput } from "@/lib/cost";
+import { DEFAULT_COST_INPUT, EV_BATTERY, FUEL, OVERHAUL_YEARS, OWNERSHIP_YEARS, WEAR_KM, defaultUsedPrice, isLight, ownershipCost, registrationFor, type CostBreakdown, type CostInput } from "@/lib/cost";
 import { DEFAULT_FEE_PCT, PAY_TERMS, cardEmi, payPaths, type PathKey } from "@/lib/fund";
 import { FuelAgeNote } from "@/components/Dated";
 import guide from "@/data/guide.json";
@@ -268,8 +268,8 @@ function Cost({ params }: { params: URLSearchParams }) {
                 </div>
                 <p className="mt-3 max-w-md text-[12.5px] leading-snug text-faint">
                   {tx(
-                    `Pocket money = fuel, servicing, wear parts, washing/parking, ${c.buyingUsed ? "hidden used-bike repairs" : "BRTA papers"} and insurance. It leaves out only the value the bike loses, which you never pay in cash.`,
-                    `পকেট খরচ = তেল, সার্ভিসিং, ক্ষয়যোগ্য পার্টস, ধোয়া/পার্কিং, ${c.buyingUsed ? "পুরনো বাইকের লুকানো মেরামত" : "BRTA কাগজ"} ও ইন্স্যুরেন্স। শুধু বাইকের দাম কমে যাওয়াটা বাদ, যেটা নগদে দিতে হয় না।`,
+                    `Pocket money = fuel, servicing, wear parts, washing/parking, ${c.buyingUsed ? "road tax, hidden used-bike repairs" : "BRTA papers"} and insurance. It leaves out only the value the bike loses, which you never pay in cash.`,
+                    `পকেট খরচ = তেল, সার্ভিসিং, ক্ষয়যোগ্য পার্টস, ধোয়া/পার্কিং, ${c.buyingUsed ? "রোড ট্যাক্স, পুরনো বাইকের লুকানো মেরামত" : "BRTA কাগজ"} ও ইন্স্যুরেন্স। শুধু বাইকের দাম কমে যাওয়াটা বাদ, যেটা নগদে দিতে হয় না।`,
                   )}
                 </p>
               </div>
@@ -363,8 +363,8 @@ function Cost({ params }: { params: URLSearchParams }) {
             <Info size={14} className="mt-0.5 shrink-0" />
             <span>
               {tx(
-                `${bike.ev ? "Electricity uses the middle of the real range per charge, at the BERC home tariff plus 15% charging loss (estimate); EVs skip the chain, clutch, air filter, spark plug and 12 V battery items below." : "Fuel uses the middle of the real-world mileage range."} Servicing (oil, oil filter, labour) every ${periodicServiceIntervalKm(bike).toLocaleString("en-IN")} km and at least twice a year. Wear parts are counted as they wear, on the short side of owner reports: front pads every ${WEAR_KM.frontPads.toLocaleString("en-IN")} km, rear every ${WEAR_KM.rearPads.toLocaleString("en-IN")} km, chain set every ${WEAR_KM.chain.toLocaleString("en-IN")} km plus lube, tyres every ${WEAR_KM.tyres.toLocaleString("en-IN")} km, air filter and spark plug, clutch every ${WEAR_KM.clutch.toLocaleString("en-IN")} km, battery every 2 years. Prices are estimates, rounded up.${c.buyingUsed ? ` Used: ${repairPct}% of the price paid is added for hidden problems, spread over the months you own it.` : ""} Resale uses our resale score (≈ ${Math.round((1 - (0.8 + bike.scores.resale * 0.012)) * 100)}% value lost per year for this bike). Registration: ${registrationFor(bike.engine.cc).label}, from BRTA fee schedules.`,
-                `${bike.ev ? "বিদ্যুতের হিসাব প্রতি চার্জে আসল রেঞ্জের মাঝামাঝি ধরে, BERC-এর বাসার রেট আর ১৫% চার্জিং লস (অনুমান) যোগ করে; নিচের চেইন, ক্লাচ, এয়ার ফিল্টার, স্পার্ক প্লাগ ও ১২ V ব্যাটারি EV-তে ধরা হয় না।" : "তেলের হিসাব আসল মাইলেজের মাঝামাঝি ধরে।"} সার্ভিসিং (মবিল, অয়েল ফিল্টার, মজুরি) প্রতি ${bnDigits(periodicServiceIntervalKm(bike).toLocaleString("en-IN"))} km-এ, বছরে অন্তত দুবার। ক্ষয়যোগ্য পার্টস যতটা ক্ষয় হয় ততটা ধরা, ওনারদের অভিজ্ঞতার কম দিকটা নিয়ে: সামনের প্যাড ${WEAR_KM.frontPads.toLocaleString("en-IN")} km, পেছনের ${WEAR_KM.rearPads.toLocaleString("en-IN")} km, চেইন সেট ${WEAR_KM.chain.toLocaleString("en-IN")} km আর লুব, টায়ার ${WEAR_KM.tyres.toLocaleString("en-IN")} km, এয়ার ফিল্টার ও স্পার্ক প্লাগ, ক্লাচ ${WEAR_KM.clutch.toLocaleString("en-IN")} km, ব্যাটারি ২ বছরে। দাম আনুমানিক, উপরের দিকে ধরা।${c.buyingUsed ? ` পুরনো বাইক: লুকানো সমস্যার জন্য কেনা দামের ${repairPct}% যোগ করা, মালিকানার মাসগুলোতে ভাগ করে।` : ""} রিসেল আমাদের রিসেল স্কোর থেকে (এই বাইকে বছরে ≈ ${Math.round((1 - (0.8 + bike.scores.resale * 0.012)) * 100)}% দাম কমে)। রেজিস্ট্রেশন: BRTA ফি তালিকা থেকে।`,
+                `${bike.ev ? "Electricity uses the middle of the real range per charge, at the BERC home tariff plus 15% charging loss (estimate); EVs skip the chain, clutch, air filter, spark plug and 12 V battery items below." : "Fuel uses the middle of the real-world mileage range."} Servicing (oil, oil filter, labour) every ${periodicServiceIntervalKm(bike).toLocaleString("en-IN")} km and at least twice a year. Wear parts are counted as they wear, on the short side of owner reports: front pads every ${WEAR_KM.frontPads.toLocaleString("en-IN")} km, rear every ${WEAR_KM.rearPads.toLocaleString("en-IN")} km, chain set every ${WEAR_KM.chain.toLocaleString("en-IN")} km plus lube, tyres every ${WEAR_KM.tyres.toLocaleString("en-IN")} km, air filter and spark plug, clutch every ${WEAR_KM.clutch.toLocaleString("en-IN")} km, battery every 2 years. Prices are estimates, rounded up.${c.buyingUsed ? ` Used: ${repairPct}% of the price paid is added for hidden problems, spread over the months you own it.` : ""} Resale uses our resale score (≈ ${Math.round((1 - (0.8 + bike.scores.resale * 0.012)) * 100)}% value lost per year for this bike). ${c.buyingUsed ? "Road tax" : `Registration: ${registrationFor(bike.engine.cc).label}`}, ${weightClass(bike, tx)}, from BRTA fee schedules.`,
+                `${bike.ev ? "বিদ্যুতের হিসাব প্রতি চার্জে আসল রেঞ্জের মাঝামাঝি ধরে, BERC-এর বাসার রেট আর ১৫% চার্জিং লস (অনুমান) যোগ করে; নিচের চেইন, ক্লাচ, এয়ার ফিল্টার, স্পার্ক প্লাগ ও ১২ V ব্যাটারি EV-তে ধরা হয় না।" : "তেলের হিসাব আসল মাইলেজের মাঝামাঝি ধরে।"} সার্ভিসিং (মবিল, অয়েল ফিল্টার, মজুরি) প্রতি ${bnDigits(periodicServiceIntervalKm(bike).toLocaleString("en-IN"))} km-এ, বছরে অন্তত দুবার। ক্ষয়যোগ্য পার্টস যতটা ক্ষয় হয় ততটা ধরা, ওনারদের অভিজ্ঞতার কম দিকটা নিয়ে: সামনের প্যাড ${WEAR_KM.frontPads.toLocaleString("en-IN")} km, পেছনের ${WEAR_KM.rearPads.toLocaleString("en-IN")} km, চেইন সেট ${WEAR_KM.chain.toLocaleString("en-IN")} km আর লুব, টায়ার ${WEAR_KM.tyres.toLocaleString("en-IN")} km, এয়ার ফিল্টার ও স্পার্ক প্লাগ, ক্লাচ ${WEAR_KM.clutch.toLocaleString("en-IN")} km, ব্যাটারি ২ বছরে। দাম আনুমানিক, উপরের দিকে ধরা।${c.buyingUsed ? ` পুরনো বাইক: লুকানো সমস্যার জন্য কেনা দামের ${repairPct}% যোগ করা, মালিকানার মাসগুলোতে ভাগ করে।` : ""} রিসেল আমাদের রিসেল স্কোর থেকে (এই বাইকে বছরে ≈ ${Math.round((1 - (0.8 + bike.scores.resale * 0.012)) * 100)}% দাম কমে)। ${c.buyingUsed ? "রোড ট্যাক্স" : "রেজিস্ট্রেশন"}, ${weightClass(bike, tx)}: BRTA ফি তালিকা থেকে।`,
               )}{" "}
               <Link href="/guide/#registration" className="text-brand underline underline-offset-2">
                 {tx("Breakdown", "বিস্তারিত")}
@@ -461,6 +461,8 @@ function usedCheckSlug(b: BikeLite) {
 }
 
 type Tx = ReturnType<typeof useTx>;
+/** BRTA fees and road tax depend on kerb weight. */
+const weightClass = (b: BikeLite, tx: Tx) => (isLight(b.weightKg) ? tx("90 kg or less", "৯০ কেজি বা কম") : tx("over 90 kg", "৯০ কেজির বেশি"));
 const n = (x: number) => Math.round(x).toLocaleString("en-IN");
 
 /** Plain-words formula behind each cost line, with the numbers the engine used. */
@@ -497,15 +499,23 @@ function explain(c: CostBreakdown, bike: BikeLite, inp: CostInput, tx: Tx, lang:
         )
       : undefined,
     paperwork: c.buyingUsed
-      ? tx("Not counted for a used bike: no new registration. The ownership transfer fee is extra.", "পুরনো বাইকে ধরা হয়নি: নতুন রেজিস্ট্রেশন নেই। মালিকানা বদলের ফি আলাদা।")
-      : inp.taxPlan === "10yr"
+      ? d.taxYearsLeft === 0
         ? tx(
-            `BRTA registration with the 10-year tax token for ${d.reg.label}: ${formatBDT(d.reg.totalBDT10yr, lang)}. From BRTA fee schedules (${guide.registration.asOf}).`,
-            `${d.reg.label}-এর ১০ বছরের ট্যাক্স টোকেনসহ BRTA রেজিস্ট্রেশন: ${formatBDT(d.reg.totalBDT10yr, lang)}। BRTA ফি তালিকা থেকে (${guide.registration.asOf})।`,
+            "No road tax counted: it is payable for at most 10 years from registration, and we assume a classic this old is past that. It still needs a ৳23 token every 5 years; check for unpaid years. No new registration; the ownership transfer fee is extra.",
+            "রোড ট্যাক্স ধরা হয়নি: রেজিস্ট্রেশন থেকে সর্বোচ্চ ১০ বছর রোড ট্যাক্স দিতে হয়, আর এত পুরনো ক্লাসিক সেই সময় পার করেছে ধরে নেওয়া হয়েছে। তবু প্রতি ৫ বছরে ৳২৩-এর টোকেন লাগে; বকেয়া আছে কিনা দেখে নিন। নতুন রেজিস্ট্রেশন নেই; মালিকানা বদলের ফি আলাদা।",
           )
         : tx(
-            `BRTA registration with a 2-year tax token for ${d.reg.label}: ${formatBDT(d.reg.totalBDT, lang)}, plus ${d.renewals} road-tax renewal${d.renewals === 1 ? "" : "s"} × ${formatBDT(d.roadTax, lang)}. From BRTA fee schedules (${guide.registration.asOf}).`,
-            `${d.reg.label}-এর ২ বছরের ট্যাক্স টোকেনসহ BRTA রেজিস্ট্রেশন: ${formatBDT(d.reg.totalBDT, lang)}, সাথে ${d.renewals} বার রোড ট্যাক্স নবায়ন × ${formatBDT(d.roadTax, lang)}। BRTA ফি তালিকা থেকে (${guide.registration.asOf})।`,
+            `${d.renewals} road-tax renewal${d.renewals === 1 ? "" : "s"} × ${formatBDT(d.roadTax, lang)} (${weightClass(bike, tx)}), counting one due when you buy and then every 2 years, up to 10 years from registration (we assume the bike is about 3 years old). Estimate. No new registration; the ownership transfer fee is extra.`,
+            `${d.renewals} বার রোড ট্যাক্স নবায়ন × ${formatBDT(d.roadTax, lang)} (${weightClass(bike, tx)}), কেনার সময় একবার আর পরে প্রতি ২ বছরে, রেজিস্ট্রেশন থেকে সর্বোচ্চ ১০ বছর পর্যন্ত ধরে (বাইকটি প্রায় ৩ বছরের পুরনো ধরা হয়েছে)। আনুমানিক। নতুন রেজিস্ট্রেশন নেই; মালিকানা বদলের ফি আলাদা।`,
+          )
+      : inp.taxPlan === "10yr"
+        ? tx(
+            `BRTA registration with the 10-year tax token for ${d.reg.label}, ${weightClass(bike, tx)}: ${formatBDT(d.reg.totalBDT10yr, lang)}. From BRTA fee schedules (${guide.registration.asOf}).`,
+            `${d.reg.label}, ${weightClass(bike, tx)}-এর ১০ বছরের ট্যাক্স টোকেনসহ BRTA রেজিস্ট্রেশন: ${formatBDT(d.reg.totalBDT10yr, lang)}। BRTA ফি তালিকা থেকে (${guide.registration.asOf})।`,
+          )
+        : tx(
+            `BRTA registration with a 2-year tax token for ${d.reg.label}, ${weightClass(bike, tx)}: ${formatBDT(d.reg.totalBDT, lang)}, plus ${d.renewals} road-tax renewal${d.renewals === 1 ? "" : "s"} × ${formatBDT(d.roadTax, lang)}. From BRTA fee schedules (${guide.registration.asOf}).`,
+            `${d.reg.label}, ${weightClass(bike, tx)}-এর ২ বছরের ট্যাক্স টোকেনসহ BRTA রেজিস্ট্রেশন: ${formatBDT(d.reg.totalBDT, lang)}, সাথে ${d.renewals} বার রোড ট্যাক্স নবায়ন × ${formatBDT(d.roadTax, lang)}। BRTA ফি তালিকা থেকে (${guide.registration.asOf})।`,
           ),
   };
 }

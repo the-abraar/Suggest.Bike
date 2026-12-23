@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { BIKES } from "../src/lib/bikes";
 import { DEFAULT_ANSWERS, encodeAnswers } from "../src/lib/match";
 import { DEFAULT_COST_INPUT } from "../src/lib/cost";
-import { langHref } from "../src/lib/site";
+import { langHref, track } from "../src/lib/site";
 import { shareCard, shareMonthly, shareUrl } from "../src/lib/share";
 
 const ANSWER_KEYS = [...new URLSearchParams(encodeAnswers(DEFAULT_ANSWERS)).keys()];
@@ -39,4 +39,13 @@ test("the share card shows only the bike and public numbers: no personal data re
     }
   const bn = shareCard(BIKES[0], "bn").title;
   assert.match(bn, /^আমার জন্য সেরা: .+ · মাসে ৳[০-৯,]+$/);
+});
+
+test("track() waits for the async count.js instead of dropping the event", async () => {
+  const seen: unknown[] = [];
+  track("share-landing");
+  (globalThis as { goatcounter?: unknown }).goatcounter = { count: (o: unknown) => seen.push(o) };
+  await new Promise((r) => setTimeout(r, 600));
+  delete (globalThis as { goatcounter?: unknown }).goatcounter;
+  assert.deepEqual(seen, [{ path: "share-landing", event: true }]);
 });

@@ -5,7 +5,7 @@ import { Logo } from "./Logo";
 import { T, useLang } from "@/lib/i18n";
 import { bnNumerals, bnDigits, CATEGORIES } from "@/lib/bike-utils";
 import type { Category } from "@/lib/types";
-import { whatsappUrl } from "@/lib/site";
+import { track, whatsappUrl } from "@/lib/site";
 // The owner's other project: a plain footer link only, no cards in guides (critique section 15 item 7).
 const THROTTLE_IQ_URL = "https://github.com/blankframe-tech/ThrottleIQ";
 
@@ -67,7 +67,7 @@ export function Footer({ count, onSale, latest }: { count: number; onSale: numbe
           <FLink href="/feedback/">{tx("Report a mistake", "ভুল জানান")}</FLink>
           {whatsappUrl("") && (
             <li>
-              <a href={whatsappUrl("Suggest.Bike: ")} target="_blank" rel="noopener noreferrer" className="text-[14px] text-ink-2 transition-colors hover:text-brand">
+              <a href={whatsappUrl("Suggest.Bike: ")} onClick={() => track("whatsapp-click")} target="_blank" rel="noopener noreferrer" className="text-[14px] text-ink-2 transition-colors hover:text-brand">
                 {tx("WhatsApp us", "হোয়াটসঅ্যাপে লিখুন")}
               </a>
             </li>

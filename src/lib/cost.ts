@@ -10,8 +10,11 @@ export const FUEL = {
 };
 
 const bands = guide.registration.bands;
-export function registrationFor(cc: number) {
-  return bands.find((b) => cc <= b.ccMax) ?? bands[bands.length - 1];
+/** BRTA's citizen charter splits motorcycle fees by kerb weight: 90 kg or less pays less. Unknown weight counts as heavier. */
+export const isLight = (weightKg?: number) => !!weightKg && weightKg <= 90;
+export function registrationFor(cc: number, weightKg?: number) {
+  const band = bands.find((b) => cc <= b.ccMax) ?? bands[bands.length - 1];
+  return isLight(weightKg) ? { ...band, totalBDT: band.lightTotalBDT, totalBDT10yr: band.lightTotalBDT10yr } : band;
 }
 /** Largest engine an individual can register in BD (375cc, guide.json registration bands / ccPolicy). */
 export const MAX_REGISTRABLE_CC = bands[bands.length - 1].ccMax;
@@ -21,11 +24,11 @@ export const MAX_REGISTRABLE_CC = bands[bands.length - 1].ccMax;
  * registration with the 2-year tax token, the least you can ride away with. A used-only bike has no new registration,
  * so it is its asking price (ownership transfer not counted).
  */
-export const onRoadPrice = (b: Pick<BikeLite, "priceBDT" | "engine" | "status">) =>
-  b.status === "used-only" ? b.priceBDT : b.priceBDT + registrationFor(b.engine.cc).totalBDT;
+export const onRoadPrice = (b: Pick<BikeLite, "priceBDT" | "engine" | "status" | "weightKg">) =>
+  b.status === "used-only" ? b.priceBDT : b.priceBDT + registrationFor(b.engine.cc, b.weightKg).totalBDT;
 
-/** Road tax renewal every 2 years (VAT-inclusive), above / up to 100cc. */
-const ROAD_TAX_2YR = (cc: number) => (cc <= 100 ? 1000 * 1.15 : 2300);
+/** Road tax renewal every 2 years (VAT-inclusive), by the same weight classes (BRTA charter instalments). */
+const ROAD_TAX_2YR = (weightKg?: number) => (isLight(weightKg) ? 1150 : 2300);
 const THIRD_PARTY_INSURANCE = guide.insurance.thirdParty.exampleAnnualPremiumBDT;
 
 export const TYRE_PAIR: Record<Category, number> = {
@@ -85,18 +88,19 @@ export const DEFAULT_COST_INPUT: CostInput = {
 
 /** Fraction of purchase price kept per year, driven by the resale score (5 → 0.86/yr, 10 → 0.92/yr). */
 /** The fields the cost model reads — satisfied by both full and slim bike records. */
-export type CostBike = Pick<BikeLite, "ev" | "mileageKmpl" | "serviceIntervalKm" | "avgServiceCostBDT" | "engine" | "status" | "priceBDT" | "scores" | "category" | "brakes" | "gears" | "tyrePairBDT" | "usedPrice"> &
+export type CostBike = Pick<BikeLite, "ev" | "mileageKmpl" | "serviceIntervalKm" | "avgServiceCostBDT" | "engine" | "status" | "priceBDT" | "scores" | "category" | "brakes" | "gears" | "tyrePairBDT" | "usedPrice" | "weightKg"> &
   Partial<Pick<BikeLite, "maintenance">> & {
     parts: Pick<BikeLite["parts"][number], "name" | "priceBDT">[];
   };
 
 export const yearlyRetention = (b: CostBike) => 0.8 + b.scores.resale * 0.012;
 
-/** Typical asking price for a ~3-year-old example: bikroy data where we have it, otherwise our resale curve. */
+/** Typical asking price for a ~3-year-old example: bikroy data where we have it, otherwise our resale curve (never above the ~1-year ask). */
 export function defaultUsedPrice(b: CostBike) {
   if (b.status === "used-only") return b.priceBDT;
-  const seen = b.usedPrice?.y3 ?? b.usedPrice?.y1;
-  return seen ?? Math.round((b.priceBDT * Math.pow(yearlyRetention(b), 3)) / 5000) * 5000;
+  if (b.usedPrice?.y3) return b.usedPrice.y3;
+  const curve = Math.round((b.priceBDT * Math.pow(yearlyRetention(b), 3)) / 5000) * 5000;
+  return Math.min(curve, b.usedPrice?.y1 ?? curve);
 }
 
 /**
@@ -161,6 +165,13 @@ export function evBatteryCost(b: Pick<CostBike, "engine" | "ev" | "priceBDT">, y
   return { warrantyMonths, assumed: b.ev?.batteryWarrantyMonths === undefined, due, cost: due ? b.priceBDT * EV_BATTERY.shareOfPrice : 0 };
 }
 
+/**
+ * Years of road tax a used bike still owes: it is payable for at most 10 years from registration, then only a ৳23 token every 5 years (not counted).
+ * shortcut: registration year is unknown, so a used-only classic is taken as past the 10 years and any other used bike as ~3 years old (as defaultUsedPrice); ask the buyer for the year if this misleads.
+ */
+export const usedRoadTaxYears = (b: Pick<CostBike, "status" | "category">) =>
+  b.status === "used-only" && b.category === "classic" ? 0 : 10 - EV_BATTERY.usedAgeYears;
+
 export function ownershipCost(b: CostBike, inp: CostInput) {
   const buyingUsed = inp.used || b.status === "used-only";
   const price = buyingUsed ? (inp.usedPrice ?? defaultUsedPrice(b)) : b.priceBDT;
@@ -197,14 +208,16 @@ export function ownershipCost(b: CostBike, inp: CostInput) {
   const evBattery = evb?.cost ?? 0;
   const upkeep = inp.upkeepPerMonth * months;
 
-  const reg = registrationFor(b.engine.cc);
-  const renewals = Math.max(0, Math.ceil(inp.years / 2) - 1);
+  const reg = registrationFor(b.engine.cc, b.weightKg);
+  // A new bike's first 2-year token is inside reg.totalBDT. APPROX: a used bike owes a renewal every 2 years from the start, while road tax is still due.
+  const taxYearsLeft = usedRoadTaxYears(b);
+  const renewals = buyingUsed ? Math.ceil(Math.min(inp.years, taxYearsLeft) / 2) : Math.max(0, Math.ceil(inp.years / 2) - 1);
   const paperwork =
     buyingUsed
-      ? 0
+      ? renewals * ROAD_TAX_2YR(b.weightKg)
       : inp.taxPlan === "10yr"
         ? reg.totalBDT10yr
-        : reg.totalBDT + renewals * ROAD_TAX_2YR(b.engine.cc);
+        : reg.totalBDT + renewals * ROAD_TAX_2YR(b.weightKg);
   const insurance = inp.insurance ? THIRD_PARTY_INSURANCE * inp.years : 0;
 
   const resaleValue = Math.round(price * Math.pow(yearlyRetention(b), inp.years));
@@ -244,7 +257,8 @@ export function ownershipCost(b: CostBike, inp: CostInput) {
       evBattery: evb,
       reg,
       renewals,
-      roadTax: ROAD_TAX_2YR(b.engine.cc),
+      taxYearsLeft,
+      roadTax: ROAD_TAX_2YR(b.weightKg),
       hiddenRepairRate: repairRate,
       belowRef: buyingUsed ? repair.belowRef : 0,
       cheap: buyingUsed && repair.cheap,

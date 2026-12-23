@@ -10,13 +10,13 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 | Site | References |
 | --- | ---: |
-| bikebd.com | 208 |
+| bikebd.com | 207 |
 | bikroy.com | 88 |
 | bajajauto.com | 40 |
 | bdhonda.com | 40 |
 | heromotocorp.com | 35 |
+| suzuki.com.bd | 26 |
 | yamaha-motor-india.com | 24 |
-| suzuki.com.bd | 24 |
 | yamahabd.com | 20 |
 | royalenfield.com | 20 |
 | cdn.bajajauto.com | 18 |
@@ -54,7 +54,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 | bikebros.co.jp | 1 |
 | en.wikipedia.org | 1 |
 
-**Primary price source** (the `priceSource` of each bike): bikebd.com 31 (30%), bikroy.com 14 (13%), yamahabd.com 11 (11%), bajajauto.com 10 (10%), bdhonda.com 10 (10%), heromotocorp.com 9 (9%), suzuki.com.bd 9 (9%), royalenfield.com 4 (4%), motorcycles.runnerautomobiles.com 3 (3%), waltonbd.com 3 (3%).
+**Primary price source** (the `priceSource` of each bike): bikebd.com 30 (29%), bikroy.com 14 (13%), yamahabd.com 11 (11%), bajajauto.com 10 (10%), bdhonda.com 10 (10%), suzuki.com.bd 10 (10%), heromotocorp.com 9 (9%), royalenfield.com 4 (4%), motorcycles.runnerautomobiles.com 3 (3%), waltonbd.com 3 (3%).
 
 ## Bike data — per bike
 
@@ -179,7 +179,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 ### GPX
 
-- **Demon GR165R** — ৳3,14,999 as of 2026-10
+- **Demon GR165R** — ৳3,24,000 as of 2026-10
   - Price: https://bikebd.com/price/gpx-demon-gr165r
   - https://bikebd.com/brand/gpx
   - https://www.motorcyclevalley.com/overview/gpx-demon-gr165r/
@@ -354,7 +354,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - Price: https://www.bdhonda.com/products/dio
   - https://www.bikebd.com/price/honda-dio-price-in-bangladesh
   - https://www.bdhonda.com/product/dio/index
-  - Used asking prices (2026-10): ~1 yr ৳1,75,000, ~3 yr ৳1,60,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-dio, https://bikroy.com/bn/motorcycles-and-scooters/honda-dio-2023
+  - Used asking prices (2026-10): ~1 yr —, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/honda-dio, https://bikroy.com/bn/motorcycles-and-scooters/honda-dio-2023
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_Dio_2.jpg
 - **CG125** — ৳50,000 as of 2026-10 (used market)
   - Price: https://bikroy.com/en/ads/c/bangladesh/motorbikes-scooters/used/honda/cg125
@@ -388,7 +388,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.amarujala.com/automobiles/ktm-india-discontinues-125-duke-and-rc-125-in-indian-market-know-details-2025-04-02
   - Used asking prices (2026-10): ~1 yr —, ~3 yr ৳2,05,000 — https://bikroy.com/bn/motorcycles-and-scooters/ktm-duke-125
   - Photo: Corvettec6r, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:KTM_Duke_125.jpg
-- **RC 125** — ৳3,70,000 as of 2026-12
+- **RC 125** — ৳4,43,000 as of 2026-12
   - Price: https://bikebd.com/price/ktm-rc-125-2022
   - https://bikebd.com/brand/ktm
   - https://www.tbsnews.net/node/191338
@@ -426,7 +426,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 ### Royal Enfield
 
-- **Hunter 350** (Metro Rebel (Dual Channel ABS)) — ৳3,71,500 as of 2026-10
+- **Hunter 350** (Metro Rebel (Dual Channel ABS)) — ৳3,80,000 as of 2026-12
   - Price: https://www.royalenfield.com/bd/en/motorcycles/hunter-350/
   - https://bikebd.com/price/royal-enfield-hunter-350-abs
   - https://bikebd.com/brand/royal-enfield
@@ -436,7 +436,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - Maintenance (manual, IN, checked 2026-12): Royal Enfield Hunter 350 Dual Channel Owner’s Manual (BS VI, India) — https://www.royalenfield.com/content/dam/royal-enfield/hunter-350/owners-manual/hunter-350-dual-channel.pdf
   - Used asking prices (2026-10): ~1 yr ৳3,40,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/royal-enfield-hunter-350
   - Photo: Pintu dasaundhi, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hunter_350_side_view_India_Model.png
-- **Classic 350** — ৳4,47,700 as of 2026-10
+- **Classic 350** — ৳4,45,000 as of 2026-12
   - Price: https://www.royalenfield.com/bd/en/motorcycles/classic-350/
   - https://bikebd.com/brand/royal-enfield
   - https://bikebd.com/price/royal-enfield-classic-350-halcon-greenblack
@@ -549,8 +549,9 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - Maintenance (manual, PH, checked 2026-12): Suzuki Philippines GSX250RL/RLX (Gixxer 250 / SF 250) Owner's Manual, Maintenance Chart p.6-4 — https://mc.suzuki.com.ph/wp-content/uploads/2024/04/GIXXER-250FSF.pdf
   - Used asking prices (2026-10): ~1 yr ৳3,55,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/suzuki-gixxer-sf-250
   - Photo: ShunyaIshiwatari, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Suzuki_Gixxer_Sf250_%E3%83%88%E3%83%AA%E3%83%88%E3%83%B3%E3%83%96%E3%83%AB%E3%83%BC.jpg
-- **V-Strom SX 250** — ৳4,29,950 as of 2026-12
-  - Price: https://www.bikebd.com/price/suzuki-v-strom-sx
+- **V-Strom SX 250** — ৳4,49,950 as of 2026-12
+  - Price: https://www.suzuki.com.bd/bikes
+  - https://www.bikebd.com/price/suzuki-v-strom-sx
   - https://www.bikebd.com/price/suzuki-v-strom-sx/specifications
   - https://suzukicycles.org/V-Strom/V-Strom-250SX.shtml
   - https://www.motorcyclebd.com/suzuki-v-strom-sx-250/
@@ -808,7 +809,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 ## Buyer's guide (BRTA, licence, fuel, laws)
 
-Compiled 2026-10-06. Fees and rules change; always confirm on brta.gov.bd / bsp.brta.gov.bd or at your BRTA circle office before paying. Figures marked confidence 'medium' or 'low' come from secondary sources or conflicting reports.
+Compiled 2026-12-23. Fees and rules change; always confirm on brta.gov.bd / bsp.brta.gov.bd or at your BRTA circle office before paying. Figures marked confidence 'medium' or 'low' come from secondary sources or conflicting reports.
 
 - BRTA - Road Transport Rules 2022, Schedule-1 fees (Bangladesh Gazette Extraordinary, 27 Dec 2022), via brta.gov.bd 'বিভিন্ন ফি' — BRTA / Govt of Bangladesh, 2022-12-27  
   https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-brta/2024/12/2e6d2c3e81cd4418882881f35e0e95bd.pdf
@@ -920,6 +921,20 @@ Compiled 2026-10-06. Fees and rules change; always confirm on brta.gov.bd / bsp.
   https://bikebd.com/blog/yamaha-fzs-fi-v3-review-team-bikebd
 - Rancon launches 2019 Gixxer and Gixxer SF in Bangladesh — The Business Standard, 2020-07-01  
   https://www.tbsnews.net/node/100465
+- BRTA citizen charter: driving licence and motorcycle registration fees (Bangla) — BRTA  
+  https://brta.gov.bd/pages/office-citizen-charters/6922d8a2933eb65569df9729
+- BRTA licence steps and fees, as announced 5 Nov 2026 (Bangla): quotes Tk 4,628 non-professional and Tk 2,832 professional — Dhaka Times, 2026-11-08  
+  https://www.dhakatimes24.com/2026/11/08/416668
+- BRTA extends deadline for motorcycles to display front number plates to 31 Dec — The Business Standard, 2026-10-30  
+  https://www.tbsnews.net/bangladesh/transport/brta-extends-deadline-motorcycles-display-front-number-plates-31-dec-1587396
+- BRTA orders front number plates on motorcycles — bdnews24.com, 2026-10-16  
+  https://bdnews24.com/bangladesh/trrte0u6fs
+- Finance Act 2026 (Act 96 of 2026), s.138: amends Income Tax Act s.264(3) (copy of the bdlaws print, Bangla) — Government of Bangladesh, 2026-06-30  
+  https://bdadvocacy.com/wp-content/uploads/library/acts/finance-act-2026.pdf
+- Income Tax Act 2023, s.264(3), consolidated (copy of the bdlaws print, Bangla) — Government of Bangladesh  
+  https://bdadvocacy.com/wp-content/uploads/library/acts/income-tax-act-2023.pdf
+- Fuel prices remain unchanged for December — The Business Standard, 2026-11-30  
+  https://www.tbsnews.net/bangladesh/fuel-prices-remain-unchanged-december-1618516
 - Bangladesh hikes retail electricity price (slab table) — bdnews24.com, 2026-06-03  
   https://bdnews24.com/economy/9efadd3c57ad
 - BERC withdraws excess power tariff for up to 75 units — Dhaka Tribune, 2026-06-04  
@@ -929,8 +944,8 @@ Compiled 2026-10-06. Fees and rules change; always confirm on brta.gov.bd / bsp.
 
 ### Confidence notes from research
 
-- **registration:** medium - statutory fee slabs are confirmed from the gazette; package totals and road-tax amounts come from secondary guides that disagree slightly. BikeBD's itemised table (Oct 2026) still shows pre-2021 registration fees (4,200/5,600), so it was not used for totals.
-- **licence:** high for fees and documents (BRTA page updated 30 Jun 2026); medium for timeline
+- **registration:** medium - fee slabs are confirmed from the gazette and package totals from BRTA's citizen charter (checked 23 Dec 2026), whose older rows conflict with its newer ones; the DRC and number-plate fees are the charter's; the other line items come from the gazette and secondary guides, and together they do not add up to the total.
+- **licence:** medium - issue fees from BRTA's citizen charter (checked 23 Dec 2026); BRTA's licence page (30 Jun 2026) still shows the older Tk 4,497 / 2,772 + 60 postage, and a 5 Nov 2026 announcement quoted Tk 2,832 for professional; medium for timeline
 - **ccPolicy:** high for 375cc locally-made registration rule; high for the >165cc CBU import ban (read in the Import Policy Order 2026-2029 gazette and its amended text, checked 2026-10-24)
 - **fuel:** high
 - **insurance:** high for legal status and pilot premium; low for comprehensive pricing

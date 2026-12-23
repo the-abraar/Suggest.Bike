@@ -27,10 +27,14 @@ export const whatsappUrl = (text: string) => (WHATSAPP ? `https://wa.me/${WHATSA
 /** GoatCounter site code (the "xxx" in xxx.goatcounter.com). Empty: no analytics script is loaded. See docs/Todo_owner.md. */
 export const GOATCOUNTER_CODE: string = "";
 
-/** Count a custom GoatCounter event; a no-op when analytics is off or blocked. */
-export function track(event: string) {
+/**
+ * Count a GoatCounter event (or, with `event` false, a page view). The async count.js may not have loaded yet, so this
+ * retries for 10 s and then gives up: analytics off or blocked.
+ */
+export function track(path: string, event = true, tries = 20) {
   const gc = (globalThis as { goatcounter?: { count?: (o: { path: string; event: boolean }) => void } }).goatcounter;
-  gc?.count?.({ path: event, event: true });
+  if (gc?.count) gc.count({ path, event });
+  else if (tries > 0) setTimeout(() => track(path, event, tries - 1), 500);
 }
 
 // EN paths that have a server-rendered Bangla twin under /bn/ (Decision 8 in docs/new_judge.md).

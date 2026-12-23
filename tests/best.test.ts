@@ -13,14 +13,17 @@ const RAW = bikes as unknown as BikeLite[];
 const byId = new Map(RAW.map((b) => [b.id, b]));
 const BANDS = guide.registration.bands;
 const latin = (s: string) => s.replace(/[০-৯]/g, (d) => String("০১২৩৪৫৬৭৮৯".indexOf(d)));
-// On-road worked out straight from the JSON (not via cost.ts): ex-showroom + the 2-year package of the bike's cc band.
-const rawOnRoad = (b: BikeLite) => b.priceBDT + (BANDS.find((x) => b.engine.cc <= x.ccMax) ?? BANDS[BANDS.length - 1]).totalBDT;
+// On-road worked out straight from the JSON (not via cost.ts): ex-showroom + the 2-year package of the bike's cc band and weight.
+const rawOnRoad = (b: BikeLite) => {
+  const band = BANDS.find((x) => b.engine.cc <= x.ccMax) ?? BANDS[BANDS.length - 1];
+  return b.priceBDT + (b.weightKg <= 90 ? band.lightTotalBDT : band.totalBDT);
+};
 
 /** Every ৳ figure the site may print on these pages: bikes.json prices, guide.json fees, and the cost engine's monthly figure. */
 const ALLOWED = new Set<number>([
   ...RAW.flatMap((b) => [b.priceBDT, rawOnRoad(b)]),
   ...BIKES.map(monthlyCost), // EVs get their mileage at build time, so the engine reads the built records
-  ...BANDS.flatMap((x) => [x.totalBDT, x.totalBDT10yr, x.totalBDT10yr - x.totalBDT]), // the last: "10-year token costs ৳X more"
+  ...BANDS.flatMap((x) => [x.totalBDT, x.lightTotalBDT, x.totalBDT10yr, x.totalBDT10yr - x.totalBDT]), // the last: "10-year token costs ৳X more"
 ]);
 const text = (p: Landing) => [p.title, p.description, p.h1, p.intro, p.note ?? "", ...p.rows.flatMap((r) => [r.name, ...r.cells]), ...p.faq.flat()].join("\n");
 const pages = LANDING_PATHS.flatMap((path) => (["en", "bn"] as const).map((lang) => ({ path, lang, p: landing(path, lang)! })));

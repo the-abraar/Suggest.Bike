@@ -87,8 +87,8 @@ export function ShareButton({ title, text, url: shared, event, className = "" }:
       try {
         await navigator.share({ title, text, url });
         return;
-      } catch {
-        // dismissed — fall through to copy
+      } catch (e) {
+        if ((e as Error).name === "AbortError") return; // cancelled: leave the clipboard alone; other errors fall through to copy
       }
     }
     try {

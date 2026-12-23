@@ -205,9 +205,9 @@ const BRAND_COLORS: Record<string, string> = {
   Walton: "#0369a1",
 };
 
-/** Engine-oil service interval in km: prefers the bike's maintenance.items.oilChange.km when present. */
+/** Engine-oil service interval in km: a Bangladesh manual's figure when we have one, else the record's BD interval (India/PH manuals run 2-4x longer). */
 export const periodicServiceIntervalKm = (b: Pick<BikeLite, "serviceIntervalKm" | "maintenance">) =>
-  b.maintenance?.items?.oilChange?.km ?? b.serviceIntervalKm;
+  (b.maintenance?.source.region === "BD" ? b.maintenance.items.oilChange?.km : undefined) ?? b.serviceIntervalKm;
 
 export const MAINTENANCE_ITEM_ORDER: MaintenanceItemKey[] = [
   "oilChange",

@@ -58,7 +58,9 @@ test("price-refresh: robots.txt rules for User-agent * are honoured", () => {
 
 // Official pages that render these prices in the browser only, so no fetch can read them; they stay on the owner's checklist.
 const BROWSER_ONLY = new Set([
-  "royal-enfield-classic-350|",
+  "royal-enfield-classic-350|", "royal-enfield-classic-350|Medallion Bronze", "royal-enfield-classic-350|Gun Grey", "royal-enfield-classic-350|Emerald",
+  "royal-enfield-hunter-350|Graphite Grey / Rio White / Dapper Grey", // read by hand: OFFICIAL has no row for this colour group
+  "suzuki-v-strom-sx-250|", // read by hand: add an OFFICIAL row (label "V-STROM SX 250") in scripts/price-refresh.ts, then drop this
   "royal-enfield-meteor-350|", "royal-enfield-meteor-350|Base", "royal-enfield-meteor-350|Stellar Matt Grey", "royal-enfield-meteor-350|Aurora Red", "royal-enfield-meteor-350|Supernova Black",
   "suzuki-gixxer-fi-abs|", "suzuki-gixxer-fi-abs|Fuel Injection, Double Disc", "suzuki-gixxer-fi-abs|Fuel Injection, Double Disc ABS",
 ]);

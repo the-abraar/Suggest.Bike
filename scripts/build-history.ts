@@ -9,7 +9,7 @@ const root = new URL("..", import.meta.url);
 const FILE = "src/data/bikes.json";
 const git = (...args: string[]) => execFileSync("git", args, { cwd: root, encoding: "utf8", maxBuffer: 256 << 20, stdio: ["ignore", "pipe", "ignore"] });
 const slim = (json: string): SnapBike[] => (JSON.parse(json) as SnapBike[]).map(({ id, brand, model, priceBDT, priceAsOf }) => ({ id, brand, model, priceBDT, priceAsOf }));
-const today = new Date().toISOString().slice(0, 10);
+const today = new Date().toLocaleDateString("en-CA"); // local YYYY-MM-DD, like the commit dates (%cI) it sits beside
 const current = slim(readFileSync(new URL(FILE, root), "utf8"));
 
 let snaps: Snapshot[] = [];

@@ -8,6 +8,7 @@ import { join } from "node:path";
 import type { Bike, EngineOil, MaintenanceSchedule } from "../src/lib/types";
 import { engineOilText, maintenanceIntervalText, periodicServiceIntervalKm } from "../src/lib/bike-utils";
 import offersFixture from "./fixtures/offers.json";
+import bikes from "../src/data/bikes.json";
 
 const real = (): Bike[] => JSON.parse(readFileSync(new URL("../src/data/bikes.json", import.meta.url), "utf8"));
 const validate = (bikes: Bike[], env: Record<string, string> = {}, offers?: unknown) => {
@@ -140,6 +141,15 @@ test("validate: maintenance schedule checks source, kind, freeServices and Servi
   assert.equal(uncitedUrl.code, 1);
   assert.match(uncitedUrl.out, /also be listed in sources/);
   assert.equal(periodicServiceIntervalKm({ serviceIntervalKm: 2500 }), 2500);
-  assert.equal(periodicServiceIntervalKm({ serviceIntervalKm: 2500, maintenance: validSchedule("https://example.com/m.pdf") }), 5000);
+  const manual = validSchedule("https://example.com/m.pdf"); // India manual: does not replace the BD interval
+  assert.equal(periodicServiceIntervalKm({ serviceIntervalKm: 2500, maintenance: manual }), 2500);
+  assert.equal(periodicServiceIntervalKm({ serviceIntervalKm: 2500, maintenance: { ...manual, source: { ...manual.source, region: "BD" } } }), 5000);
   assert.equal(maintenanceIntervalText({ km: 5000, days: 120 }, "bn"), "৫,০০০ km বা ১২০ দিন");
+});
+
+test("no on-sale bike has a used asking price at or above its new price", () => {
+  for (const b of bikes as { id: string; status: string; priceBDT: number; usedPrice?: { y1: number | null; y3: number | null } }[]) {
+    if (b.status !== "on-sale") continue;
+    for (const ask of [b.usedPrice?.y1, b.usedPrice?.y3]) if (ask) assert.ok(ask < b.priceBDT, `${b.id}: used ${ask} >= new ${b.priceBDT}`);
+  }
 });

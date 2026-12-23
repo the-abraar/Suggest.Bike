@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Bangladesh motorcycle ownership: rules and costs",
-  "compiledOn": "2026-10-06",
+  "compiledOn": "2026-12-23",
   "currency": "BDT",
   "disclaimer": "Fees and rules change; always confirm on brta.gov.bd / bsp.brta.gov.bd or at your BRTA circle office before paying. Figures marked confidence 'medium' or 'low' come from secondary sources or conflicting reports.",
   "sourceIndex": {
@@ -322,12 +322,52 @@
     "url": "https://www.tbsnews.net/node/100465",
     "publisher": "The Business Standard",
     "date": "2020-07-01"
+   },
+   "brtaCharter": {
+    "title": "BRTA citizen charter: driving licence and motorcycle registration fees (Bangla)",
+    "url": "https://brta.gov.bd/pages/office-citizen-charters/6922d8a2933eb65569df9729",
+    "publisher": "BRTA"
+   },
+   "brtaLicenceNov2026": {
+    "title": "BRTA licence steps and fees, as announced 5 Nov 2026 (Bangla): quotes Tk 4,628 non-professional and Tk 2,832 professional",
+    "url": "https://www.dhakatimes24.com/2026/11/08/416668",
+    "publisher": "Dhaka Times",
+    "date": "2026-11-08"
+   },
+   "frontPlateDeadline": {
+    "title": "BRTA extends deadline for motorcycles to display front number plates to 31 Dec",
+    "url": "https://www.tbsnews.net/bangladesh/transport/brta-extends-deadline-motorcycles-display-front-number-plates-31-dec-1587396",
+    "publisher": "The Business Standard",
+    "date": "2026-10-30"
+   },
+   "frontPlateNotice": {
+    "title": "BRTA orders front number plates on motorcycles",
+    "url": "https://bdnews24.com/bangladesh/trrte0u6fs",
+    "publisher": "bdnews24.com",
+    "date": "2026-10-16"
+   },
+   "financeAct2026": {
+    "title": "Finance Act 2026 (Act 96 of 2026), s.138: amends Income Tax Act s.264(3) (copy of the bdlaws print, Bangla)",
+    "url": "https://bdadvocacy.com/wp-content/uploads/library/acts/finance-act-2026.pdf",
+    "publisher": "Government of Bangladesh",
+    "date": "2026-06-30"
+   },
+   "incomeTaxAct2023": {
+    "title": "Income Tax Act 2023, s.264(3), consolidated (copy of the bdlaws print, Bangla)",
+    "url": "https://bdadvocacy.com/wp-content/uploads/library/acts/income-tax-act-2023.pdf",
+    "publisher": "Government of Bangladesh"
+   },
+   "fuelDec2026": {
+    "title": "Fuel prices remain unchanged for December",
+    "url": "https://www.tbsnews.net/bangladesh/fuel-prices-remain-unchanged-december-1618516",
+    "publisher": "The Business Standard",
+    "date": "2026-11-30"
    }
   }
  },
  "registration": {
-  "asOf": "2026-10-06",
-  "summary": "BRTA's statutory registration fee is only two slabs: up to 100cc = Tk 2,000, above 100cc = Tk 3,000 (Road Transport Rules 2022). Electric bikes use the same slabs by motor power: up to 5 kW = Tk 2,000, above 5 kW = Tk 3,000. There is no separate registration slab for 125cc vs 150cc vs 250cc vs 350cc, so all >100cc bikes pay the same BRTA package. The buyer pays on top of ex-showroom price: registration fee + inspection + digital registration certificate (DRC) + RFID retro-reflective number plate + road tax (tax token, 2-year or 10-year) + a one-time Financial Assistance Fund (Trustee Board) fee + 15% VAT on BRTA service fees. Dealers usually collect this as a 'registration package' and may add a service charge.",
+  "asOf": "2026-12-23",
+  "summary": "BRTA's statutory registration fee is only two slabs: up to 100cc = Tk 2,000, above 100cc = Tk 3,000 (Road Transport Rules 2022). Electric bikes use the same slabs by motor power: up to 5 kW = Tk 2,000, above 5 kW = Tk 3,000. There is no separate registration slab for 125cc vs 150cc vs 250cc vs 350cc, so all >100cc bikes pay the same BRTA registration fee. The package total also depends on weight: BRTA's citizen charter (checked 23 Dec 2026) lists, with a 2-year tax token, Tk 10,463 (up to 100cc) and Tk 12,073 (above 100cc) for bikes over 90 kg, and Tk 9,313 and Tk 10,923 for bikes of 90 kg or less. This site uses the over-90 kg totals, and the lighter ones for bikes listed at 90 kg or less. The buyer pays on top of ex-showroom price: registration fee + inspection + digital registration certificate (DRC) + RFID retro-reflective number plate + road tax (tax token, 2-year or 10-year) + a one-time Financial Assistance Fund (Trustee Board) fee + 15% VAT on BRTA service fees. Dealers usually collect this as a 'registration package' and may add a service charge.",
   "ev": {
    "motorKWMax": 5,
    "note": "Electric motorcycles and scooters use the same two slabs, set by rated motor power instead of cc: motor up to 5 kW = Tk 2,000 (Sch.1 item 21-ka, same as up to 100cc), above 5 kW = Tk 3,000 (item 21-kha). Every EV listed here is rated 5 kW or less, so it gets the up-to-100cc package. The other package items (inspection, DRC, plate, Trustee fee) are not cc-based; the gazette page read does not cover road tax for EVs, so the up-to-100cc tax token is assumed (confidence medium).",
@@ -339,9 +379,11 @@
     "label": "~100cc (up to 100cc)",
     "ccMin": 0,
     "ccMax": 100,
-    "totalBDT": 10664,
-    "totalBDT10yr": 19664,
-    "totalNote": "Secondary-source package totals (DeshiBiker, May 2025): 2-year tax token Tk 10,664; 10-year tax token Tk 19,664. PDTS (Jun 2024) lists Tk 10,441 / 19,441 for >90kg ≤100cc and Tk 9,291 / 13,891 for <90kg bikes, so expect roughly Tk 9,300-10,700 (2-yr) or Tk 13,900-19,700 (10-yr).",
+    "totalBDT": 10463,
+    "totalBDT10yr": 19663,
+    "lightTotalBDT": 9313,
+    "lightTotalBDT10yr": 13913,
+    "totalNote": "BRTA citizen charter totals for bikes over 90 kg (checked 23 Dec 2026): Tk 10,463 with a 2-year tax token; Tk 19,663 over 10 years (plus 4 instalments of Tk 2,300). 90 kg or less: Tk 9,313 and Tk 13,913. The same page also has an older-looking row giving Tk 9,291 for 50-125cc bikes of 90 kg or less.",
     "confidence": "medium",
     "breakdown": [
      {
@@ -355,23 +397,23 @@
       "confidence": "high"
      },
      {
-      "item": "Digital Registration Certificate (DRC / smart card blue book)",
-      "amountBDT": 540,
+      "item": "Digital Registration Certificate (DRC / smart card blue book), VAT included",
+      "amountBDT": 555,
       "confidence": "high"
      },
      {
-      "item": "RFID retro-reflective number plate (single-plate rate per 2012 memo; BikeBD also lists 2,200)",
-      "amountBDT": 2200,
+      "item": "RFID retro-reflective number plate (single plate), VAT included",
+      "amountBDT": 2260,
       "confidence": "medium"
      },
      {
       "item": "Road tax / tax token, 2 years (VAT-inclusive per DeshiBiker)",
-      "amountBDT": 1150,
+      "amountBDT": 2300,
       "confidence": "medium"
      },
      {
       "item": "Road tax / tax token, 10 years paid upfront (alternative to 2-year)",
-      "amountBDT": 5750,
+      "amountBDT": 11500,
       "confidence": "medium"
      },
      {
@@ -380,10 +422,10 @@
       "confidence": "medium"
      },
      {
-      "item": "VAT 15% on BRTA service fees (registration, inspection, DRC, plate)",
-      "amountBDT": 831,
+      "item": "VAT 15% on the registration and inspection fees",
+      "amountBDT": 420,
       "confidence": "medium",
-      "note": "Computed as 15% of 2,000+800+540+2,200; official components sum to ~Tk 8,671 (2-yr) and the gap to the ~Tk 10,664 market total is not explained in any source found."
+      "note": "Computed as 15% of 2,000+800; DRC and plate are VAT-inclusive in BRTA's citizen charter. These items sum to Tk 9,485 (2-yr), less than BRTA's published Tk 10,463, which is not itemised."
      }
     ]
    },
@@ -391,9 +433,11 @@
     "label": "~125cc",
     "ccMin": 101,
     "ccMax": 125,
-    "totalBDT": 11764,
-    "totalBDT10yr": 20964,
-    "totalNote": "Same BRTA package as every >100cc bike. DeshiBiker (May 2025): Tk 11,764 (2-yr) / Tk 20,964 (10-yr). PDTS gives Tk 20,764 for 10-yr (likely a typo; 11,764 + 4 x 2,300 = 20,964).",
+    "totalBDT": 12073,
+    "totalBDT10yr": 21273,
+    "lightTotalBDT": 10923,
+    "lightTotalBDT10yr": 15523,
+    "totalNote": "BRTA citizen charter totals for bikes over 90 kg (checked 23 Dec 2026): Tk 12,073 with a 2-year tax token; Tk 21,273 over 10 years (plus 4 instalments of Tk 2,300). 90 kg or less: Tk 10,923 and Tk 15,523. The same page also lists Tk 11,764 for bikes over 90 kg above 125cc, which conflicts with its Tk 12,073 row.",
     "confidence": "medium",
     "breakdownRef": "above100cc"
    },
@@ -401,9 +445,11 @@
     "label": "~150-165cc",
     "ccMin": 126,
     "ccMax": 165,
-    "totalBDT": 11764,
-    "totalBDT10yr": 20964,
-    "totalNote": "Same as >100cc. Budget reports differ: the Daily Star (4 Jun 2026) said owners of bikes above 150cc would need a TIN; the Dhaka Tribune (6 Jun 2026) said owners of bikes above 165cc would instead show proof of return submission (PSR) at registration and renewal. We could not confirm which rule is in the final Finance Act 2026 (checked 14 Oct 2026), so ask the dealer or BRTA.",
+    "totalBDT": 12073,
+    "totalBDT10yr": 21273,
+    "lightTotalBDT": 10923,
+    "lightTotalBDT10yr": 15523,
+    "totalNote": "BRTA citizen charter totals for bikes over 90 kg (checked 23 Dec 2026): Tk 12,073 with a 2-year tax token; Tk 21,273 over 10 years (plus 4 instalments of Tk 2,300). 90 kg or less: Tk 10,923 and Tk 15,523. The same page also lists Tk 11,764 for bikes over 90 kg above 125cc, which conflicts with its Tk 12,073 row. For 150cc and above you need a TIN certificate (proof of tax return is not required) at registration, ownership transfer and fitness renewal (Income Tax Act 2023 s.264(3), as amended by the Finance Act 2026; checked 23 Dec 2026).",
     "confidence": "medium",
     "breakdownRef": "above100cc"
    },
@@ -411,20 +457,24 @@
     "label": "~250cc",
     "ccMin": 166,
     "ccMax": 250,
-    "totalBDT": 11764,
-    "totalBDT10yr": 20964,
-    "totalNote": "Registration fee schedule has no separate slab above 100cc, so BRTA charges should match the >100cc package. No source found itemising a 250cc registration specifically; dealer packages may differ.",
-    "confidence": "low",
+    "totalBDT": 12073,
+    "totalBDT10yr": 21273,
+    "lightTotalBDT": 10923,
+    "lightTotalBDT10yr": 15523,
+    "totalNote": "BRTA citizen charter totals for bikes over 90 kg (checked 23 Dec 2026): Tk 12,073 with a 2-year tax token; Tk 21,273 over 10 years (plus 4 instalments of Tk 2,300). 90 kg or less: Tk 10,923 and Tk 15,523. The same page also lists Tk 11,764 for bikes over 90 kg above 125cc, which conflicts with its Tk 12,073 row.",
+    "confidence": "medium",
     "breakdownRef": "above100cc"
    },
    {
     "label": "~350cc",
     "ccMin": 251,
     "ccMax": 375,
-    "totalBDT": 11764,
-    "totalBDT10yr": 20964,
-    "totalNote": "Same statutory slab as >100cc. Only locally manufactured/assembled bikes up to 375cc are registrable (see ccPolicy). Some brands (e.g. Royal Enfield via IFAD) have run free-2-year-registration promotions. No source itemising a 350cc registration found.",
-    "confidence": "low",
+    "totalBDT": 12073,
+    "totalBDT10yr": 21273,
+    "lightTotalBDT": 10923,
+    "lightTotalBDT10yr": 15523,
+    "totalNote": "BRTA citizen charter totals for bikes over 90 kg (checked 23 Dec 2026): Tk 12,073 with a 2-year tax token; Tk 21,273 over 10 years (plus 4 instalments of Tk 2,300). 90 kg or less: Tk 10,923 and Tk 15,523. The same page also lists Tk 11,764 for bikes over 90 kg above 125cc, which conflicts with its Tk 12,073 row.",
+    "confidence": "medium",
     "breakdownRef": "above100cc"
    }
   ],
@@ -441,13 +491,13 @@
      "confidence": "high"
     },
     {
-     "item": "Digital Registration Certificate (DRC)",
-     "amountBDT": 540,
+     "item": "Digital Registration Certificate (DRC), VAT included",
+     "amountBDT": 555,
      "confidence": "high"
     },
     {
-     "item": "RFID retro-reflective number plate",
-     "amountBDT": 2200,
+     "item": "RFID retro-reflective number plate, VAT included",
+     "amountBDT": 2260,
      "confidence": "medium"
     },
     {
@@ -466,10 +516,10 @@
      "confidence": "medium"
     },
     {
-     "item": "VAT 15% on BRTA service fees (registration, inspection, DRC, plate)",
-     "amountBDT": 981,
+     "item": "VAT 15% on the registration and inspection fees",
+     "amountBDT": 570,
      "confidence": "medium",
-     "note": "Computed: 15% of 3,000+800+540+2,200. Official components sum to ~Tk 10,971 (2-yr); market quotes are ~Tk 11,764, unexplained Tk ~800 difference may be other charges/rounding."
+     "note": "Computed: 15% of 3,000+800; DRC and plate are VAT-inclusive in BRTA's citizen charter. These items sum to Tk 10,635 (2-yr), less than BRTA's published Tk 12,073, which is not itemised."
     }
    ]
   },
@@ -499,7 +549,7 @@
    },
    {
     "date": "ongoing",
-    "change": "10-year tax token rule: a motorcycle's road tax is payable for a maximum of 10 years (upfront ~Tk 11,500 for >100cc, or Tk 2,300 every 2 years). After 10 years the bike gets a 'tax-free' token renewed every 5 years for a token Tk 23 bank deposit.",
+    "change": "10-year tax token rule: a motorcycle's road tax is payable for a maximum of 10 years (for bikes over 90 kg, ~Tk 11,500 upfront or Tk 2,300 every 2 years; half that at 90 kg or less). After 10 years the bike gets a 'tax-free' token renewed every 5 years for a token Tk 23 bank deposit.",
     "source": {
      "title": "What To Do When The Motorcycle Tax Token Validity Exceeds 10 Years?",
      "url": "https://www.bikebd.com/bn/blog/what-to-do-when-the-motorcycle-tax-token-validity-exceeds-10-years",
@@ -510,7 +560,7 @@
    },
    {
     "date": "2026-06-04",
-    "change": "Proposed first-ever annual advance income tax (AIT) on motorcycles in the FY2026-27 budget (initially Tk 2,000 for 111-125cc, Tk 5,000 for 126-165cc, Tk 10,000 above 165cc) was dropped after protests. No motorcycle AIT is in force. Budget reports then said owners of bikes above 165cc would show proof of return submission (PSR) at registration and renewal (an earlier report said a TIN for bikes above 150cc); the final Finance Act 2026 text was not confirmed as of 14 Oct 2026.",
+    "change": "Proposed first-ever annual advance income tax (AIT) on motorcycles in the FY2026-27 budget (initially Tk 2,000 for 111-125cc, Tk 5,000 for 126-165cc, Tk 10,000 above 165cc) was dropped after protests. No motorcycle AIT is in force. The Finance Act 2026 requires only a TIN certificate, not proof of return submission, for motorcycles of 150cc and above at registration, ownership transfer and fitness renewal (checked 23 Dec 2026).",
     "source": {
      "title": "Govt may drop planned wealth tax, bike and rickshaw AIT",
      "url": "https://www.thedailystar.net/business/economy/news/govt-may-drop-planned-wealth-tax-bike-and-rickshaw-ait-4190076",
@@ -530,6 +580,22 @@
    "Collect DRC and RFID number plate on SMS notice (BikeBD: typically within ~1 month)"
   ],
   "sources": [
+   {
+    "title": "BRTA citizen charter: driving licence and motorcycle registration fees (Bangla)",
+    "url": "https://brta.gov.bd/pages/office-citizen-charters/6922d8a2933eb65569df9729",
+    "publisher": "BRTA"
+   },
+   {
+    "title": "Finance Act 2026 (Act 96 of 2026), s.138: amends Income Tax Act s.264(3) (copy of the bdlaws print, Bangla)",
+    "url": "https://bdadvocacy.com/wp-content/uploads/library/acts/finance-act-2026.pdf",
+    "publisher": "Government of Bangladesh",
+    "date": "2026-06-30"
+   },
+   {
+    "title": "Income Tax Act 2023, s.264(3), consolidated (copy of the bdlaws print, Bangla)",
+    "url": "https://bdadvocacy.com/wp-content/uploads/library/acts/income-tax-act-2023.pdf",
+    "publisher": "Government of Bangladesh"
+   },
    {
     "title": "BRTA - Road Transport Rules 2022, Schedule-1 fees (Bangladesh Gazette Extraordinary, 27 Dec 2022), via brta.gov.bd 'বিভিন্ন ফি'",
     "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-brta/2024/12/2e6d2c3e81cd4418882881f35e0e95bd.pdf",
@@ -596,10 +662,10 @@
     "date": "2026-06-04"
    }
   ],
-  "confidence": "medium - statutory fee slabs are confirmed from the gazette; package totals and road-tax amounts come from secondary guides that disagree slightly. BikeBD's itemised table (Oct 2026) still shows pre-2021 registration fees (4,200/5,600), so it was not used for totals."
+  "confidence": "medium - fee slabs are confirmed from the gazette and package totals from BRTA's citizen charter (checked 23 Dec 2026), whose older rows conflict with its newer ones; the DRC and number-plate fees are the charter's; the other line items come from the gazette and secondary guides, and together they do not add up to the total."
  },
  "licence": {
-  "asOf": "2026-10-06",
+  "asOf": "2026-12-23",
   "eligibility": {
    "minAgeNonProfessional": 18,
    "minAgeProfessional": 21,
@@ -617,18 +683,16 @@
    },
    {
     "type": "Smart card - non-professional",
-    "feeBDT": 4497,
+    "feeBDT": 4628,
     "validityYears": 10,
-    "postalDeliveryBDT": 60,
-    "confidence": "high"
+    "confidence": "medium"
    },
    {
     "type": "Smart card - professional (needed for commercial riding)",
-    "feeBDT": 2772,
+    "feeBDT": 2838,
     "validityYears": 5,
-    "postalDeliveryBDT": 60,
     "extra": "Dope test report must be uploaded",
-    "confidence": "high"
+    "confidence": "medium"
    }
   ],
   "documents": [
@@ -666,7 +730,7 @@
    {
     "step": 4,
     "title": "Apply for smart card",
-    "detail": "Upload learner licence with pass seal, pay Tk 4,497 (non-professional, 10 yr) or Tk 2,772 (professional, 5 yr) + Tk 60 postage online. Bank-counter payment is no longer accepted."
+    "detail": "Upload learner licence with pass seal, pay Tk 4,628 (non-professional, 10 yr) or Tk 2,838 (professional, 5 yr) online. Bank-counter payment is no longer accepted."
    },
    {
     "step": 5,
@@ -710,9 +774,20 @@
     "title": "BRTA Service Portal (BSP)",
     "url": "https://bsp.brta.gov.bd/",
     "publisher": "BRTA"
+   },
+   {
+    "title": "BRTA citizen charter: driving licence and motorcycle registration fees (Bangla)",
+    "url": "https://brta.gov.bd/pages/office-citizen-charters/6922d8a2933eb65569df9729",
+    "publisher": "BRTA"
+   },
+   {
+    "title": "BRTA licence steps and fees, as announced 5 Nov 2026 (Bangla): quotes Tk 4,628 non-professional and Tk 2,832 professional",
+    "url": "https://www.dhakatimes24.com/2026/11/08/416668",
+    "publisher": "Dhaka Times",
+    "date": "2026-11-08"
    }
   ],
-  "confidence": "high for fees and documents (BRTA page updated 30 Jun 2026); medium for timeline"
+  "confidence": "medium - issue fees from BRTA's citizen charter (checked 23 Dec 2026); BRTA's licence page (30 Jun 2026) still shows the older Tk 4,497 / 2,772 + 60 postage, and a 5 Nov 2026 announcement quoted Tk 2,832 for professional; medium for timeline"
  },
  "ccPolicy": {
   "asOf": "2026-10-24",
@@ -848,7 +923,7 @@
   "diesel": 135,
   "kerosene": 155,
   "unit": "BDT per litre",
-  "asOf": "2026-10-01",
+  "asOf": "2026-11-30",
   "effectiveFrom": "2026-09-20",
   "electricity": {
    "tkPerKWh": 9.1,
@@ -878,14 +953,20 @@
     }
    ]
   },
-  "note": "October 2026 prices unchanged from the 20 Sep 2026 revision, when every fuel was raised by Tk 20/litre. Prices are reviewed monthly by the Energy and Mineral Resources Division (automatic formula-based pricing introduced 2024), but the October decision was announced as 'retained with approval of the appropriate authority'. UNB reports prices rose up to ~36% between Jan and Sep 2026.",
+  "note": "December 2026 prices unchanged from the 20 Sep 2026 revision, when every fuel was raised by Tk 20/litre. Prices are reviewed monthly by the Energy and Mineral Resources Division (automatic formula-based pricing introduced 2024). UNB reports prices rose up to ~36% between Jan and Sep 2026.",
   "source": {
-   "title": "Fuel prices unchanged for October",
-   "url": "https://www.dhakatribune.com/bangladesh/power-energy/421056/fuel-prices-unchanged-for-october",
-   "publisher": "Dhaka Tribune",
-   "date": "2026-09-30"
+   "title": "Fuel prices remain unchanged for December",
+   "url": "https://www.tbsnews.net/bangladesh/fuel-prices-remain-unchanged-december-1618516",
+   "publisher": "The Business Standard",
+   "date": "2026-11-30"
   },
   "sources": [
+   {
+    "title": "Fuel prices remain unchanged for December",
+    "url": "https://www.tbsnews.net/bangladesh/fuel-prices-remain-unchanged-december-1618516",
+    "publisher": "The Business Standard",
+    "date": "2026-11-30"
+   },
    {
     "title": "Fuel prices unchanged for October",
     "url": "https://www.dhakatribune.com/bangladesh/power-energy/421056/fuel-prices-unchanged-for-october",
@@ -1169,8 +1250,20 @@
   },
   {
    "title": "Number plate, RFID tag and the front plate",
-   "detail": "Riding without the registration plate fixed and displayed breaks s.16(3): up to 6 months in jail, a fine up to Tk 50,000, or both (s.72). BRTA says the retro-reflective plate and RFID tag are mandatory, and on 24 Jun 2026 warned owners who had not collected them from their circle office of legal action (no deadline given). A front plate for motorcycles, so Dhaka's AI cameras can read it, was decided on 18 Jul 2026; a BRTA committee formed on 13 Aug 2026 was still working out size and position (report of 20 Aug 2026). Wait for BRTA's specification before fitting one.",
+   "detail": "Riding without the registration plate fixed and displayed breaks s.16(3): up to 6 months in jail, a fine up to Tk 50,000, or both (s.72). BRTA says the retro-reflective plate and RFID tag are mandatory, and on 24 Jun 2026 warned owners who had not collected them from their circle office of legal action (no deadline given). Motorcycles must also carry a manual (non-RFID) front number plate by 31 Dec 2026 (BRTA notice of 16 Oct; deadline extended from 15 Nov) or face legal action. Scooters: 200 x 100 mm. Other motorcycles: 285 x 50 mm. Letters and numbers at least 20 mm high; stainless steel or aluminium, white with black Bangla lettering, no decoration; the owner pays. It does not replace the rear RFID plate. Checked 23 Dec 2026; confirm with BRTA before you order one.",
    "sources": [
+    {
+     "title": "BRTA extends deadline for motorcycles to display front number plates to 31 Dec",
+     "url": "https://www.tbsnews.net/bangladesh/transport/brta-extends-deadline-motorcycles-display-front-number-plates-31-dec-1587396",
+     "publisher": "The Business Standard",
+     "date": "2026-10-30"
+    },
+    {
+     "title": "BRTA orders front number plates on motorcycles",
+     "url": "https://bdnews24.com/bangladesh/trrte0u6fs",
+     "publisher": "bdnews24.com",
+     "date": "2026-10-16"
+    },
     {
      "title": "Road Transport Act 2018 (official Bangla text)",
      "url": "https://bdlaws.minlaw.gov.bd/act-print-1262.html",
@@ -1182,15 +1275,9 @@
      "url": "https://www.banglatribune.com/953538",
      "publisher": "Bangla Tribune",
      "date": "2026-06-24"
-    },
-    {
-     "title": "Motorcycles to get a front number plate for AI-camera detection (Bangla)",
-     "url": "https://www.ittefaq.com.bd/805173/",
-     "publisher": "The Daily Ittefaq",
-     "date": "2026-08-20"
     }
    ],
-   "asOf": "2026-10-14",
+   "asOf": "2026-12-23",
    "confidence": "medium"
   }
  ],

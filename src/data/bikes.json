@@ -8403,8 +8403,8 @@
    "deo scooter"
   ],
   "usedPrice": {
-   "y1": 175000,
-   "y3": 160000,
+   "y1": null,
+   "y3": null,
    "listingsSeen": 24,
    "asOf": "2026-10",
    "sources": [
@@ -8419,7 +8419,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Dio_2.jpg"
   },
-  "priceNote": "BikeBD's Dio page shows both ৳1,57,000 and an older ৳1,99,000."
+  "priceNote": "BikeBD's Dio page shows both ৳1,57,000 and an older ৳1,99,000.",
+  "dataNote": "2026-12-23: the Oct 2026 bikroy asks (~1 yr 175,000, ~3 yr 160,000) were above the new price, so they were dropped; re-check listings."
  },
  {
   "id": "yamaha-saluto-125",
@@ -12602,12 +12603,11 @@
   "model": "V-Strom SX 250",
   "category": "adventure",
   "status": "on-sale",
-  "availability": "unconfirmed",
-  "priceBDT": 429950,
-  "priceNote": "BikeBD lists ৳4,49,950. Not on suzuki.com.bd's model list (Oct 2026).",
+  "priceBDT": 449950,
+  "priceNote": "Suzuki BD lists it from ৳4,49,950 (Dec 2026).",
   "priceAsOf": "2026-12",
-  "priceSource": "https://www.bikebd.com/price/suzuki-v-strom-sx",
-  "dataNote": "The site owner reported a ৳4,50,000 regular price at dealers (Oct 2026). Availability: Not on suzuki.com.bd/bikes (10 models, Oct 2026); BikeBD still lists it. Ask the distributor or a showroom, then drop \"availability\" or set status.",
+  "priceSource": "https://www.suzuki.com.bd/bikes",
+  "dataNote": "2026-12-23: suzuki.com.bd/bikes lists V-STROM SX 250 'START FROM BDT 449,950'; the BikeBD figure and availability flag were dropped.",
   "distributor": "Rancon Motorbikes Ltd",
   "engine": {
    "cc": 249,
@@ -12719,6 +12719,7 @@
    }
   ],
   "sources": [
+   "https://www.suzuki.com.bd/bikes",
    "https://www.bikebd.com/price/suzuki-v-strom-sx",
    "https://www.bikebd.com/price/suzuki-v-strom-sx/specifications",
    "https://suzukicycles.org/V-Strom/V-Strom-250SX.shtml",
@@ -12752,7 +12753,7 @@
     "পিলিয়ন নিয়ে লম্বা রাইড",
     "গ্রামের খারাপ রাস্তা"
    ],
-   "priceNote": "BikeBD-তে ৳৪,৪৯,৯৫০। suzuki.com.bd-র মডেল তালিকায় নেই (অক্টোবর ২০২৬)।",
+   "priceNote": "Suzuki BD-র তালিকায় দাম শুরু ৳৪,৪৯,৯৫০ থেকে (ডিসেম্বর ২০২৬)।",
    "partNotes": [
     null,
     null,
@@ -13185,9 +13186,9 @@
   "variant": "Metro Rebel (Dual Channel ABS)",
   "category": "classic",
   "status": "on-sale",
-  "priceBDT": 371500,
-  "priceNote": "Rebel Blue/Red/Black dual-channel ABS ৳3,71,500; base Hunter 350 (Retro, single-channel ABS, rear drum) listed at ৳3,46,500. Launched Oct 2024 at ~৳3.4 lakh.",
-  "priceAsOf": "2026-10",
+  "priceBDT": 380000,
+  "priceNote": "Royal Enfield BD: ৳3,80,000 ex-showroom for Rebel Blue, London Red, Tokyo Black, Mumbai Yellow and Moonshot White; ৳3,75,000 for Graphite Grey, Rio White and Dapper Grey (Dec 2026).",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/hunter-350/",
   "distributor": "IFAD Motors Ltd",
   "assembledInBD": true,
@@ -13330,7 +13331,7 @@
     "উইকেন্ডে হাইওয়ে রাইড",
     "স্টাইল নিয়ে সচেতন শহুরে রাইডার"
    ],
-   "priceNote": "Rebel Blue/Red/Black ডুয়াল-চ্যানেল ABS ৳৩,৭১,৫০০; বেস Hunter 350 (Retro, সিঙ্গেল-চ্যানেল ABS, রিয়ার ড্রাম) লিস্টেড ৳৩,৪৬,৫০০। অক্টোবর ২০২৪-এ ~৳৩.৪ লাখে লঞ্চ হয়েছে।",
+   "priceNote": "Royal Enfield BD: Rebel Blue, London Red, Tokyo Black, Mumbai Yellow ও Moonshot White রঙের শোরুম মূল্য ৳৩,৮০,০০০; Graphite Grey, Rio White ও Dapper Grey ৳৩,৭৫,০০০ (ডিসেম্বর ২০২৬)।",
    "partNotes": [
     null,
     null,
@@ -13367,13 +13368,14 @@
   },
   "variants": [
    {
-    "name": "Hunter 350 (base)",
-    "priceBDT": 346500,
-    "priceSource": "https://www.bikebd.com/brand/royal-enfield"
+    "name": "Graphite Grey / Rio White / Dapper Grey",
+    "priceBDT": 375000,
+    "abs": "dual",
+    "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/hunter-350/"
    },
    {
     "name": "Rebel Blue/Red/Black (dual-channel ABS)",
-    "priceBDT": 371500,
+    "priceBDT": 380000,
     "abs": "dual",
     "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/hunter-350/"
    }
@@ -13455,11 +13457,11 @@
   "model": "Classic 350",
   "category": "classic",
   "status": "on-sale",
-  "priceBDT": 447700,
-  "priceNote": "Royal Enfield's BD page lists ৳4,47,700 for all six colours (Oct 2026). bikebd's older list still shows Halcyon ৳4,32,500 and Chrome ৳4,83,000; confirm the colour price at the showroom.",
-  "priceAsOf": "2026-10",
+  "priceBDT": 445000,
+  "priceNote": "Royal Enfield's BD page starts at ৳4,45,000; other colours are listed from ৳4,47,000 up to ৳4,89,000 (Dec 2026). Confirm the colour price at the showroom.",
+  "priceAsOf": "2026-12",
   "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/classic-350/",
-  "dataNote": "2026-10-14: royalenfield.com/bd/en/motorcycles/classic-350/ shows 'Dual Channel ABS, Price Starting From BDT 4,47,700' for the colours it lists and 'large diameter disc brakes'; rear disc follows from dual-channel ABS. Was single-channel with rear drum (critique B4).",
+  "dataNote": "2026-10-14: royalenfield.com/bd/en/motorcycles/classic-350/ shows 'Dual Channel ABS, Price Starting From BDT 4,47,700' for the colours it lists and 'large diameter disc brakes'; rear disc follows from dual-channel ABS. Was single-channel with rear drum (critique B4). 2026-12-23: the same page lists Medallion Bronze 4,45,000, Gun Grey 4,59,000, Emerald 4,89,000, the rest 4,47,000-4,47,700.",
   "distributor": "IFAD Motors Ltd",
   "assembledInBD": true,
   "engine": {
@@ -13601,7 +13603,7 @@
     "যারা চটপটে হ্যান্ডলিংয়ের চেয়ে স্টাইল আর আরাম বেশি চান",
     "লম্বা উইকেন্ড রাইড"
    ],
-   "priceNote": "Royal Enfield-এর বাংলাদেশ পেজে ছয়টি রঙেরই দাম ৳৪,৪৭,৭০০ (অক্টোবর ২০২৬)। bikebd-র পুরনো তালিকায় এখনো Halcyon ৳৪,৩২,৫০০ আর Chrome ৳৪,৮৩,০০০; শোরুমে রঙ অনুযায়ী দাম মিলিয়ে নিন।",
+   "priceNote": "Royal Enfield-এর বাংলাদেশ পেজে দাম শুরু ৳৪,৪৫,০০০ থেকে; অন্য রঙগুলো ৳৪,৪৭,০০০ থেকে ৳৪,৮৯,০০০ (ডিসেম্বর ২০২৬)। শোরুমে রঙ অনুযায়ী দাম মিলিয়ে নিন।",
    "partNotes": [
     null,
     null,
@@ -13707,7 +13709,27 @@
      "km": 5000
     }
    }
-  }
+  },
+  "variants": [
+   {
+    "name": "Medallion Bronze",
+    "priceBDT": 445000,
+    "abs": "dual",
+    "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/classic-350/"
+   },
+   {
+    "name": "Gun Grey",
+    "priceBDT": 459000,
+    "abs": "dual",
+    "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/classic-350/"
+   },
+   {
+    "name": "Emerald",
+    "priceBDT": 489000,
+    "abs": "dual",
+    "priceSource": "https://www.royalenfield.com/bd/en/motorcycles/classic-350/"
+   }
+  ]
  },
  {
   "id": "royal-enfield-bullet-350",
@@ -14422,8 +14444,8 @@
   "category": "sport",
   "status": "on-sale",
   "availability": "unconfirmed",
-  "priceBDT": 370000,
-  "priceNote": "Regular price ৳4,43,000, offer ৳3,70,000 (BikeBD, Oct 2026). KTM India discontinued the RC 125 in 2025; BD availability depends on remaining Runner stock.",
+  "priceBDT": 443000,
+  "priceNote": "Regular price ৳4,43,000. BikeBD also showed an offer of ৳3,70,000 with no end date (Oct 2026), so ask the showroom. KTM India discontinued the RC 125 in 2025; BD availability depends on remaining Runner stock.",
   "priceAsOf": "2026-12",
   "priceSource": "https://bikebd.com/price/ktm-rc-125-2022",
   "dataNote": "Availability: KTM India discontinued the RC 125 in 2025; Runner stock in BD not confirmed. Ask the distributor or a showroom, then drop \"availability\" or set status.",
@@ -14558,7 +14580,7 @@
     "তরুণ বাইকপ্রেমী",
     "ছোট উইকেন্ড রাইড"
    ],
-   "priceNote": "রেগুলার দাম ৳৪,৪৩,০০০, অফারে ৳৩,৭০,০০০ (BikeBD, অক্টোবর ২০২৬)। KTM India ২০২৫-এ RC 125 বন্ধ করেছে; BD-তে পাওয়া যাবে কিনা Runner-এর বাকি স্টকের উপর নির্ভর করে।",
+   "priceNote": "রেগুলার দাম ৳৪,৪৩,০০০। BikeBD-তে শেষ তারিখ ছাড়া ৳৩,৭০,০০০-এর একটি অফারও ছিল (অক্টোবর ২০২৬), তাই শোরুমে জিজ্ঞেস করুন। KTM India ২০২৫-এ RC 125 বন্ধ করেছে; BD-তে পাওয়া যাবে কিনা Runner-এর বাকি স্টকের উপর নির্ভর করে।",
    "partNotes": [
     null,
     null,
@@ -15219,8 +15241,8 @@
   "model": "Demon GR165R",
   "category": "sport",
   "status": "on-sale",
-  "priceBDT": 314999,
-  "priceNote": "Offer price ৳3,14,999 (regular ৳3,24,000). Demon GR165RR (dual-channel ABS) ৳3,70,000.",
+  "priceBDT": 324000,
+  "priceNote": "Regular price ৳3,24,000. BikeBD also showed an offer of ৳3,14,999 with no end date (Oct 2026), so ask the showroom.",
   "priceAsOf": "2026-10",
   "priceSource": "https://bikebd.com/price/gpx-demon-gr165r",
   "distributor": "Speedoz Ltd (GPX Racing Bangladesh)",
@@ -15354,7 +15376,7 @@
     "একা হাইওয়ে রাইড",
     "তরুণ বাইকপ্রেমী"
    ],
-   "priceNote": "অফার প্রাইস ৳৩,১৪,৯৯৯ (রেগুলার ৳৩,২৪,০০০)। Demon GR165RR (ডুয়াল-চ্যানেল ABS) ৳৩,৭০,০০০।",
+   "priceNote": "রেগুলার দাম ৳৩,২৪,০০০। BikeBD-তে শেষ তারিখ ছাড়া ৳৩,১৪,৯৯৯-এর একটি অফারও ছিল (অক্টোবর ২০২৬), তাই শোরুমে জিজ্ঞেস করুন।",
    "partNotes": [
     null,
     null,
