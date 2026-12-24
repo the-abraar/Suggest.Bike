@@ -1,4 +1,4 @@
-Frozen until GoatCounter has 2 weeks of data: no features; only measurement, truth fixes and SEO. Call source: `~/Everything/dev/products/decision.md` (November bet, default A).
+Frozen until GoatCounter has 2 weeks of data: no features; only measurement, truth fixes and SEO. Call source: `~/Everything/dev/products/extras/decision.md` (November bet, default A).
 
 # Agent notes
 
