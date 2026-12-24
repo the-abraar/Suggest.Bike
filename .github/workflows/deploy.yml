@@ -81,4 +81,5 @@ jobs:
     steps:
       - env:
           PAYLOAD: ${{ needs.build.outputs.indexnow }}
-        run: curl -fsS -w 'HTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data-binary "$PAYLOAD" https://api.indexnow.org/indexnow
+        run: |
+          curl -fsS -w 'HTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data-binary "$PAYLOAD" https://api.indexnow.org/indexnow
