@@ -43,7 +43,7 @@ test("the share card shows only the bike and public numbers: no personal data re
 
 test("track() waits for the async count.js instead of dropping the event", async () => {
   const seen: unknown[] = [];
-  track("share-landing");
+  track("share-landing", true, 20); // the default is 0 tries while GOATCOUNTER_CODE is empty
   (globalThis as { goatcounter?: unknown }).goatcounter = { count: (o: unknown) => seen.push(o) };
   await new Promise((r) => setTimeout(r, 600));
   delete (globalThis as { goatcounter?: unknown }).goatcounter;

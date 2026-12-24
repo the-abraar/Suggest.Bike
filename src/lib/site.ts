@@ -29,9 +29,9 @@ export const GOATCOUNTER_CODE: string = "suggestbike";
 
 /**
  * Count a GoatCounter event (or, with `event` false, a page view). The async count.js may not have loaded yet, so this
- * retries for 10 s and then gives up: analytics off or blocked.
+ * retries for 10 s and then gives up: blocked. With no GOATCOUNTER_CODE there is no script to wait for, so it does nothing.
  */
-export function track(path: string, event = true, tries = 20) {
+export function track(path: string, event = true, tries = GOATCOUNTER_CODE ? 20 : 0) {
   const gc = (globalThis as { goatcounter?: { count?: (o: { path: string; event: boolean }) => void } }).goatcounter;
   if (gc?.count) gc.count({ path, event });
   else if (tries > 0) setTimeout(() => track(path, event, tries - 1), 500);
