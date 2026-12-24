@@ -5,7 +5,7 @@ Owner-only steps: they need your Google and Namecheap logins. The whole setup ta
 State on 2026-10-13 (checked with `dig` and `curl`):
 - `https://suggest.bike` is live on GitHub Pages. `http://` and `www.` both redirect (301) to `https://suggest.bike/`.
 - `robots.txt` allows everything and points to `https://suggest.bike/sitemap.xml`.
-- The live sitemap has 194 URLs. The local `main` branch has one commit that isn't pushed yet (SEO run 1); after you push it, the sitemap lists 212 URLs, including the fines page and the comparison pages.
+- The sitemap is rebuilt on every deploy and grows as pages are added (412 URLs on 2026-12-25). Don't expect a fixed number: count it with the command in step 0.
 - No Google verification record exists yet. The only TXT record is Namecheap's email (SPF) record. Keep it.
 
 ## 0. Before you start
@@ -19,8 +19,10 @@ git push origin main
 Wait until the deploy workflow on GitHub (Actions → Deploy) is green. Then check the URL count:
 
 ```bash
-curl -s https://suggest.bike/sitemap.xml | grep -c "<loc>"   # expect 212
+curl -s https://suggest.bike/sitemap.xml | grep -c "<loc>"
 ```
+
+The number should be the same as or higher than the last time you looked. If it dropped by a lot, or is 0, stop and ask the agent.
 
 ## 1. Add the site as a Domain property
 
@@ -68,7 +70,7 @@ After it verifies, **keep the TXT record forever**. Google re-checks it from tim
 
 1. In the new `suggest.bike` property, open **Indexing → Sitemaps** in the left menu.
 2. Under "Add a new sitemap", enter `https://suggest.bike/sitemap.xml` (if the box already shows the domain, type only `sitemap.xml`) and click **Submit**.
-3. Refresh after a few minutes. The status should say **Success**, with about 212 discovered pages.
+3. Refresh after a few minutes. The status should say **Success**, and the discovered pages should match your count from step 0.
 
 If it says **Couldn't fetch**: that's common for a brand-new property and usually clears within a day. Check that `curl -sI https://suggest.bike/sitemap.xml` returns `200`, then wait. Submit again only if it still fails after 2 days.
 
@@ -102,6 +104,15 @@ Don't request every bike page: the sitemap covers them. Requesting the same URL 
 1. Open https://www.bing.com/webmasters and sign in. A Google account works.
 2. Choose **Import from Google Search Console**, allow access, and select `suggest.bike`.
 3. Bing copies the verification and the sitemap. No DNS change is needed.
+
+## 6b. IndexNow (automatic)
+
+IndexNow tells Bing, Yandex, Naver, Seznam and other engines which pages changed. Google does not use it. There is no account to make.
+
+- `deploy.yml` compares the live sitemap with the new one and, after publishing, sends only the URLs that were added, re-dated or removed. If the ping fails, the deploy still counts.
+- The key is `KEY` in `scripts/indexnow.ts`, published as `https://suggest.bike/<key>.txt`. It is public on purpose. To change it, change both.
+- **Check it after the first deploy:** open the key file in a browser, then open the run on GitHub (Actions → deploy → `indexnow` job). `HTTP 200` or `202` is good (202: the key is still being checked). `403` means the key file was not found, and that run's URLs are not sent again. The job is skipped when no URL changed.
+- In Bing Webmaster Tools, the **IndexNow** page lists the URLs it received.
 
 ## 7. What to expect in the first weeks
 
@@ -157,13 +168,14 @@ The SEO agent then improves titles and descriptions for pages with many impressi
 
 ## Done checklist
 
-- [ ] `main` pushed and the deploy is green; the sitemap has about 212 URLs
+- [ ] `main` pushed and the deploy is green; the sitemap opens and its URL count has not dropped
 - [ ] Domain property `suggest.bike` added
 - [ ] TXT record added in Namecheap, and SPF record left as it was
 - [ ] Verified, with the TXT record kept
 - [ ] Sitemap submitted, status Success
 - [ ] Indexing requested for the 10 key pages (over 1-2 days)
 - [ ] Bing imported from Search Console
+- [ ] IndexNow: key file opens, and the `indexnow` job shows HTTP 200 or 202
 - [ ] Email alerts on
 - [ ] Calendar reminder: monthly export to `docs/seo-log.md`
 
