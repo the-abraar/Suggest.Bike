@@ -3,7 +3,7 @@
 import Link from "@/components/LangLink";
 import { useTx } from "@/lib/i18n";
 import { FeedbackForm } from "@/components/FeedbackForm";
-import { whatsappUrl } from "@/lib/site";
+import { track, whatsappUrl } from "@/lib/site";
 
 export function FeedbackView() {
   const tx = useTx();
@@ -18,7 +18,7 @@ export function FeedbackView() {
       {whatsappUrl("") && (
         <p className="mt-3 text-[15px] text-ink-2">
           {tx("Prefer WhatsApp?", "হোয়াটসঅ্যাপ সহজ?")}{" "}
-          <a href={whatsappUrl("Suggest.Bike feedback:\n")} target="_blank" rel="noopener noreferrer" className="font-medium text-brand underline underline-offset-2">
+          <a href={whatsappUrl("Suggest.Bike feedback:\n")} onClick={() => track("whatsapp-click")} target="_blank" rel="noopener noreferrer" className="font-medium text-brand underline underline-offset-2">
             {tx("Message us there", "সেখানে আমাদের লিখুন")}
           </a>
         </p>

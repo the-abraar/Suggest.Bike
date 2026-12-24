@@ -6,7 +6,10 @@ import { AlertTriangle, ArrowRight, Calculator, Check, ChevronRight, ExternalLin
 import {
   CATEGORIES,
   SCORE_LABELS,
+  MAINTENANCE_ITEM_LABELS,
+  MAINTENANCE_ITEM_ORDER,
   absLabel,
+  bnDigits,
   bnNumerals,
   brakeLabel,
   ccLabel,
@@ -15,15 +18,17 @@ import {
   formatLakh,
   fullName,
   HAS_NETWORKS,
+  maintenanceIntervalText,
   networkFor,
   partLabel,
+  periodicServiceIntervalKm,
   similarBikes,
 } from "@/lib/bikes";
 import { DEFAULT_COST_INPUT, onRoadPrice, ownershipCost } from "@/lib/cost";
 import { cardEmi } from "@/lib/fund";
 import { FuelAgeNote, OfferBox, OfferTag, PriceBadge } from "@/components/Dated";
 import { useLang, useTx } from "@/lib/i18n";
-import { SITE, issueUrl } from "@/lib/site";
+import { SITE, issueUrl, track } from "@/lib/site";
 import { pairBySlug, pairHref, pairSlug, pairsForBike } from "@/lib/curated";
 import type { Bike, Part, ScoreKey } from "@/lib/types";
 import type { PricePoint } from "@/lib/history";
@@ -52,6 +57,11 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
   const tx = useTx();
   const [showPhoto, setShowPhoto] = useState(true);
   const used = bike.status === "used-only";
+  /** "−12%" below the new price; nothing when a used ask is not below it. */
+  const offNew = (ask: number) => {
+    const pct = Math.round((1 - ask / bike.priceBDT) * 100);
+    return pct > 0 ? `−${pct}%` : undefined;
+  };
   const bn = lang === "bn" && bike.bn ? bike.bn : null;
   const txt = {
     tagline: bn?.tagline ?? bike.tagline,
@@ -70,6 +80,7 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
     const reportHref = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent(reportTitle)}&body=${encodeURIComponent(reportBody)}`;
   const ev = bike.ev;
   const oil = bike.engineOil;
+  const serviceKm = periodicServiceIntervalKm(bike);
   const braking: [string, string] = [tx("Braking", "ব্রেকিং"), bike.brakes.abs === "none" ? tx("No ABS", "ABS নেই") : bike.brakes.abs === "cbs" ? "CBS" : bike.brakes.abs === "dual" ? tx("2-ch ABS", "২-চ্যানেল ABS") : tx("1-ch ABS", "১-চ্যানেল ABS")];
   const keySpecs: [string, string, string?][] = ev ? [
     [tx("Real range (estimate)", "আসল রেঞ্জ (অনুমান)"), `${ev.realRangeKm[0]}–${ev.realRangeKm[1]}`, "km"],
@@ -177,8 +188,16 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
                 </div>
                 {!used && (
                   <div className="pb-1.5">
-                    <p className="text-[12.5px] text-muted">{tx("Ex-showroom", "শোরুম মূল্য")}</p>
+                    <p className="text-[12.5px] text-muted">{tx("Ex-showroom", "শোরুম মূল্য")}{bike.variant && bike.priceRange ? ` (${bike.variant})` : ""}</p>
                     <p className="text-[18px] font-semibold text-ink-2 tnum">{formatBDT(bike.priceBDT, lang)}</p>
+                  </div>
+                )}
+                {!used && bike.priceRange && (
+                  <div className="pb-1.5">
+                    <p className="text-[12.5px] text-muted">{tx("All variants", "সব ভ্যারিয়েন্ট")}</p>
+                    <p className="text-[18px] font-semibold text-ink-2 tnum">
+                      {formatBDT(bike.priceRange[0], lang)} – {formatBDT(bike.priceRange[1], lang)}
+                    </p>
                   </div>
                 )}
               </div>
@@ -262,11 +281,11 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
                   </>
                 )}
                 {" · "}
-                <a href={reportHref} className="inline-flex items-center gap-1 underline decoration-line-strong underline-offset-2 hover:text-ink">
+                <a href={reportHref} onClick={() => track("report-price")} className="inline-flex items-center gap-1 underline decoration-line-strong underline-offset-2 hover:text-ink">
                   <Flag size={11} /> {tx("Report wrong price", "ভুল দাম জানান")}
                 </a>
                 {" · "}
-                <a href={issueUrl(reportTitle, reportBody)} target="_blank" rel="noopener noreferrer" className="underline decoration-line-strong underline-offset-2 hover:text-ink">
+                <a href={issueUrl(reportTitle, reportBody)} onClick={() => track("report-price")} target="_blank" rel="noopener noreferrer" className="underline decoration-line-strong underline-offset-2 hover:text-ink">
                   {tx("or on GitHub", "অথবা GitHub-এ")}
                 </a>
               </p>
@@ -277,7 +296,7 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
                 <Link href={`/cost/?bike=${bike.id}`} className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-surface-2 px-3.5 text-[14px] font-medium text-ink-2 hover:bg-surface-3">
                   <Calculator size={16} /> {tx("True cost", "আসল খরচ")}
                 </Link>
-                <ShareButton title={`${fullName(bike)} — Suggest.Bike`} text={txt.tagline} />
+                <ShareButton title={`${fullName(bike)} — Suggest.Bike`} text={txt.tagline} event="share-bike" />
               </div>
             </div>
           </div>
@@ -423,12 +442,12 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
             </div>
           </Section>
 
-          {bike.usedPrice && (bike.usedPrice.y1 || bike.usedPrice.y3) && (
+          {!used && bike.usedPrice && (bike.usedPrice.y1 || bike.usedPrice.y3) && (
             <Section title={tx("Buying it used", "পুরনো কিনলে")} sub={tx("Typical asking prices on bikroy.com for clean bikes with papers. Deals usually close 5–10% lower.", "bikroy.com-এ কাগজসহ ভালো অবস্থার বাইকের সাধারণ চাওয়া দাম। আসল দাম সাধারণত ৫–১০% কমে ঠিক হয়।")}>
               <div className="grid grid-cols-3 gap-px overflow-hidden rounded-2xl border border-line bg-line">
                 <UsedCell k={tx("New", "নতুন")} v={formatBDT(bike.priceBDT, lang)} />
-                <UsedCell k={tx("~1 year old", "~১ বছরের পুরনো")} v={bike.usedPrice.y1 ? formatBDT(bike.usedPrice.y1, lang) : "—"} sub={bike.usedPrice.y1 ? `−${Math.round((1 - bike.usedPrice.y1 / bike.priceBDT) * 100)}%` : undefined} />
-                <UsedCell k={tx("~3 years old", "~৩ বছরের পুরনো")} v={bike.usedPrice.y3 ? formatBDT(bike.usedPrice.y3, lang) : "—"} sub={bike.usedPrice.y3 ? `−${Math.round((1 - bike.usedPrice.y3 / bike.priceBDT) * 100)}%` : undefined} />
+                <UsedCell k={tx("~1 year old", "~১ বছরের পুরনো")} v={bike.usedPrice.y1 ? formatBDT(bike.usedPrice.y1, lang) : "—"} sub={bike.usedPrice.y1 ? offNew(bike.usedPrice.y1) : undefined} />
+                <UsedCell k={tx("~3 years old", "~৩ বছরের পুরনো")} v={bike.usedPrice.y3 ? formatBDT(bike.usedPrice.y3, lang) : "—"} sub={bike.usedPrice.y3 ? offNew(bike.usedPrice.y3) : undefined} />
               </div>
               <p className="mt-2 text-[12.5px] text-faint">
                 {tx("Checked", "যাচাই")} {monthLabel(bike.usedPrice.asOf, lang)} ·{" "}
@@ -475,7 +494,7 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
                     <td className="px-4 py-3.5 text-ink">
                       {tx("Periodic service", "নিয়মিত সার্ভিস")}
                       <span className="mt-0.5 block text-[12.5px] text-muted">
-                        {tx(`every ~${bike.serviceIntervalKm.toLocaleString("en-IN")} km, incl. engine oil`, `প্রতি ~${bike.serviceIntervalKm.toLocaleString("en-IN")} km, ইঞ্জিন অয়েলসহ`)}
+                        {tx(`every ~${serviceKm.toLocaleString("en-IN")} km, incl. engine oil`, `প্রতি ~${bnDigits(serviceKm.toLocaleString("en-IN"))} km, ইঞ্জিন অয়েলসহ`)}
                       </span>
                       {oil && (
                         <span className="mt-1 block text-[12.5px] leading-snug text-muted">
@@ -500,6 +519,8 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
               </table>
             </div>
           </Section>
+
+          <ServiceScheduleSection bike={bike} />
 
           <BuyAndReport bike={bike} />
 
@@ -595,6 +616,103 @@ export function BikeDetail({ bike }: { bike: Bike & { priceHistory?: PricePoint[
   );
 }
 
+const REGION_LABELS: Record<string, { en: string; bn: string }> = {
+  BD: { en: "Bangladesh", bn: "বাংলাদেশ" },
+  IN: { en: "India", bn: "ভারত" },
+  ID: { en: "Indonesia", bn: "ইন্দোনেশিয়া" },
+  TH: { en: "Thailand", bn: "থাইল্যান্ড" },
+  MY: { en: "Malaysia", bn: "মালয়েশিয়া" },
+  JP: { en: "Japan", bn: "জাপান" },
+  CN: { en: "China", bn: "চীন" },
+  TW: { en: "Taiwan", bn: "তাইওয়ান" },
+  UK: { en: "UK", bn: "যুক্তরাজ্য" },
+  EU: { en: "Europe", bn: "ইউরোপ" },
+  US: { en: "USA", bn: "যুক্তরাষ্ট্র" },
+  Global: { en: "Global", bn: "গ্লোবাল" },
+};
+
+/** Owner's manual (or clearly labelled fallback) periodic service schedule and warranty free-service windows. */
+function ServiceScheduleSection({ bike }: { bike: Bike }) {
+  const { lang } = useLang();
+  const tx = useTx();
+  const m = bike.maintenance;
+  if (!m) return null;
+  const s = m.source;
+  const isManual = s.kind === "manual";
+  const reg = REGION_LABELS[s.region]?.[lang] ?? s.region;
+  const kindNote = isManual
+    ? s.region === "BD"
+      ? tx(`${reg} manual`, `${reg} ম্যানুয়াল`)
+      : tx(`${reg} manual — check your BD booklet`, `${reg} ম্যানুয়াল — বাংলাদেশের বইয়ের সাথে মিলিয়ে নিন`)
+    : s.kind === "coupon"
+      ? tx(`Dealer service coupons (${reg}, approx.)`, `ডিলার সার্ভিস কুপন (${reg}, আনুমানিক)`)
+      : tx(`Approximate from owner & dealer reports (${reg})`, `মালিক ও ডিলারদের রিপোর্ট থেকে আনুমানিক (${reg})`);
+  const rows = MAINTENANCE_ITEM_ORDER.filter((k) => m.items[k] !== undefined);
+  return (
+    <Section
+      title={
+        isManual ? (
+          tx("Service schedule (from the owner's manual)", "সার্ভিস সিডিউল (ওনার্স ম্যানুয়াল থেকে)")
+        ) : (
+          <>
+            {tx("Service schedule", "সার্ভিস সিডিউল")}
+            <EstimateBadge />
+          </>
+        )
+      }
+      sub={
+        <>
+          <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-ink">
+            {s.title}
+          </a>
+          {" · "}
+          <span>{kindNote}</span>
+          {" · "}
+          <span>{tx(`checked ${s.checkedAt}`, `যাচাই ${bnDigits(s.checkedAt)}`)}</span>
+        </>
+      }
+    >
+      {m.freeServices && m.freeServices.length > 0 && (
+        <div className="mb-4 flex flex-wrap gap-2">
+          {m.freeServices.map((fs, i) => {
+            const kmRange = `${fs.minKm.toLocaleString("en-IN")}–${fs.maxKm.toLocaleString("en-IN")} km`;
+            const daysPart = fs.maxDays ? (lang === "bn" ? ` / ${bnDigits(String(fs.maxDays))} দিন` : ` / ${fs.maxDays} days`) : "";
+            return (
+              <span key={`${fs.minKm}-${fs.maxKm}`} className="rounded-lg border border-line bg-surface-2/60 px-3 py-1.5 text-[12.5px] text-ink-2 tnum">
+                {lang === "bn"
+                  ? `ফ্রি #${bnDigits(String(i + 1))}: ${bnDigits(kmRange)}${daysPart}`
+                  : `Free #${i + 1}: ${kmRange}${daysPart}`}
+              </span>
+            );
+          })}
+        </div>
+      )}
+      <div className="overflow-hidden rounded-2xl border border-line bg-surface">
+        <table className="w-full text-left text-[14.5px]">
+          <thead>
+            <tr className="border-b border-line bg-surface-2/60 text-[12.5px] text-muted">
+              <th className="px-4 py-3 font-medium">{tx("Check", "কাজ")}</th>
+              <th className="px-4 py-3 text-right font-medium">{tx("Interval", "ব্যবধান")}</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-line">
+            {rows.map((k) => {
+              const label = MAINTENANCE_ITEM_LABELS[k]?.[lang] ?? k;
+              const interval = m.items[k]!;
+              return (
+                <tr key={k}>
+                  <td className="px-4 py-3 text-ink">{label}</td>
+                  <td className="px-4 py-3 text-right font-medium text-ink-2 tnum">{maintenanceIntervalText(interval, lang)}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </Section>
+  );
+}
+
 /** "Where to buy" from official distributor data, plus the owner report form. */
 function BuyAndReport({ bike }: { bike: Bike }) {
   const tx = useTx();
@@ -669,7 +787,7 @@ function SpecTable({ bike }: { bike: Bike }) {
     [tx("Claimed range", "দাবি করা রেঞ্জ"), `${ev.rangeKm} km`],
     [tx("Real range (estimate)", "আসল রেঞ্জ (অনুমান)"), `${ev.realRangeKm[0]}–${ev.realRangeKm[1]} km`],
     [tx("Charge time", "চার্জ সময়"), tx(`${ev.chargeHours} hours`, `${ev.chargeHours} ঘণ্টা`)],
-    [tx("Max torque", "সর্বোচ্চ টর্ক"), `${bike.torqueNm} Nm`],
+    [tx("Max torque at the wheel", "চাকায় সর্বোচ্চ টর্ক"), `${bike.torqueNm} Nm`],
     [tx("Top speed", "সর্বোচ্চ গতি"), bike.topSpeedKmh ? `${bike.topSpeedKmh} km/h` : undefined],
     [tx("Kerb weight", "কার্ব ওজন"), `${bike.weightKg} kg`],
     [tx("Seat height", "সিটের উচ্চতা"), `${bike.seatHeightMm} mm`],

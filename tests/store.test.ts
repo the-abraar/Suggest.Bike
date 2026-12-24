@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { BIKES } from "../src/lib/bikes";
-import { MAX_COMPARE, compareIds, compareStart, storageFor, toggleIn } from "../src/lib/store";
+import { MAX_COMPARE, compareIds, compareStart, knownIds, storageFor, toggleIn } from "../src/lib/store";
 
 const [a, b, c, d] = BIKES.map((x) => x.id);
 
@@ -45,4 +45,8 @@ test("compare: the tray is kept in sessionStorage, saved bikes in localStorage (
   } finally {
     Object.assign(g, { sessionStorage: before.s, localStorage: before.l });
   }
+});
+
+test("saved: ids of removed bikes are not counted", () => {
+  assert.deepEqual(knownIds([a, "no-such-bike", b]), [a, b]);
 });

@@ -55,4 +55,14 @@ test("cost: ownership years are exactly 1-5 and 10; only 10 adds a major overhau
   const e = overhaulCost(ev, ten.km);
   assert.equal(e.engine + e.clutch, 0);
   for (const x of BIKES) assert.ok(Number.isFinite(ownershipCost(x as CostBike, { ...DEFAULT_COST_INPUT, years: 10 }).total), x.id);
+
+  // maintenance.items.oilChange.km replaces serviceIntervalKm when present
+  const base = bike("bajaj-pulsar-n160");
+  const baseServices = ownershipCost({ ...base, maintenance: undefined, serviceIntervalKm: 2500 }, { ...DEFAULT_COST_INPUT, kmPerDay: 40, years: 1 }).detail.services;
+  const manualServices = ownershipCost(
+    { ...base, serviceIntervalKm: 2500, maintenance: { source: { title: "Manual", url: "https://example.com", region: "BD", kind: "manual", checkedAt: "2026-12" }, items: { oilChange: { km: 5000 } } } },
+    { ...DEFAULT_COST_INPUT, kmPerDay: 40, years: 1 },
+  ).detail.services;
+  assert.ok(Math.abs(baseServices - (40 * 365) / 2500) < 1e-6);
+  assert.ok(Math.abs(manualServices - (40 * 365) / 5000) < 1e-6);
 });

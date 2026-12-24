@@ -27,21 +27,18 @@ export const whatsappUrl = (text: string) => (WHATSAPP ? `https://wa.me/${WHATSA
 /** GoatCounter site code (the "xxx" in xxx.goatcounter.com). Empty: no analytics script is loaded. See docs/Todo_owner.md. */
 export const GOATCOUNTER_CODE: string = "";
 
-/** Every custom GoatCounter event (sent as the path). tests/events.test.ts checks that each name in src/ is listed here. */
-export const EVENTS = [
-  "match-start", "match-results", "compare-open", "cost-calc", "dealer-call", "official-site", "lang-toggle",
-  "form-feedback", "form-owner", "form-comment",
-] as const;
-export type EventName = (typeof EVENTS)[number];
-
-/** Count a custom GoatCounter event; a no-op when analytics is off or blocked. */
-export function track(event: EventName) {
+/**
+ * Count a GoatCounter event (or, with `event` false, a page view). The async count.js may not have loaded yet, so this
+ * retries for 10 s and then gives up: blocked. With no GOATCOUNTER_CODE there is no script to wait for, so it does nothing.
+ */
+export function track(path: string, event = true, tries = GOATCOUNTER_CODE ? 20 : 0) {
   const gc = (globalThis as { goatcounter?: { count?: (o: { path: string; event: boolean }) => void } }).goatcounter;
-  gc?.count?.({ path: event, event: true });
+  if (gc?.count) gc.count({ path, event });
+  else if (tries > 0) setTimeout(() => track(path, event, tries - 1), 500);
 }
 
 // EN paths that have a server-rendered Bangla twin under /bn/ (Decision 8 in docs/new_judge.md).
-const BN_TWIN = /^\/(?:(?:(?:bikes|compare|guide|maintenance|spotlight)(?:\/[^/]+)?|owner|match|cost|dealers|method|about|changes|privacy|terms|disclaimer|saved|feedback)\/?)?$/;
+const BN_TWIN = /^\/(?:(?:(?:bikes|compare|guide|maintenance|spotlight)(?:\/[^/]+)?|best\/[^/]+|r\/[^/]+|owner|match|cost|dealers|method|about|changes|privacy|terms|disclaimer|saved|feedback|brta-registration-cost-2026|150cc-price-list)\/?)?$/;
 
 /** Internal href in `lang`: adds or strips the /bn prefix, keeping ?query and #hash. Pages without a Bangla twin keep the English URL. */
 export function langHref(href: string, lang: "en" | "bn"): string {

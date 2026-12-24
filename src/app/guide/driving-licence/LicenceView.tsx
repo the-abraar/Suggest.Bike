@@ -10,17 +10,18 @@ type Bi = { en: string; bn: string };
 const BRTA_URL = "https://brta.gov.bd/pages/static-pages/6922e0e7933eb65569e2919e";
 const BSP_URL = "https://bsp.brta.gov.bd/";
 const ACT_URL = "https://bdlaws.minlaw.gov.bd/act-print-1262.html";
-const AS_OF: Bi = { en: "14 Oct 2026", bn: "১৪ অক্টোবর ২০২৬" };
+const STEPS_AS_OF: Bi = { en: "14 Oct 2026", bn: "১৪ অক্টোবর ২০২৬" };
+const FEES_AS_OF: Bi = { en: "23 Dec 2026", bn: "২৩ ডিসেম্বর ২০২৬" };
+const CHARTER_URL = "https://brta.gov.bd/pages/office-citizen-charters/6922d8a2933eb65569df9729";
 
-// Fees as BRTA lists them, paid online only (no bank counter).
+// Fees from BRTA's citizen charter (FEES_AS_OF), paid online only (no bank counter). Same figures as guide.json.
 const FEES: { what: Bi; bdt: number }[] = [
   { what: { en: "Learner licence, one category (motorcycle only)", bn: "শিক্ষানবিশ লাইসেন্স, এক ক্যাটাগরি (শুধু মোটরসাইকেল)" }, bdt: 518 },
   { what: { en: "Learner licence, two categories (for example motorcycle and car)", bn: "শিক্ষানবিশ লাইসেন্স, দুই ক্যাটাগরি (যেমন মোটরসাইকেল ও কার)" }, bdt: 748 },
-  { what: { en: "Smart card, non-professional (valid 10 years)", bn: "স্মার্ট কার্ড, অপেশাদার (মেয়াদ ১০ বছর)" }, bdt: 4497 },
-  { what: { en: "Smart card, professional (valid 5 years)", bn: "স্মার্ট কার্ড, পেশাদার (মেয়াদ ৫ বছর)" }, bdt: 2772 },
-  { what: { en: "Postage for the card", bn: "কার্ড ডাকে পাঠানোর খরচ" }, bdt: 60 },
+  { what: { en: "Smart card, non-professional (valid 10 years)", bn: "স্মার্ট কার্ড, অপেশাদার (মেয়াদ ১০ বছর)" }, bdt: 4628 },
+  { what: { en: "Smart card, professional (valid 5 years)", bn: "স্মার্ট কার্ড, পেশাদার (মেয়াদ ৫ বছর)" }, bdt: 2838 },
 ];
-const [LEARNER_ONE, , SMART_NONPRO, , POSTAGE] = FEES.map((f) => f.bdt);
+const [LEARNER_ONE, , SMART_NONPRO] = FEES.map((f) => f.bdt);
 
 export function LicenceView({ lang }: { lang: Lang }) {
   const t = (b: Bi) => (lang === "bn" ? bnNumerals(b.bn) : b.en);
@@ -32,7 +33,7 @@ export function LicenceView({ lang }: { lang: Lang }) {
       {label}
     </a>
   );
-  const total = formatBDT(LEARNER_ONE + SMART_NONPRO + POSTAGE, lang);
+  const total = formatBDT(LEARNER_ONE + SMART_NONPRO, lang);
 
   const steps: Bi[] = [
     {
@@ -56,8 +57,8 @@ export function LicenceView({ lang }: { lang: Lang }) {
       bn: "ফল এক কর্মদিবসের মধ্যে অনলাইনে ও এসএমএসে জানানো হয়।",
     },
     {
-      en: "If you passed, upload a scan of the learner licence with the pass seal (and any attachment that was wrong the first time) and pay the smart card fee plus postage online, by mobile or online banking. BRTA does not take this fee at a bank counter.",
-      bn: "পাস করলে পাস সিলসহ শিক্ষানবিশ লাইসেন্সের স্ক্যান (আর আগে কোনো কাগজ ভুল দিলে সেটাও) আপলোড করুন এবং স্মার্ট কার্ডের ফি ও ডাক খরচ অনলাইনে, মোবাইল বা অনলাইন ব্যাংকিংয়ে দিন। ব্যাংকের কাউন্টারে এই ফি নেওয়া হয় না।",
+      en: "If you passed, upload a scan of the learner licence with the pass seal (and any attachment that was wrong the first time) and pay the smart card fee online, by mobile or online banking. BRTA does not take this fee at a bank counter.",
+      bn: "পাস করলে পাস সিলসহ শিক্ষানবিশ লাইসেন্সের স্ক্যান (আর আগে কোনো কাগজ ভুল দিলে সেটাও) আপলোড করুন এবং স্মার্ট কার্ডের ফি অনলাইনে, মোবাইল বা অনলাইন ব্যাংকিংয়ে দিন। ব্যাংকের কাউন্টারে এই ফি নেওয়া হয় না।",
     },
     {
       en: "Once approved, print the temporary authorisation slip from your BSP account, laminate it and carry it while riding until the smart card arrives by post.",
@@ -78,11 +79,9 @@ export function LicenceView({ lang }: { lang: Lang }) {
       </h1>
       <p className="mt-3 text-[16px] leading-relaxed text-muted">
         {tx(
-          "Learner licence, driving test, then the smart card: the steps and fees as BRTA publishes them, with the Road Transport Act 2018 sections behind them. Checked against BRTA's page on ",
-          "শিক্ষানবিশ লাইসেন্স, ড্রাইভিং পরীক্ষা, তারপর স্মার্ট কার্ড: বিআরটিএ যেভাবে প্রকাশ করেছে সেই ধাপ ও ফি, সঙ্গে সড়ক পরিবহন আইন, ২০১৮-এর ধারা। বিআরটিএ-র পাতার সঙ্গে মেলানো হয়েছে ",
+          `Learner licence, driving test, then the smart card, with the Road Transport Act 2018 sections behind them. Steps from BRTA's licence page (checked ${STEPS_AS_OF.en}); fees from BRTA's citizen charter (checked ${FEES_AS_OF.en}). The licence page still shows different smart card fees.`,
+          `শিক্ষানবিশ লাইসেন্স, ড্রাইভিং পরীক্ষা, তারপর স্মার্ট কার্ড, সঙ্গে সড়ক পরিবহন আইন, ২০১৮-এর ধারা। ধাপ নেওয়া হয়েছে বিআরটিএ-র লাইসেন্স পাতা থেকে (যাচাই ${STEPS_AS_OF.bn}), আর ফি বিআরটিএ-র সিটিজেন চার্টার থেকে (যাচাই ${FEES_AS_OF.bn})। লাইসেন্স পাতায় এখনো স্মার্ট কার্ডের ভিন্ন ফি দেখায়।`,
         )}
-        {t(AS_OF)}
-        {tx(".", " তারিখে।")}
       </p>
 
       <section id="who" className="mt-10 scroll-mt-24">
@@ -121,8 +120,16 @@ export function LicenceView({ lang }: { lang: Lang }) {
         </ul>
         <p className="mt-3 text-[15.5px] leading-relaxed text-ink-2">
           {tx(
-            `For a motorcycle-only, non-professional licence that adds up to ${total} in BRTA fees (learner, smart card and postage), if you pass the test first time. Payment gateway charges, the medical certificate and any driving school are extra.`,
-            `শুধু মোটরসাইকেলের অপেশাদার লাইসেন্সে বিআরটিএ ফি মিলিয়ে (শিক্ষানবিশ, স্মার্ট কার্ড ও ডাক খরচ) মোট ${total}, যদি প্রথমবারেই পাস করেন। পেমেন্ট গেটওয়ের চার্জ, মেডিকেল সার্টিফিকেট আর ড্রাইভিং স্কুলের খরচ আলাদা।`,
+            `For a motorcycle-only, non-professional licence that adds up to ${total} in BRTA fees (learner and smart card), if you pass the test first time. Payment gateway charges, the medical certificate and any driving school are extra.`,
+            `শুধু মোটরসাইকেলের অপেশাদার লাইসেন্সে বিআরটিএ ফি মিলিয়ে (শিক্ষানবিশ ও স্মার্ট কার্ড) মোট ${total}, যদি প্রথমবারেই পাস করেন। পেমেন্ট গেটওয়ের চার্জ, মেডিকেল সার্টিফিকেট আর ড্রাইভিং স্কুলের খরচ আলাদা।`,
+          )}
+        </p>
+        <p className="mt-3 text-[14px] leading-relaxed text-muted">
+          {tx("Fees from ", "ফি নেওয়া হয়েছে ")}
+          {ext(CHARTER_URL, tx("BRTA's citizen charter", "বিআরটিএ-র সিটিজেন চার্টার"))}
+          {tx(
+            `, checked ${FEES_AS_OF.en}. It lists no separate postage. BRTA's older licence page still shows ৳4,497 and ৳2,772 plus ৳60 postage, and a 5 Nov 2026 announcement quoted ৳2,832 for professional: pay what BSP shows.`,
+            ` থেকে, যাচাই ${FEES_AS_OF.bn}। এতে আলাদা ডাক খরচ লেখা নেই। বিআরটিএ-র পুরনো লাইসেন্স পাতায় এখনো ৳৪,৪৯৭ ও ৳২,৭৭২ এবং ডাক খরচ ৳৬০ দেখায়, আর ৫ নভেম্বর ২০২৬-এর এক ঘোষণায় পেশাদারের ফি ৳২,৮৩২ বলা হয়েছে: BSP যা দেখায় সেটাই দিন।`,
           )}
         </p>
       </section>
@@ -146,8 +153,13 @@ export function LicenceView({ lang }: { lang: Lang }) {
           {tx("Sources: ", "সূত্র: ")}
           {ext(BRTA_URL, tx("BRTA: how to get a driving licence", "বিআরটিএ: ড্রাইভিং লাইসেন্স পাওয়ার প্রক্রিয়া"))} <ArrowUpRight size={12} className="inline" />
           {" · "}
+          {ext(CHARTER_URL, tx("BRTA citizen charter (fees)", "বিআরটিএ সিটিজেন চার্টার (ফি)"))}
+          {" · "}
           {ext(ACT_URL, tx("Road Transport Act 2018 (official text)", "সড়ক পরিবহন আইন, ২০১৮ (সরকারি পাঠ)"))}
-          {tx(`, checked ${AS_OF.en}. Fees change; BRTA's page is the final word.`, `, ${AS_OF.bn} তারিখে মেলানো। ফি বদলাতে পারে; বিআরটিএ-র পাতাই চূড়ান্ত।`)}
+          {tx(
+            `. Steps checked ${STEPS_AS_OF.en}, fees ${FEES_AS_OF.en}. BRTA's two pages disagree on card fees and fees change: what BSP asks you to pay is the final word.`,
+            `। ধাপ যাচাই ${STEPS_AS_OF.bn}, ফি ${FEES_AS_OF.bn}। কার্ডের ফি নিয়ে বিআরটিএ-র দুই পাতায় মিল নেই, ফি বদলাতেও পারে: BSP যা দিতে বলে সেটাই চূড়ান্ত।`,
+          )}
         </p>
         <p className="mt-2">
           {tx("This is a plain-language summary, not legal advice. See the ", "এটি সহজ ভাষায় সারাংশ, আইনি পরামর্শ নয়। দেখুন ")}

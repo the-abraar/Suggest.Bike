@@ -49,17 +49,38 @@ export const byMileage = (a: BikeLite, b: BikeLite) =>
 export const pageParam = (v: string | null, total: number) => Math.min(Math.max(1, Math.floor(Number(v)) || 1), Math.max(1, Math.ceil(total / PAGE)));
 
 /** The shareable query string for a filter state; "Show more" links to the same with page + 1. */
-function queryFor(f: Filters) {
+export function queryFor(f: Filters) {
   const p = new URLSearchParams();
-  if (f.cats.length === 1) p.set("cat", f.cats[0]);
-  if (f.cols.length === 1) p.set("col", f.cols[0]);
+  if (f.cats.length) p.set("cat", f.cats.join());
+  if (f.cols.length) p.set("col", f.cols.join());
   if (f.price) p.set("price", f.price);
-  if (f.brands.length === 1) p.set("brand", f.brands[0]);
+  if (f.brands.length) p.set("brand", f.brands.join());
   if (f.q) p.set("q", f.q);
+  if (f.abs) p.set("abs", "1");
+  if (f.fi) p.set("fi", "1");
+  if (!f.includeUsed) p.set("used", "0");
   if (f.lowSeat) p.set("seat", "low");
   if (f.sort !== "recommended") p.set("sort", f.sort);
   if (f.page > 1) p.set("page", String(f.page));
   return p.toString();
+}
+
+/** The filter state a query string stands for (comma lists for multi-picks): the inverse of queryFor. */
+export function filtersFrom(params: URLSearchParams): Filters {
+  const list = (k: string) => (params.get(k) ?? "").split(",").filter(Boolean);
+  return {
+    page: pageParam(params.get("page"), BIKES.length),
+    cats: list("cat").filter((c): c is Category => Object.hasOwn(CATEGORIES, c)),
+    cols: list("col").filter((c): c is Collection => Object.hasOwn(COLLECTIONS, c)),
+    price: params.get("price") ?? "",
+    brands: list("brand"),
+    q: params.get("q") ?? "",
+    abs: params.get("abs") === "1",
+    fi: params.get("fi") === "1",
+    lowSeat: params.get("seat") === "low",
+    includeUsed: params.get("used") !== "0",
+    sort: sortParam(params.get("sort")),
+  };
 }
 
 export function BrowseView() {
@@ -80,20 +101,7 @@ function Browse({ params }: { params: URLSearchParams }) {
   const hydrated = useRef(false);
   useEffect(() => {
     if (written.current !== null && params.toString() === written.current) return;
-    const cat = params.get("cat");
-    const brand = params.get("brand");
-    const col = params.get("col");
-    setFilters((x) => ({
-      ...x,
-      page: pageParam(params.get("page"), BIKES.length),
-      cats: cat && cat in CATEGORIES ? [cat as Category] : [],
-      cols: col && col in COLLECTIONS ? [col as Collection] : [],
-      price: params.get("price") ?? "",
-      brands: brand ? [brand] : [],
-      q: params.get("q") ?? "",
-      lowSeat: params.get("seat") === "low",
-      sort: sortParam(params.get("sort")),
-    }));
+    setFilters(filtersFrom(params));
     written.current = params.toString();
     hydrated.current = true;
   }, [params]);
@@ -110,6 +118,8 @@ function Browse({ params }: { params: URLSearchParams }) {
 
   useEffect(() => {
     document.body.style.overflow = sheet ? "hidden" : "";
+    // Phone Back leaves the page with the sheet open; unmounting must unlock scrolling.
+    return () => void (document.body.style.overflow = "");
   }, [sheet]);
 
   // ?price=u200000 (header search "under 2 lakh"): on-road up to that amount; 5-9 digits caps it.
@@ -153,7 +163,7 @@ function Browse({ params }: { params: URLSearchParams }) {
       <FilterGroup title={<L en="Style" bn="ধরন" />}>
         <div className="flex flex-wrap gap-1.5">
           {(Object.keys(CATEGORIES) as Category[]).map((c) => (
-            <button key={c} className="chip" data-active={f.cats.includes(c)} onClick={() => toggle("cats", c)}>
+            <button key={c} className="chip" data-active={f.cats.includes(c)} aria-pressed={f.cats.includes(c)} onClick={() => toggle("cats", c)}>
               {lang === "bn" ? CATEGORIES[c].bn : CATEGORIES[c].en}
             </button>
           ))}
@@ -162,7 +172,7 @@ function Browse({ params }: { params: URLSearchParams }) {
       <FilterGroup title={<L en="Collection" bn="সংকলন" />}>
         <div className="flex flex-wrap gap-1.5">
           {(Object.keys(COLLECTIONS) as Collection[]).map((c) => (
-            <button key={c} className="chip" data-active={f.cols.includes(c)} onClick={() => toggle("cols", c)}>
+            <button key={c} className="chip" data-active={f.cols.includes(c)} aria-pressed={f.cols.includes(c)} onClick={() => toggle("cols", c)}>
               {lang === "bn" ? COLLECTIONS[c].bn : COLLECTIONS[c].en}
             </button>
           ))}
@@ -171,12 +181,12 @@ function Browse({ params }: { params: URLSearchParams }) {
       <FilterGroup title={<L en="Budget" bn="বাজেট" />}>
         <div className="flex flex-wrap gap-1.5">
           {maxPrice > 0 && (
-            <button className="chip" data-active onClick={() => setF((x) => ({ ...x, price: "" }))}>
+            <button className="chip" data-active aria-pressed onClick={() => setF((x) => ({ ...x, price: "" }))}>
               {tx(`Up to ${formatLakh(maxPrice)}`, `সর্বোচ্চ ${formatLakh(maxPrice, "bn")}`)}
             </button>
           )}
           {PRICE_BANDS.map((b) => (
-            <button key={b.id} className="chip" data-active={f.price === b.id} onClick={() => setF((x) => ({ ...x, price: x.price === b.id ? "" : b.id }))}>
+            <button key={b.id} className="chip" data-active={f.price === b.id} aria-pressed={f.price === b.id} onClick={() => setF((x) => ({ ...x, price: x.price === b.id ? "" : b.id }))}>
               {lang === "bn" ? b.labelBn : b.label}
             </button>
           ))}
@@ -185,7 +195,7 @@ function Browse({ params }: { params: URLSearchParams }) {
       <FilterGroup title={<L en="Brand" bn="ব্র্যান্ড" />}>
         <div className="flex flex-wrap gap-1.5">
           {BRANDS.map((b) => (
-            <button key={b} className="chip" data-active={f.brands.includes(b)} onClick={() => toggle("brands", b)}>
+            <button key={b} className="chip" data-active={f.brands.includes(b)} aria-pressed={f.brands.includes(b)} onClick={() => toggle("brands", b)}>
               {brandLabel(b)}
             </button>
           ))}
@@ -305,7 +315,7 @@ function Browse({ params }: { params: URLSearchParams }) {
       {sheet && (
         <div className="fixed inset-0 z-[60] lg:hidden" role="dialog" aria-modal="true" aria-label={tx("Filters", "ফিল্টার")}>
           <div className="absolute inset-0 bg-black/40 animate-fade" onClick={() => setSheet(false)} />
-          <div className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-3xl bg-bg p-6 pb-28 shadow-lg animate-rise">
+          <div className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-3xl bg-bg p-6 pb-28 shadow-lg animate-sheet-up">
             <div className="mb-6 flex items-center justify-between">
               <p className="text-[18px] font-semibold text-ink">{tx("Filters", "ফিল্টার")}</p>
               <button onClick={() => setSheet(false)} className="grid h-9 w-9 place-items-center rounded-xl hover:bg-surface-2" aria-label={tx("Close", "বন্ধ")}>

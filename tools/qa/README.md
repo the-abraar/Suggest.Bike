@@ -44,4 +44,4 @@ Local `out/` served by `serve@14`; two interleaved runs, before and after on the
 | `/bikes/bajaj-pulsar-n160/` | 315 | 29 | 19 | 458 | 1848 | 724 (1258) |
 | `/match/` | 248 | 29 | 7 | 447 | 1851 | 650 (1248) |
 
-English pages no longer load Hind Siliguri (৳ uses the system Bengali font); `/bn/` loads its 400 and 600 weights. `/bikes/` ships 24 cards (244 KB raw HTML, was 925 KB). JS totals include the routes Next prefetches after load: guides and legal pages no longer load the bike index up front, but prefetching the logo's home route still fetches it once the page is idle. The bike photo LCP was 3.19 s with the 1024 px JPG (2026-10-13).
+English pages no longer load the Bangla font (Noto Sans Bengali; Hind Siliguri until 2026-12-12, its ১ read badly) (৳ uses the system Bengali font); `/bn/` loads its 400 and 600 weights. `/bikes/` ships 24 cards (244 KB raw HTML, was 925 KB). JS totals include the routes Next prefetches after load: guides and legal pages no longer load the bike index up front, but prefetching the logo's home route still fetches it once the page is idle. The bike photo LCP was 3.19 s with the 1024 px JPG (2026-10-13).

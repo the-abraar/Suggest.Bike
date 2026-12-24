@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "বাংলাদেশে মোটরসাইকেল রাখা: নিয়ম ও খরচ",
-  "compiledOn": "2026-10-06",
+  "compiledOn": "2026-12-23",
   "currency": "BDT",
   "disclaimer": "ফি ও নিয়ম বদলায়; টাকা দেওয়ার আগে সবসময় brta.gov.bd / bsp.brta.gov.bd অথবা আপনার বিআরটিএ সার্কেল অফিসে মিলিয়ে নিন। যেসব তথ্যের পাশে confidence 'medium' বা 'low' লেখা, সেগুলো সেকেন্ডারি সোর্স বা পরস্পরবিরোধী খবর থেকে নেওয়া।",
   "sourceIndex": {
@@ -322,12 +322,52 @@
     "url": "https://www.tbsnews.net/node/100465",
     "publisher": "The Business Standard",
     "date": "2020-07-01"
+   },
+   "brtaCharter": {
+    "title": "BRTA citizen charter: driving licence and motorcycle registration fees (Bangla)",
+    "url": "https://brta.gov.bd/pages/office-citizen-charters/6922d8a2933eb65569df9729",
+    "publisher": "BRTA"
+   },
+   "brtaLicenceNov2026": {
+    "title": "BRTA licence steps and fees, as announced 5 Nov 2026 (Bangla): quotes Tk 4,628 non-professional and Tk 2,832 professional",
+    "url": "https://www.dhakatimes24.com/2026/11/08/416668",
+    "publisher": "Dhaka Times",
+    "date": "2026-11-08"
+   },
+   "frontPlateDeadline": {
+    "title": "BRTA extends deadline for motorcycles to display front number plates to 31 Dec",
+    "url": "https://www.tbsnews.net/bangladesh/transport/brta-extends-deadline-motorcycles-display-front-number-plates-31-dec-1587396",
+    "publisher": "The Business Standard",
+    "date": "2026-10-30"
+   },
+   "frontPlateNotice": {
+    "title": "BRTA orders front number plates on motorcycles",
+    "url": "https://bdnews24.com/bangladesh/trrte0u6fs",
+    "publisher": "bdnews24.com",
+    "date": "2026-10-16"
+   },
+   "financeAct2026": {
+    "title": "Finance Act 2026 (Act 96 of 2026), s.138: amends Income Tax Act s.264(3) (copy of the bdlaws print, Bangla)",
+    "url": "https://bdadvocacy.com/wp-content/uploads/library/acts/finance-act-2026.pdf",
+    "publisher": "Government of Bangladesh",
+    "date": "2026-06-30"
+   },
+   "incomeTaxAct2023": {
+    "title": "Income Tax Act 2023, s.264(3), consolidated (copy of the bdlaws print, Bangla)",
+    "url": "https://bdadvocacy.com/wp-content/uploads/library/acts/income-tax-act-2023.pdf",
+    "publisher": "Government of Bangladesh"
+   },
+   "fuelDec2026": {
+    "title": "Fuel prices remain unchanged for December",
+    "url": "https://www.tbsnews.net/bangladesh/fuel-prices-remain-unchanged-december-1618516",
+    "publisher": "The Business Standard",
+    "date": "2026-11-30"
    }
   }
  },
  "registration": {
-  "asOf": "2026-10-06",
-  "summary": "বিআরটিএর আইনি রেজিস্ট্রেশন ফি মাত্র দুই ধাপে: ১০০cc পর্যন্ত ৳২,০০০, ১০০cc-এর বেশি হলে ৳৩,০০০ (সড়ক পরিবহন বিধিমালা ২০২২)। ইলেকট্রিক বাইকে একই ধাপ মোটরের ক্ষমতা অনুযায়ী: ৫ kW পর্যন্ত ৳২,০০০, ৫ kW-এর বেশি ৳৩,০০০। ১২৫cc, ১৫০cc, ২৫০cc বা ৩৫০cc-এর জন্য আলাদা কোনো রেজিস্ট্রেশন ধাপ নেই, তাই ১০০cc-এর বেশি সব বাইকের বিআরটিএ প্যাকেজ একই। শোরুম দামের ওপর ক্রেতাকে দিতে হয়: রেজিস্ট্রেশন ফি + পরিদর্শন ফি + ডিজিটাল রেজিস্ট্রেশন সার্টিফিকেট (DRC) + RFID রেট্রো-রিফ্লেক্টিভ নম্বর প্লেট + রোড ট্যাক্স (ট্যাক্স টোকেন, ২ বছর বা ১০ বছরের) + এককালীন আর্থিক সহায়তা তহবিল (ট্রাস্টি বোর্ড) ফি + বিআরটিএ সেবা ফির ওপর ১৫% ভ্যাট। ডিলাররা সাধারণত এটা 'রেজিস্ট্রেশন প্যাকেজ' হিসেবে নেয় এবং সার্ভিস চার্জ যোগ করতে পারে।",
+  "asOf": "2026-12-23",
+  "summary": "বিআরটিএর আইনি রেজিস্ট্রেশন ফি মাত্র দুই ধাপে: ১০০cc পর্যন্ত ৳২,০০০, ১০০cc-এর বেশি হলে ৳৩,০০০ (সড়ক পরিবহন বিধিমালা ২০২২)। ইলেকট্রিক বাইকে একই ধাপ মোটরের ক্ষমতা অনুযায়ী: ৫ kW পর্যন্ত ৳২,০০০, ৫ kW-এর বেশি ৳৩,০০০। ১২৫cc, ১৫০cc, ২৫০cc বা ৩৫০cc-এর জন্য আলাদা কোনো রেজিস্ট্রেশন ধাপ নেই, তাই ১০০cc-এর বেশি সব বাইকের বিআরটিএ রেজিস্ট্রেশন ফি একই। প্যাকেজের মোট অঙ্ক ওজনের ওপরও নির্ভর করে: বিআরটিএ-র সিটিজেন চার্টারে (যাচাই ২৩ ডিসেম্বর ২০২৬) ২ বছরের ট্যাক্স টোকেনসহ ৯০ কেজির বেশি বাইকে ৳১০,৪৬৩ (১০০cc পর্যন্ত) ও ৳১২,০৭৩ (১০০cc-এর বেশি), আর ৯০ কেজি বা কম হলে ৳৯,৩১৩ ও ৳১০,৯২৩। এই সাইট ৯০ কেজির বেশি বাইকের অঙ্ক ধরে, আর ৯০ কেজি বা কম ওজন লেখা বাইকে কম অঙ্কটা। শোরুম দামের ওপর ক্রেতাকে দিতে হয়: রেজিস্ট্রেশন ফি + পরিদর্শন ফি + ডিজিটাল রেজিস্ট্রেশন সার্টিফিকেট (DRC) + RFID রেট্রো-রিফ্লেক্টিভ নম্বর প্লেট + রোড ট্যাক্স (ট্যাক্স টোকেন, ২ বছর বা ১০ বছরের) + এককালীন আর্থিক সহায়তা তহবিল (ট্রাস্টি বোর্ড) ফি + বিআরটিএ সেবা ফির ওপর ১৫% ভ্যাট। ডিলাররা সাধারণত এটা 'রেজিস্ট্রেশন প্যাকেজ' হিসেবে নেয় এবং সার্ভিস চার্জ যোগ করতে পারে।",
   "ev": {
    "motorKWMax": 5,
    "note": "ইলেকট্রিক মোটরসাইকেল ও স্কুটারেও একই দুই ধাপ, তবে cc নয়, মোটরের রেটেড ক্ষমতা দিয়ে: মোটর ৫ kW পর্যন্ত = ৳২,০০০ (তফসিল-১ ক্রমিক ২১-ক, ১০০cc পর্যন্ত বাইকের সমান), ৫ kW-এর বেশি = ৳৩,০০০ (ক্রমিক ২১-খ)। এখানে তালিকাভুক্ত সব EV 5 kW বা কম, তাই ১০০cc পর্যন্ত প্যাকেজ ধরা হয়েছে। প্যাকেজের অন্য অংশ (পরিদর্শন, DRC, প্লেট, ট্রাস্টি ফি) cc-নির্ভর নয়; গেজেটের যে পাতা দেখা হয়েছে তাতে EV-র রোড ট্যাক্স নেই, তাই ১০০cc পর্যন্ত ট্যাক্স টোকেন ধরা হয়েছে (নিশ্চয়তা মাঝারি)।",
@@ -339,9 +379,11 @@
     "label": "~১০০cc (১০০cc পর্যন্ত)",
     "ccMin": 0,
     "ccMax": 100,
-    "totalBDT": 10664,
-    "totalBDT10yr": 19664,
-    "totalNote": "সেকেন্ডারি সোর্সের প্যাকেজ মোট (DeshiBiker, মে ২০২৫): ২ বছরের ট্যাক্স টোকেনসহ ৳১০,৬৬৪; ১০ বছরের ট্যাক্স টোকেনসহ ৳১৯,৬৬৪। PDTS (জুন ২০২৪) ৯০ কেজির বেশি ও ১০০cc পর্যন্ত বাইকের জন্য ৳১০,৪৪১ / ১৯,৪৪১ এবং ৯০ কেজির কম বাইকের জন্য ৳৯,২৯১ / ১৩,৮৯১ দেখায়, তাই মোটামুটি ৳৯,৩০০-১০,৭০০ (২ বছর) বা ৳১৩,৯০০-১৯,৭০০ (১০ বছর) ধরে রাখুন।",
+    "totalBDT": 10463,
+    "totalBDT10yr": 19663,
+    "lightTotalBDT": 9313,
+    "lightTotalBDT10yr": 13913,
+    "totalNote": "৯০ কেজির বেশি বাইকের জন্য বিআরটিএ সিটিজেন চার্টারের মোট ফি (যাচাই ২৩ ডিসেম্বর ২০২৬): ২ বছরের ট্যাক্স টোকেনসহ ৳১০,৪৬৩; ১০ বছরে ৳১৯,৬৬৩ (আরও ৪ কিস্তি ৳২,৩০০ করে)। ৯০ কেজি বা কম হলে ৳৯,৩১৩ ও ৳১৩,৯১৩। একই পাতায় পুরনো ধাঁচের আরেকটি সারিতে ৯০ কেজি বা কম ওজনের ৫০-১২৫cc বাইকে ৳৯,২৯১ লেখা আছে।",
     "confidence": "medium",
     "breakdown": [
      {
@@ -355,23 +397,23 @@
       "confidence": "high"
      },
      {
-      "item": "ডিজিটাল রেজিস্ট্রেশন সার্টিফিকেট (DRC / স্মার্ট কার্ড ব্লু বুক)",
-      "amountBDT": 540,
+      "item": "ডিজিটাল রেজিস্ট্রেশন সার্টিফিকেট (DRC / স্মার্ট কার্ড ব্লু বুক), ভ্যাটসহ",
+      "amountBDT": 555,
       "confidence": "high"
      },
      {
-      "item": "RFID রেট্রো-রিফ্লেক্টিভ নম্বর প্লেট (২০১২ সালের স্মারক অনুযায়ী এক প্লেটের দর; BikeBD-ও ২,২০০ দেখায়)",
-      "amountBDT": 2200,
+      "item": "RFID রেট্রো-রিফ্লেক্টিভ নম্বর প্লেট (একটি প্লেট), ভ্যাটসহ",
+      "amountBDT": 2260,
       "confidence": "medium"
      },
      {
       "item": "রোড ট্যাক্স / ট্যাক্স টোকেন, ২ বছর (DeshiBiker অনুযায়ী ভ্যাটসহ)",
-      "amountBDT": 1150,
+      "amountBDT": 2300,
       "confidence": "medium"
      },
      {
       "item": "রোড ট্যাক্স / ট্যাক্স টোকেন, ১০ বছরের একবারে অগ্রিম (২ বছরের বিকল্প)",
-      "amountBDT": 5750,
+      "amountBDT": 11500,
       "confidence": "medium"
      },
      {
@@ -380,10 +422,10 @@
       "confidence": "medium"
      },
      {
-      "item": "বিআরটিএ সেবা ফির ওপর ১৫% ভ্যাট (রেজিস্ট্রেশন, পরিদর্শন, DRC, প্লেট)",
-      "amountBDT": 831,
+      "item": "রেজিস্ট্রেশন ও পরিদর্শন ফির ওপর ১৫% ভ্যাট",
+      "amountBDT": 420,
       "confidence": "medium",
-      "note": "হিসাব: ২,০০০+৮০০+৫৪০+২,২০০-এর ১৫%; সরকারি অংশগুলো যোগ করলে প্রায় ৳৮,৬৭১ (২ বছর) হয়, আর বাজারের প্রায় ৳১০,৬৬৪ মোটের সঙ্গে এই ফারাকের ব্যাখ্যা কোনো সোর্সে পাওয়া যায়নি।"
+      "note": "হিসাব: ২,০০০+৮০০-এর ১৫%; DRC ও প্লেটের ফি বিআরটিএ-র সিটিজেন চার্টারে ভ্যাটসহ। এই খাতগুলোর যোগফল ৳৯,৪৮৫ (২ বছর), যা বিআরটিএ-র প্রকাশিত ৳১০,৪৬৩-এর চেয়ে কম; বাকিটার খাতওয়ারি হিসাব দেওয়া নেই।"
      }
     ]
    },
@@ -391,9 +433,11 @@
     "label": "~125cc",
     "ccMin": 101,
     "ccMax": 125,
-    "totalBDT": 11764,
-    "totalBDT10yr": 20964,
-    "totalNote": "১০০cc-এর বেশি সব বাইকের মতোই একই বিআরটিএ প্যাকেজ। DeshiBiker (মে ২০২৫): ৳১১,৭৬৪ (২ বছর) / ৳২০,৯৬৪ (১০ বছর)। PDTS 10 বছরের জন্য ৳২০,৭৬৪ দেখায় (সম্ভবত টাইপো; ১১,৭৬৪ + ৪ x 2,300 = ২০,৯৬৪)।",
+    "totalBDT": 12073,
+    "totalBDT10yr": 21273,
+    "lightTotalBDT": 10923,
+    "lightTotalBDT10yr": 15523,
+    "totalNote": "৯০ কেজির বেশি বাইকের জন্য বিআরটিএ সিটিজেন চার্টারের মোট ফি (যাচাই ২৩ ডিসেম্বর ২০২৬): ২ বছরের ট্যাক্স টোকেনসহ ৳১২,০৭৩; ১০ বছরে ৳২১,২৭৩ (আরও ৪ কিস্তি ৳২,৩০০ করে)। ৯০ কেজি বা কম হলে ৳১০,৯২৩ ও ৳১৫,৫২৩। একই পাতায় ৯০ কেজির বেশি ও ১২৫cc-এর বেশি বাইকে ৳১১,৭৬৪-ও লেখা আছে, যা ৳১২,০৭৩ সারিটির সঙ্গে মেলে না।",
     "confidence": "medium",
     "breakdownRef": "above100cc"
    },
@@ -401,9 +445,11 @@
     "label": "~150-165cc",
     "ccMin": 126,
     "ccMax": 165,
-    "totalBDT": 11764,
-    "totalBDT10yr": 20964,
-    "totalNote": "১০০cc-এর বেশির মতোই। বাজেটের খবরে মিল নেই: ডেইলি স্টার (৪ জুন ২০২৬) বলেছিল ১৫০cc-এর বেশি বাইকের মালিকদের টিআইএন (TIN) লাগবে; ঢাকা ট্রিবিউন (৬ জুন ২০২৬) বলেছে ১৬৫cc-এর বেশি বাইকের মালিকদের বদলে রেজিস্ট্রেশন ও নবায়নের সময় রিটার্ন জমার প্রমাণ (PSR) দেখাতে হবে। চূড়ান্ত অর্থ আইন ২০২৬-এ কোন নিয়ম আছে আমরা নিশ্চিত হতে পারিনি (যাচাই ১৪ অক্টোবর ২০২৬), তাই ডিলার বা বিআরটিএ-র কাছে জেনে নিন।",
+    "totalBDT": 12073,
+    "totalBDT10yr": 21273,
+    "lightTotalBDT": 10923,
+    "lightTotalBDT10yr": 15523,
+    "totalNote": "৯০ কেজির বেশি বাইকের জন্য বিআরটিএ সিটিজেন চার্টারের মোট ফি (যাচাই ২৩ ডিসেম্বর ২০২৬): ২ বছরের ট্যাক্স টোকেনসহ ৳১২,০৭৩; ১০ বছরে ৳২১,২৭৩ (আরও ৪ কিস্তি ৳২,৩০০ করে)। ৯০ কেজি বা কম হলে ৳১০,৯২৩ ও ৳১৫,৫২৩। একই পাতায় ৯০ কেজির বেশি ও ১২৫cc-এর বেশি বাইকে ৳১১,৭৬৪-ও লেখা আছে, যা ৳১২,০৭৩ সারিটির সঙ্গে মেলে না। ১৫০cc বা তার বেশি হলে রেজিস্ট্রেশন, মালিকানা বদল ও ফিটনেস নবায়নের সময় টিআইএন (TIN) সনদ লাগবে; রিটার্ন জমার প্রমাণ লাগবে না (আয়কর আইন ২০২৩, ধারা ২৬৪(৩), অর্থ আইন ২০২৬-এ সংশোধিত; যাচাই ২৩ ডিসেম্বর ২০২৬)।",
     "confidence": "medium",
     "breakdownRef": "above100cc"
    },
@@ -411,20 +457,24 @@
     "label": "~250cc",
     "ccMin": 166,
     "ccMax": 250,
-    "totalBDT": 11764,
-    "totalBDT10yr": 20964,
-    "totalNote": "রেজিস্ট্রেশন ফির তালিকায় ১০০cc-এর ওপরে আলাদা কোনো ধাপ নেই, তাই বিআরটিএর চার্জ ১০০cc-এর বেশির প্যাকেজের মতোই হওয়ার কথা। শুধু ২৫০cc রেজিস্ট্রেশনের খরচ ভেঙে দেখানো কোনো সোর্স পাওয়া যায়নি; ডিলারের প্যাকেজ আলাদা হতে পারে।",
-    "confidence": "low",
+    "totalBDT": 12073,
+    "totalBDT10yr": 21273,
+    "lightTotalBDT": 10923,
+    "lightTotalBDT10yr": 15523,
+    "totalNote": "৯০ কেজির বেশি বাইকের জন্য বিআরটিএ সিটিজেন চার্টারের মোট ফি (যাচাই ২৩ ডিসেম্বর ২০২৬): ২ বছরের ট্যাক্স টোকেনসহ ৳১২,০৭৩; ১০ বছরে ৳২১,২৭৩ (আরও ৪ কিস্তি ৳২,৩০০ করে)। ৯০ কেজি বা কম হলে ৳১০,৯২৩ ও ৳১৫,৫২৩। একই পাতায় ৯০ কেজির বেশি ও ১২৫cc-এর বেশি বাইকে ৳১১,৭৬৪-ও লেখা আছে, যা ৳১২,০৭৩ সারিটির সঙ্গে মেলে না।",
+    "confidence": "medium",
     "breakdownRef": "above100cc"
    },
    {
     "label": "~350cc",
     "ccMin": 251,
     "ccMax": 375,
-    "totalBDT": 11764,
-    "totalBDT10yr": 20964,
-    "totalNote": "১০০cc-এর বেশির মতো একই আইনি ধাপ। কেবল দেশে তৈরি/সংযোজিত ৩৭৫cc পর্যন্ত বাইকই রেজিস্ট্রেশন করা যায় (ccPolicy দেখুন)। কিছু ব্র্যান্ড (যেমন IFAD-এর মাধ্যমে Royal Enfield) ২ বছরের ফ্রি রেজিস্ট্রেশনের অফার দিয়েছে। শুধু ৩৫০cc রেজিস্ট্রেশনের খরচ ভেঙে দেখানো কোনো সোর্স পাওয়া যায়নি।",
-    "confidence": "low",
+    "totalBDT": 12073,
+    "totalBDT10yr": 21273,
+    "lightTotalBDT": 10923,
+    "lightTotalBDT10yr": 15523,
+    "totalNote": "৯০ কেজির বেশি বাইকের জন্য বিআরটিএ সিটিজেন চার্টারের মোট ফি (যাচাই ২৩ ডিসেম্বর ২০২৬): ২ বছরের ট্যাক্স টোকেনসহ ৳১২,০৭৩; ১০ বছরে ৳২১,২৭৩ (আরও ৪ কিস্তি ৳২,৩০০ করে)। ৯০ কেজি বা কম হলে ৳১০,৯২৩ ও ৳১৫,৫২৩। একই পাতায় ৯০ কেজির বেশি ও ১২৫cc-এর বেশি বাইকে ৳১১,৭৬৪-ও লেখা আছে, যা ৳১২,০৭৩ সারিটির সঙ্গে মেলে না।",
+    "confidence": "medium",
     "breakdownRef": "above100cc"
    }
   ],
@@ -441,13 +491,13 @@
      "confidence": "high"
     },
     {
-     "item": "ডিজিটাল রেজিস্ট্রেশন সার্টিফিকেট (DRC)",
-     "amountBDT": 540,
+     "item": "ডিজিটাল রেজিস্ট্রেশন সার্টিফিকেট (DRC), ভ্যাটসহ",
+     "amountBDT": 555,
      "confidence": "high"
     },
     {
-     "item": "RFID রেট্রো-রিফ্লেক্টিভ নম্বর প্লেট",
-     "amountBDT": 2200,
+     "item": "RFID রেট্রো-রিফ্লেক্টিভ নম্বর প্লেট, ভ্যাটসহ",
+     "amountBDT": 2260,
      "confidence": "medium"
     },
     {
@@ -466,10 +516,10 @@
      "confidence": "medium"
     },
     {
-     "item": "বিআরটিএ সেবা ফির ওপর ১৫% ভ্যাট (রেজিস্ট্রেশন, পরিদর্শন, DRC, প্লেট)",
-     "amountBDT": 981,
+     "item": "রেজিস্ট্রেশন ও পরিদর্শন ফির ওপর ১৫% ভ্যাট",
+     "amountBDT": 570,
      "confidence": "medium",
-     "note": "হিসাব: ৩,০০০+৮০০+৫৪০+২,২০০-এর ১৫%। সরকারি অংশগুলো যোগ করলে প্রায় ৳১০,৯৭১ (২ বছর); বাজারে দাম চাওয়া হয় প্রায় ৳১১,৭৬৪, ব্যাখ্যাহীন প্রায় ৳৮০০ ফারাকটা অন্য কোনো চার্জ বা রাউন্ডিং হতে পারে।"
+     "note": "হিসাব: ৩,০০০+৮০০-এর ১৫%; DRC ও প্লেটের ফি বিআরটিএ-র সিটিজেন চার্টারে ভ্যাটসহ। এই খাতগুলোর যোগফল ৳১০,৬৩৫ (২ বছর), যা বিআরটিএ-র প্রকাশিত ৳১২,০৭৩-এর চেয়ে কম; বাকিটার খাতওয়ারি হিসাব দেওয়া নেই।"
     }
    ]
   },
@@ -499,7 +549,7 @@
    },
    {
     "date": "ongoing",
-    "change": "১০ বছরের ট্যাক্স টোকেন নিয়ম: মোটরসাইকেলের রোড ট্যাক্স সর্বোচ্চ ১০ বছর দিতে হয় (১০০cc-এর বেশি হলে একবারে প্রায় ৳১১,৫০০, অথবা প্রতি ২ বছরে ৳২,৩০০)। ১০ বছর পর বাইকটি 'ট্যাক্স-ফ্রি' টোকেন পায়, যা প্রতি ৫ বছরে ব্যাংকে মাত্র ৳২৩ জমা দিয়ে নবায়ন করতে হয়।",
+    "change": "১০ বছরের ট্যাক্স টোকেন নিয়ম: মোটরসাইকেলের রোড ট্যাক্স সর্বোচ্চ ১০ বছর দিতে হয় (৯০ কেজির বেশি বাইকে একবারে প্রায় ৳১১,৫০০, অথবা প্রতি ২ বছরে ৳২,৩০০; ৯০ কেজি বা কম হলে অর্ধেক)। ১০ বছর পর বাইকটি 'ট্যাক্স-ফ্রি' টোকেন পায়, যা প্রতি ৫ বছরে ব্যাংকে মাত্র ৳২৩ জমা দিয়ে নবায়ন করতে হয়।",
     "source": {
      "title": "What To Do When The Motorcycle Tax Token Validity Exceeds 10 Years?",
      "url": "https://www.bikebd.com/bn/blog/what-to-do-when-the-motorcycle-tax-token-validity-exceeds-10-years",
@@ -510,7 +560,7 @@
    },
    {
     "date": "2026-06-04",
-    "change": "২০২৬-২৭ অর্থবছরের বাজেটে মোটরসাইকেলের ওপর প্রথমবারের মতো বার্ষিক অগ্রিম আয়কর (AIT) প্রস্তাব করা হয়েছিল (শুরুতে ১১১-১২৫cc-এ ৳২,০০০, ১২৬-১৬৫cc-এ ৳৫,০০০, ১৬৫cc-এর বেশি হলে ৳১০,০০০), কিন্তু প্রতিবাদের পর তা বাদ দেওয়া হয়। মোটরসাইকেলে এখন কোনো AIT চালু নেই। পরে বাজেটের খবরে বলা হয়, ১৬৫cc-এর বেশি বাইকের মালিকদের রেজিস্ট্রেশন ও নবায়নের সময় রিটার্ন জমার প্রমাণ (PSR) দেখাতে হবে (আগের এক খবরে ছিল ১৫০cc-এর বেশি হলে টিআইএন); ১৪ অক্টোবর ২০২৬ পর্যন্ত চূড়ান্ত অর্থ আইন ২০২৬-এর পাঠ নিশ্চিত করা যায়নি।",
+    "change": "২০২৬-২৭ অর্থবছরের বাজেটে মোটরসাইকেলের ওপর প্রথমবারের মতো বার্ষিক অগ্রিম আয়কর (AIT) প্রস্তাব করা হয়েছিল (শুরুতে ১১১-১২৫cc-এ ৳২,০০০, ১২৬-১৬৫cc-এ ৳৫,০০০, ১৬৫cc-এর বেশি হলে ৳১০,০০০), কিন্তু প্রতিবাদের পর তা বাদ দেওয়া হয়। মোটরসাইকেলে এখন কোনো AIT চালু নেই। অর্থ আইন ২০২৬ অনুযায়ী ১৫০cc বা তার বেশি মোটরসাইকেলের রেজিস্ট্রেশন, মালিকানা বদল ও ফিটনেস নবায়নে শুধু টিআইএন সনদ লাগে, রিটার্ন জমার প্রমাণ নয় (যাচাই ২৩ ডিসেম্বর ২০২৬)।",
     "source": {
      "title": "Govt may drop planned wealth tax, bike and rickshaw AIT",
      "url": "https://www.thedailystar.net/business/economy/news/govt-may-drop-planned-wealth-tax-bike-and-rickshaw-ait-4190076",
@@ -530,6 +580,22 @@
    "এসএমএস পেলে DRC ও RFID নম্বর প্লেট সংগ্রহ করুন (BikeBD: সাধারণত ~১ মাসের মধ্যে)"
   ],
   "sources": [
+   {
+    "title": "BRTA citizen charter: driving licence and motorcycle registration fees (Bangla)",
+    "url": "https://brta.gov.bd/pages/office-citizen-charters/6922d8a2933eb65569df9729",
+    "publisher": "BRTA"
+   },
+   {
+    "title": "Finance Act 2026 (Act 96 of 2026), s.138: amends Income Tax Act s.264(3) (copy of the bdlaws print, Bangla)",
+    "url": "https://bdadvocacy.com/wp-content/uploads/library/acts/finance-act-2026.pdf",
+    "publisher": "Government of Bangladesh",
+    "date": "2026-06-30"
+   },
+   {
+    "title": "Income Tax Act 2023, s.264(3), consolidated (copy of the bdlaws print, Bangla)",
+    "url": "https://bdadvocacy.com/wp-content/uploads/library/acts/income-tax-act-2023.pdf",
+    "publisher": "Government of Bangladesh"
+   },
    {
     "title": "BRTA - Road Transport Rules ২০২২, Schedule-1 fees (Bangladesh Gazette Extraordinary, ২৭ Dec ২০২২), via brta.gov.bd 'বিভিন্ন ফি'",
     "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-brta/2024/12/2e6d2c3e81cd4418882881f35e0e95bd.pdf",
@@ -596,10 +662,10 @@
     "date": "2026-06-04"
    }
   ],
-  "confidence": "medium - statutory fee slabs are confirmed from the gazette; package totals and road-tax amounts come from secondary guides that disagree slightly. BikeBD's itemised table (Oct 2026) still shows pre-2021 registration fees (4,200/5,600), so it was not used for totals."
+  "confidence": "medium - fee slabs are confirmed from the gazette and package totals from BRTA's citizen charter (checked 23 Dec 2026), whose older rows conflict with its newer ones; the DRC and number-plate fees are the charter's; the other line items come from the gazette and secondary guides, and together they do not add up to the total."
  },
  "licence": {
-  "asOf": "2026-10-06",
+  "asOf": "2026-12-23",
   "eligibility": {
    "minAgeNonProfessional": 18,
    "minAgeProfessional": 21,
@@ -617,18 +683,16 @@
    },
    {
     "type": "স্মার্ট কার্ড - অপেশাদার",
-    "feeBDT": 4497,
+    "feeBDT": 4628,
     "validityYears": 10,
-    "postalDeliveryBDT": 60,
-    "confidence": "high"
+    "confidence": "medium"
    },
    {
     "type": "স্মার্ট কার্ড - পেশাদার (বাণিজ্যিকভাবে চালাতে লাগে)",
-    "feeBDT": 2772,
+    "feeBDT": 2838,
     "validityYears": 5,
-    "postalDeliveryBDT": 60,
     "extra": "ডোপ টেস্টের রিপোর্ট আপলোড করতে হবে",
-    "confidence": "high"
+    "confidence": "medium"
    }
   ],
   "documents": [
@@ -666,7 +730,7 @@
    {
     "step": 4,
     "title": "স্মার্ট কার্ডের আবেদন করুন",
-    "detail": "পাস সিলসহ লার্নার লাইসেন্স আপলোড করুন, অনলাইনে ৳৪,৪৯৭ (অপেশাদার, ১০ বছর) বা ৳২,৭৭২ (পেশাদার, ৫ বছর) + ৳৬০ ডাক খরচ দিন। ব্যাংকের কাউন্টারে টাকা জমা আর নেওয়া হয় না।"
+    "detail": "পাস সিলসহ লার্নার লাইসেন্স আপলোড করুন, অনলাইনে ৳৪,৬২৮ (অপেশাদার, ১০ বছর) বা ৳২,৮৩৮ (পেশাদার, ৫ বছর) দিন। ব্যাংকের কাউন্টারে টাকা জমা আর নেওয়া হয় না।"
    },
    {
     "step": 5,
@@ -710,9 +774,20 @@
     "title": "BRTA Service Portal (BSP)",
     "url": "https://bsp.brta.gov.bd/",
     "publisher": "BRTA"
+   },
+   {
+    "title": "BRTA citizen charter: driving licence and motorcycle registration fees (Bangla)",
+    "url": "https://brta.gov.bd/pages/office-citizen-charters/6922d8a2933eb65569df9729",
+    "publisher": "BRTA"
+   },
+   {
+    "title": "BRTA licence steps and fees, as announced 5 Nov 2026 (Bangla): quotes Tk 4,628 non-professional and Tk 2,832 professional",
+    "url": "https://www.dhakatimes24.com/2026/11/08/416668",
+    "publisher": "Dhaka Times",
+    "date": "2026-11-08"
    }
   ],
-  "confidence": "high for fees and documents (BRTA page updated 30 Jun 2026); medium for timeline"
+  "confidence": "medium - issue fees from BRTA's citizen charter (checked 23 Dec 2026); BRTA's licence page (30 Jun 2026) still shows the older Tk 4,497 / 2,772 + 60 postage, and a 5 Nov 2026 announcement quoted Tk 2,832 for professional; medium for timeline"
  },
  "ccPolicy": {
   "asOf": "2026-10-24",
@@ -848,7 +923,7 @@
   "diesel": 135,
   "kerosene": 155,
   "unit": "টাকা প্রতি লিটার",
-  "asOf": "2026-10-01",
+  "asOf": "2026-11-30",
   "effectiveFrom": "2026-09-20",
   "electricity": {
    "tkPerKWh": 9.1,
@@ -878,14 +953,20 @@
     }
    ]
   },
-  "note": "অক্টোবর ২০২৬-এ দাম ২০ সেপ্টেম্বর ২০২৬-এর সমন্বয়ের মতোই আছে, তখন সব জ্বালানির দাম লিটারে ৳২০ বাড়ানো হয়েছিল। জ্বালানি ও খনিজ সম্পদ বিভাগ প্রতি মাসে দাম পর্যালোচনা করে (২০২৪ সালে স্বয়ংক্রিয় ফর্মুলাভিত্তিক দাম চালু হয়), তবে অক্টোবরের সিদ্ধান্তে বলা হয়েছে 'উপযুক্ত কর্তৃপক্ষের অনুমোদনক্রমে অপরিবর্তিত রাখা হলো'। ইউএনবি জানিয়েছে, জানুয়ারি থেকে সেপ্টেম্বর ২০২৬-এর মধ্যে দাম প্রায় ৩৬% পর্যন্ত বেড়েছে।",
+  "note": "ডিসেম্বর ২০২৬-এ দাম ২০ সেপ্টেম্বর ২০২৬-এর সমন্বয়ের মতোই আছে, তখন সব জ্বালানির দাম লিটারে ৳২০ বাড়ানো হয়েছিল। জ্বালানি ও খনিজ সম্পদ বিভাগ প্রতি মাসে দাম পর্যালোচনা করে (২০২৪ সালে স্বয়ংক্রিয় ফর্মুলাভিত্তিক দাম চালু হয়)। ইউএনবি জানিয়েছে, জানুয়ারি থেকে সেপ্টেম্বর ২০২৬-এর মধ্যে দাম প্রায় ৩৬% পর্যন্ত বেড়েছে।",
   "source": {
-   "title": "Fuel prices unchanged for October",
-   "url": "https://www.dhakatribune.com/bangladesh/power-energy/421056/fuel-prices-unchanged-for-october",
-   "publisher": "Dhaka Tribune",
-   "date": "2026-09-30"
+   "title": "Fuel prices remain unchanged for December",
+   "url": "https://www.tbsnews.net/bangladesh/fuel-prices-remain-unchanged-december-1618516",
+   "publisher": "The Business Standard",
+   "date": "2026-11-30"
   },
   "sources": [
+   {
+    "title": "Fuel prices remain unchanged for December",
+    "url": "https://www.tbsnews.net/bangladesh/fuel-prices-remain-unchanged-december-1618516",
+    "publisher": "The Business Standard",
+    "date": "2026-11-30"
+   },
    {
     "title": "Fuel prices unchanged for October",
     "url": "https://www.dhakatribune.com/bangladesh/power-energy/421056/fuel-prices-unchanged-for-october",
@@ -1169,8 +1250,20 @@
   },
   {
    "title": "নম্বর প্লেট, RFID ট্যাগ ও সামনের প্লেট",
-   "detail": "রেজিস্ট্রেশন নম্বর প্লেট লাগানো ও দৃশ্যমান না রেখে চালানো ধারা ১৬(৩) ভঙ্গ: সর্বোচ্চ ৬ মাস জেল, সর্বোচ্চ ৳৫০,০০০ জরিমানা বা দুটোই (ধারা ৭২)। বিআরটিএ বলছে রেট্রো-রিফ্লেক্টিভ প্লেট ও RFID ট্যাগ বাধ্যতামূলক, এবং ২৪ জুন ২০২৬-এ সার্কেল অফিস থেকে যাঁরা তা নেননি তাঁদের আইনি ব্যবস্থার কথা জানিয়েছে (কোনো সময়সীমা দেওয়া হয়নি)। ঢাকার এআই ক্যামেরা যাতে পড়তে পারে, সেজন্য মোটরসাইকেলের সামনেও প্লেটের সিদ্ধান্ত হয় ১৮ জুলাই ২০২৬-এ; ১৩ আগস্ট ২০২৬-এ গঠিত বিআরটিএ-র কমিটি তখনো আকার ও জায়গা ঠিক করছিল (২০ আগস্ট ২০২৬-এর খবর)। বিআরটিএ মাপ প্রকাশ না করা পর্যন্ত নিজে সামনের প্লেট লাগাবেন না।",
+   "detail": "রেজিস্ট্রেশন নম্বর প্লেট লাগানো ও দৃশ্যমান না রেখে চালানো ধারা ১৬(৩) ভঙ্গ: সর্বোচ্চ ৬ মাস জেল, সর্বোচ্চ ৳৫০,০০০ জরিমানা বা দুটোই (ধারা ৭২)। বিআরটিএ বলছে রেট্রো-রিফ্লেক্টিভ প্লেট ও RFID ট্যাগ বাধ্যতামূলক, এবং ২৪ জুন ২০২৬-এ সার্কেল অফিস থেকে যাঁরা তা নেননি তাঁদের আইনি ব্যবস্থার কথা জানিয়েছে (কোনো সময়সীমা দেওয়া হয়নি)। মোটরসাইকেলের সামনেও ৩১ ডিসেম্বর ২০২৬-এর মধ্যে ম্যানুয়াল (RFID ছাড়া) নম্বর প্লেট লাগাতে হবে (বিআরটিএ-র ১৬ অক্টোবরের বিজ্ঞপ্তি; সময়সীমা ১৫ নভেম্বর থেকে বাড়ানো), না হলে আইনি ব্যবস্থা। স্কুটার: ২০০ x ১০০ মিমি। অন্য মোটরসাইকেল: ২৮৫ x ৫০ মিমি। অক্ষর ও সংখ্যা কমপক্ষে ২০ মিমি উঁচু; স্টেইনলেস স্টিল বা অ্যালুমিনিয়াম, সাদার ওপর কালো বাংলা লেখা, কোনো নকশা নয়; খরচ মালিকের। এটি পেছনের RFID প্লেটের বদলি নয়। যাচাই ২৩ ডিসেম্বর ২০২৬; বানানোর আগে বিআরটিএ থেকে নিশ্চিত হোন।",
    "sources": [
+    {
+     "title": "BRTA extends deadline for motorcycles to display front number plates to 31 Dec",
+     "url": "https://www.tbsnews.net/bangladesh/transport/brta-extends-deadline-motorcycles-display-front-number-plates-31-dec-1587396",
+     "publisher": "The Business Standard",
+     "date": "2026-10-30"
+    },
+    {
+     "title": "BRTA orders front number plates on motorcycles",
+     "url": "https://bdnews24.com/bangladesh/trrte0u6fs",
+     "publisher": "bdnews24.com",
+     "date": "2026-10-16"
+    },
     {
      "title": "Road Transport Act 2018 (official Bangla text)",
      "url": "https://bdlaws.minlaw.gov.bd/act-print-1262.html",
@@ -1182,15 +1275,9 @@
      "url": "https://www.banglatribune.com/953538",
      "publisher": "Bangla Tribune",
      "date": "2026-06-24"
-    },
-    {
-     "title": "Motorcycles to get a front number plate for AI-camera detection (Bangla)",
-     "url": "https://www.ittefaq.com.bd/805173/",
-     "publisher": "The Daily Ittefaq",
-     "date": "2026-08-20"
     }
    ],
-   "asOf": "2026-10-14",
+   "asOf": "2026-12-23",
    "confidence": "medium"
   }
  ],

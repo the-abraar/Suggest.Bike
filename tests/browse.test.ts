@@ -1,7 +1,7 @@
 // /bikes/ pagination: the ?page= param is capped to the catalogue. Run: npm test.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { PAGE, byMileage, pageParam, sortParam } from "../src/app/bikes/BrowseView";
+import { PAGE, byMileage, filtersFrom, pageParam, queryFor, sortParam } from "../src/app/bikes/BrowseView";
 import { BIKES, avgMileage, overall } from "../src/lib/bikes";
 
 test("pageParam reads ?page= and clamps it to 1..last page", () => {
@@ -29,4 +29,15 @@ test("byMileage: best km/l first, EVs (petrol-cost equivalent, not km/l) after e
     const [a, b] = [petrol[i - 1], petrol[i]];
     assert.ok(avgMileage(a) > avgMileage(b) || (avgMileage(a) === avgMileage(b) && overall(a) >= overall(b)), `${a.id} before ${b.id}`);
   }
+});
+
+test("every filter survives the URL, so Back from a bike page restores them", () => {
+  const q = "cat=commuter%2Cscooter&col=a&brand=Honda%2CYamaha&q=x&abs=1&fi=1&used=0&seat=low&sort=mileage&page=2";
+  const f = filtersFrom(new URLSearchParams(q.replace("&col=a", "")));
+  assert.deepEqual(f.cats, ["commuter", "scooter"]);
+  assert.deepEqual(f.brands, ["Honda", "Yamaha"]);
+  assert.ok(f.abs && f.fi && f.lowSeat && !f.includeUsed);
+  assert.deepEqual(filtersFrom(new URLSearchParams(queryFor(f))), f);
+  assert.deepEqual(filtersFrom(new URLSearchParams(q)).cols, []); // unknown values drop out
+  assert.equal(queryFor(filtersFrom(new URLSearchParams())), "");
 });

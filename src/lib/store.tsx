@@ -58,6 +58,9 @@ function write(key: string, v: string[]) {
   } catch {}
 }
 
+/** Saved ids that still name a bike: a removed or renamed one must not count in the header badge (it cannot be unhearted). */
+export const knownIds = (ids: string[]) => ids.filter((id) => KNOWN.has(id));
+
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [compare, setCompareState] = useState<string[]>([]);
   const [saved, setSaved] = useState<string[]>([]);
@@ -70,6 +73,12 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setCompareState(compareIds(read("sb-compare")));
     setSaved(read("sb-saved"));
     setReady(true);
+    // Another tab saved or removed a bike: take its list, or this tab's next heart would overwrite it.
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === "sb-saved" || e.key === null) setSaved(read("sb-saved"));
+    };
+    window.addEventListener("storage", onStorage);
+    return () => window.removeEventListener("storage", onStorage);
   }, []);
 
   useEffect(() => {
@@ -87,7 +96,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, []);
 
   return (
-    <StoreContext.Provider value={{ compare, toggleCompare, setCompare, clearCompare, saved, toggleSaved, ready }}>{children}</StoreContext.Provider>
+    <StoreContext.Provider value={{ compare, toggleCompare, setCompare, clearCompare, saved: knownIds(saved), toggleSaved, ready }}>{children}</StoreContext.Provider>
   );
 }
 

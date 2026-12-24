@@ -13,6 +13,12 @@ const INTERNAL = /\b(users?|BikeBD data|placeholder|unconfirmed|TODO|FIXME)\b/i;
 // "Quirks owners talk about"). Citations belong in priceNote, sources and dataNote, which this check skips.
 const EDITORIAL = ["tagline", "feel", "quirks", "braking", "mechanicNote", "pros", "cons", "bestFor"];
 const PROVENANCE = /bikebd|spec table|স্পেক টেবিল|স্পেস টেবিল/i;
+const MAINT_KEYS = new Set([
+  "oilChange", "oilFilter", "airFilter", "sparkPlug", "chain", "chainTension",
+  "valveClearance", "brakeFluid", "radiatorCoolant", "frontDiscPads", "rearDrumPads",
+  "brakeRotors", "clutchCable", "throttleCables", "forkSeals", "wheelBearings",
+  "suspension", "tire", "battery", "driveBelt",
+]);
 
 for (const b of bikes) {
   const e = (m) => errors.push(`${b.id ?? "?"}: ${m}`);
@@ -63,6 +69,48 @@ for (const b of bikes) {
     try { https = new URL(o.source).protocol === "https:"; } catch {}
     if (!https) e(`engineOil: source must be an https URL (${o.source})`);
     else if (!b.sources?.includes(o.source)) e("engineOil: source must also be listed in sources");
+  }
+  if (b.maintenance !== undefined) {
+    const m = b.maintenance;
+    if (!m || typeof m !== "object" || Array.isArray(m)) {
+      e("maintenance: must be an object");
+    } else {
+      const s = m.source ?? {};
+      if (typeof s.title !== "string" || s.title.trim().length < 3) e("maintenance: source.title must be at least 3 chars");
+      if (typeof s.region !== "string" || !/^[A-Za-z]{2,10}$/.test(s.region)) e(`maintenance: bad source.region ${s.region}`);
+      if (!["manual", "coupon", "owner-reports"].includes(s.kind)) e(`maintenance: bad source.kind ${s.kind}`);
+      if (typeof s.checkedAt !== "string" || !/^\d{4}-\d{2}(?:-\d{2})?$/.test(s.checkedAt)) e(`maintenance: bad source.checkedAt ${s.checkedAt}`);
+      let https = false;
+      try { https = new URL(s.url).protocol === "https:"; } catch {}
+      if (!https) e(`maintenance: source.url must be an https URL (${s.url})`);
+      else if (!b.sources?.includes(s.url)) e("maintenance: source.url must also be listed in sources");
+      if (m.freeServices !== undefined) {
+        if (!Array.isArray(m.freeServices)) e("maintenance: freeServices must be an array");
+        else {
+          for (const fs of m.freeServices) {
+            if (!(typeof fs.minKm === "number" && fs.minKm >= 0 && typeof fs.maxKm === "number" && fs.maxKm >= fs.minKm && fs.maxKm <= 50000))
+              e(`maintenance: bad freeServices km range ${fs.minKm}-${fs.maxKm}`);
+            if (fs.maxDays !== undefined && !(Number.isInteger(fs.maxDays) && fs.maxDays > 0 && fs.maxDays <= 3650))
+              e(`maintenance: bad freeServices maxDays ${fs.maxDays}`);
+          }
+        }
+      }
+      const items = m.items;
+      const keys = items && typeof items === "object" && !Array.isArray(items) ? Object.keys(items) : [];
+      if (!keys.length) e("maintenance: items must have at least one interval");
+      for (const k of keys) {
+        if (!MAINT_KEYS.has(k)) { e(`maintenance: unknown item key ${k}`); continue; }
+        const v = items[k];
+        if (!v || typeof v !== "object" || (v.km === undefined && v.days === undefined)) {
+          e(`maintenance: item ${k} must define km and/or days`);
+          continue;
+        }
+        if (v.km !== undefined && !(typeof v.km === "number" && v.km >= 100 && v.km <= 100000))
+          e(`maintenance: item ${k} km ${v.km} outside 100-100000`);
+        if (v.days !== undefined && !(Number.isInteger(v.days) && v.days >= 7 && v.days <= 3650))
+          e(`maintenance: item ${k} days ${v.days} outside 7-3650`);
+      }
+    }
   }
   // Rendered text must not carry editorial or provenance notes (critique B4: "Name as used by the user…" under an H1).
   const pub = [b.variant, b.priceNote, b.tagline, b.feel, b.quirks, b.braking, b.mechanicNote, b.pros, b.cons, b.bestFor, b.parts?.map((p) => p.note), b.variants?.map((v) => v.name), b.bn];

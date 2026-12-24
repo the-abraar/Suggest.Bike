@@ -1,12 +1,14 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { langAlternates, langHref, sameOrigin } from "../src/lib/site";
-import { productJsonLd } from "../src/lib/bikes";
+import { fullName, productJsonLd } from "../src/lib/bikes";
 import bikes from "../src/data/bikes.json";
 import type { Bike } from "../src/lib/types";
 import sitemap from "../src/app/sitemap";
 import history from "../src/data/generated/price-history.json"; // every bike id bikes.json has ever had (scripts/build-history.ts)
 import { POPULAR_COMPARISONS, RETIRED_BIKES, bikeMetadata, bikeTitle, pairBySlug, pairHref, pairMetadata, pairSlug, pairsForBike } from "../src/lib/curated";
+import { GET as llmsTxt } from "../src/app/llms.txt/route";
+import { GET as llmsFullTxt } from "../src/app/llms-full.txt/route";
 
 test("langHref maps EN and BN twins and keeps query and hash", () => {
   assert.equal(langHref("/", "bn"), "/bn/");
@@ -84,7 +86,8 @@ test("sitemap: a real lastmod per dated page, no changefreq, same date for EN an
   for (const b of all) {
     const d = String(at(`/bikes/${b.id}/`)?.lastModified);
     assert.match(d, /^\d{4}-\d{2}-\d{2}$/, b.id);
-    assert.ok(d >= `${b.priceAsOf}-01` && d <= new Date().toISOString().slice(0, 10), `${b.id}: ${d} vs priceAsOf ${b.priceAsOf}`);
+    // History dates are the committer's local day (BD is UTC+6), so they can be a day ahead of the UTC clock on CI.
+    assert.ok(d >= `${b.priceAsOf}-01` && d <= new Date(Date.now() + 86400000).toISOString().slice(0, 10), `${b.id}: ${d} vs priceAsOf ${b.priceAsOf}`);
     assert.equal(at(`/bn/bikes/${b.id}/`)?.lastModified, d);
   }
   const newest = all.map((b) => String(at(`/bikes/${b.id}/`)?.lastModified)).sort().at(-1);
@@ -218,6 +221,8 @@ test("out/ contains zero orphan pages when built", async () => {
     if (p === "/" || p === "/bn/" || p === "/404/" || p === "/_not-found/" || p.includes("404")) continue;
     // A retired bike's page is a noindex redirect kept for old links, so nothing on the site links to it on purpose.
     if (RETIRED_BIKES.some((id) => p === `/bikes/${id}/` || p === `/bn/bikes/${id}/`)) continue;
+    // A quiz-result share page (/r/<id>/) is noindex and reached only from shared links, so nothing links to it either.
+    if (/^\/(?:bn\/)?r\/[^/]+\/$/.test(p)) continue;
     if (inc.size === 0) orphans.push(p);
   }
   assert.equal(orphans.length, 0, `Found ${orphans.length} orphan pages: ${orphans.join(", ")}`);
@@ -240,4 +245,11 @@ test("public/ ships a security.txt and no stray Apache config", async () => {
   assert.match(txt, /^Contact: https:\/\/github\.com\/the-abraar\/Suggest\.Bike\/security\/advisories\/new$/m);
   const expires = txt.match(/^Expires: (.+)$/m)?.[1];
   assert.ok(expires && !Number.isNaN(Date.parse(expires)), "security.txt needs an ISO Expires date");
+});
+
+test("llms.txt indexes every English sitemap page; llms-full.txt has every bike", async () => {
+  const [index, full] = await Promise.all([llmsTxt().text(), llmsFullTxt().text()]);
+  assert.ok(index.startsWith("# Suggest.Bike\n") && full.startsWith("# Suggest.Bike\n"));
+  for (const { url } of sitemap()) if (!url.includes("/bn/")) assert.ok(index.includes(`(${url})`), `llms.txt misses ${url}`);
+  for (const b of bikes as unknown as Bike[]) assert.ok(full.includes(`### ${fullName(b)}`) && full.includes(`/bikes/${b.id}/`), `llms-full.txt misses ${b.id}`);
 });

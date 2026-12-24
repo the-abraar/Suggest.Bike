@@ -78,7 +78,7 @@ export function Header() {
             >
               <Heart size={19} />
               {ready && saved.length > 0 && (
-                <span className="absolute right-1 top-1 grid h-4 min-w-4 place-items-center rounded-full bg-accent px-1 text-[10px] font-bold text-accent-ink tnum">
+                <span className="absolute right-1 top-1 grid h-4 min-w-4 place-items-center rounded-full bg-accent px-1 text-[10px] font-bold text-accent-ink tnum animate-badge">
                   {saved.length}
                 </span>
               )}
@@ -98,10 +98,10 @@ export function Header() {
       </header>
       {/* Outside <header>: its backdrop-filter would otherwise trap this fixed panel inside the 64px bar. */}
       {open && (
-        <div className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto bg-bg lg:hidden animate-fade">
+        <div className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto bg-bg lg:hidden animate-sheet">
           <div className="container-x space-y-6 py-6">
             <SearchBox />
-            <nav className="grid gap-1" aria-label="Mobile">
+            <nav className="grid gap-1 animate-stagger" aria-label="Mobile">
               {NAV.map((n) => (
                 <Link
                   key={n.href}

@@ -14,6 +14,7 @@ import { SearchBox } from "@/components/SearchBox";
 import { BikeCard, SectionHead } from "@/components/ui";
 import { LOW_SEAT_MM } from "@/app/bikes/BrowseView";
 import type { Category } from "@/lib/types";
+import guide from "@/data/guide.json";
 
 const QUICK_USES: { id: Use; en: string; bn: string }[] = [
   { id: "commute", en: "Daily commute", bn: "প্রতিদিন যাতায়াত" },
@@ -218,7 +219,7 @@ export function HomeView() {
           </div>
           <div className="grid gap-3 sm:grid-cols-2">
             <GuideFact k={formatBDT(registrationFor(150).totalBDT10yr, lang)} v={<L en="Registration + 10-yr tax, 150cc" bn="রেজিস্ট্রেশন + ১০ বছর ট্যাক্স, ১৫০সিসি" />} href="/guide/#registration" />
-            <GuideFact k={formatBDT(4497, lang)} v={<L en="Smart driving licence (non-pro)" bn="স্মার্ট ড্রাইভিং লাইসেন্স" />} href="/guide/#licence" />
+            <GuideFact k={formatBDT(guide.licence.types.find((t) => t.validityYears === 10)!.feeBDT, lang)} v={<L en="Smart driving licence (non-pro)" bn="স্মার্ট ড্রাইভিং লাইসেন্স" />} href="/guide/#licence" />
             <GuideFact k="375cc" v={<L en="Max for locally assembled bikes" bn="দেশে তৈরি বাইকের সর্বোচ্চ সিসি" />} href="/guide/#cc" />
             <GuideFact k="11" v={<L en="Checks before buying used" bn="পুরনো বাইক কেনার আগে চেক" />} href="/guide/#used" />
           </div>
@@ -305,7 +306,7 @@ function QuickPick() {
       </div>
       <div className="mt-2 flex flex-wrap gap-1.5">
         {QUICK_USES.map((u) => (
-          <button key={u.id} className="chip" data-active={use === u.id} onClick={() => setUse(u.id)}>
+          <button key={u.id} className="chip" data-active={use === u.id} aria-pressed={use === u.id} onClick={() => setUse(u.id)}>
             {lang === "bn" ? u.bn : u.en}
           </button>
         ))}

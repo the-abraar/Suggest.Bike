@@ -35,7 +35,7 @@ export function CompareTray() {
         <div className="pointer-events-auto flex w-full max-w-2xl items-center gap-3 rounded-2xl border border-line bg-surface/95 p-2.5 pl-4 shadow-lg backdrop-blur-xl">
           <div className="flex min-w-0 flex-1 items-center gap-2 overflow-x-auto no-scrollbar">
             {bikes.map((b) => (
-              <span key={b.id} className="flex shrink-0 items-center gap-2 rounded-xl bg-surface-2 py-1 pl-1.5 pr-1">
+              <span key={b.id} className="flex shrink-0 items-center gap-2 rounded-xl bg-surface-2 py-1 pl-1.5 pr-1 animate-pop">
                 <span className="h-7 w-11">
                   <BikeArt bike={b} shadow={false} className="h-full w-full" />
                 </span>

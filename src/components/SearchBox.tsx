@@ -10,7 +10,9 @@ import { BikeArt } from "./BikeArt";
 
 // The search engine carries the bike index (~30 KB gzip): loaded on first focus or keystroke, so pages that do not list
 // bikes (guides, legal, about) never download it. A failed load is retried on the next focus or keystroke.
-type SearchMod = typeof import("@/lib/search");
+// cost comes along for the on-road price, the same headline figure the cards show.
+const loadEngine = () => Promise.all([import("@/lib/search"), import("@/lib/cost")]).then(([s, c]) => ({ ...s, onRoadPrice: c.onRoadPrice }));
+type SearchMod = Awaited<ReturnType<typeof loadEngine>>;
 
 export function SearchBox({ compact = false, autoFocus = false, large = false }: { compact?: boolean; autoFocus?: boolean; large?: boolean }) {
   const router = useRouter();
@@ -22,7 +24,7 @@ export function SearchBox({ compact = false, autoFocus = false, large = false }:
   const boxRef = useRef<HTMLDivElement>(null);
   const listId = useId();
   const [engine, setEngine] = useState<SearchMod | null>(null);
-  const load = () => engine || import("@/lib/search").then(setEngine, () => {});
+  const load = () => engine || loadEngine().then(setEngine, () => {});
   // "under 2 lakh" is a budget and "best mileage" a sort, not bike names: offer the bike list filtered/sorted instead of "no bikes match".
   const budget = useMemo(() => (engine ? engine.budgetQuery(q) : null), [q, engine]);
   const mileage = useMemo(() => !!engine?.mileageQuery(q), [q, engine]);
@@ -114,7 +116,7 @@ export function SearchBox({ compact = false, autoFocus = false, large = false }:
         <div
           id={listId}
           role="listbox"
-          className="absolute left-0 right-0 top-[calc(100%+8px)] z-50 overflow-hidden rounded-2xl border border-line bg-surface shadow-lg animate-fade"
+          className="absolute left-0 right-0 top-[calc(100%+8px)] z-50 overflow-hidden rounded-2xl border border-line bg-surface shadow-lg animate-pop"
         >
           {intent ? (
             <button
@@ -156,7 +158,7 @@ export function SearchBox({ compact = false, autoFocus = false, large = false }:
                     {ccLabel(b)} · {lang === "bn" ? CATEGORIES[b.category].bn : CATEGORIES[b.category].en}
                   </span>
                 </span>
-                <span className="text-[13.5px] font-semibold text-ink-2 tnum">{formatLakh(b.priceBDT, lang)}</span>
+                <span className="text-[13.5px] font-semibold text-ink-2 tnum">{formatLakh(engine.onRoadPrice(b), lang)}</span>
               </button>
             ))
           )}

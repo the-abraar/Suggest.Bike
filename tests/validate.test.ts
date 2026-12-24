@@ -5,9 +5,10 @@ import { spawnSync } from "node:child_process";
 import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import type { Bike, EngineOil } from "../src/lib/types";
-import { engineOilText } from "../src/lib/bike-utils";
+import type { Bike, EngineOil, MaintenanceSchedule } from "../src/lib/types";
+import { engineOilText, maintenanceIntervalText, periodicServiceIntervalKm } from "../src/lib/bike-utils";
 import offersFixture from "./fixtures/offers.json";
+import bikes from "../src/data/bikes.json";
 
 const real = (): Bike[] => JSON.parse(readFileSync(new URL("../src/data/bikes.json", import.meta.url), "utf8"));
 const validate = (bikes: Bike[], env: Record<string, string> = {}, offers?: unknown) => {
@@ -114,4 +115,41 @@ test("engineOilText: grade, spec and litres; Bangla digits for litres only", () 
   assert.equal(engineOilText(o), "10W-30, API SL, JASO MA2, 1.0 L (1.1 L with filter)");
   assert.equal(engineOilText(o, "bn"), "10W-30, API SL, JASO MA2, ১.০ লিটার (ফিল্টারসহ ১.১ লিটার)");
   assert.equal(engineOilText({ grade: "20W-50", litres: 0.75, litresWithFilter: 0.75 }), "20W-50, 0.75 L");
+});
+
+test("validate: maintenance schedule checks source, kind, freeServices and ServiceType item keys", () => {
+  const validSchedule = (url: string): MaintenanceSchedule => ({
+    source: { title: "Owner's Manual", url, region: "IN", kind: "manual", checkedAt: "2026-12-19" },
+    freeServices: [{ minKm: 500, maxKm: 750, maxDays: 45 }],
+    items: { oilChange: { km: 5000, days: 120 }, airFilter: { km: 10000 } },
+  });
+  const withMaint = (edit: (m: MaintenanceSchedule, b: Bike) => void) => {
+    const bikes = real();
+    const b = bikes[0];
+    b.maintenance = validSchedule(b.sources[0]);
+    edit(b.maintenance, b);
+    return { id: b.id, ...validate(bikes) };
+  };
+  assert.equal(withMaint(() => {}).code, 0);
+  const badKey = withMaint((m) => { (m.items as Record<string, unknown>).oilFilterMagic = { km: 3000 }; });
+  assert.equal(badKey.code, 1);
+  assert.match(badKey.out, /unknown item key oilFilterMagic/);
+  const badKind = withMaint((m) => { (m.source as unknown as Record<string, string>).kind = "blog"; });
+  assert.equal(badKind.code, 1);
+  assert.match(badKind.out, /bad source\.kind blog/);
+  const uncitedUrl = withMaint((m) => { m.source.url = "https://example.com/other.pdf"; });
+  assert.equal(uncitedUrl.code, 1);
+  assert.match(uncitedUrl.out, /also be listed in sources/);
+  assert.equal(periodicServiceIntervalKm({ serviceIntervalKm: 2500 }), 2500);
+  const manual = validSchedule("https://example.com/m.pdf"); // India manual: does not replace the BD interval
+  assert.equal(periodicServiceIntervalKm({ serviceIntervalKm: 2500, maintenance: manual }), 2500);
+  assert.equal(periodicServiceIntervalKm({ serviceIntervalKm: 2500, maintenance: { ...manual, source: { ...manual.source, region: "BD" } } }), 5000);
+  assert.equal(maintenanceIntervalText({ km: 5000, days: 120 }, "bn"), "৫,০০০ km বা ১২০ দিন");
+});
+
+test("no on-sale bike has a used asking price at or above its new price", () => {
+  for (const b of bikes as { id: string; status: string; priceBDT: number; usedPrice?: { y1: number | null; y3: number | null } }[]) {
+    if (b.status !== "on-sale") continue;
+    for (const ask of [b.usedPrice?.y1, b.usedPrice?.y3]) if (ask) assert.ok(ask < b.priceBDT, `${b.id}: used ${ask} >= new ${b.priceBDT}`);
+  }
 });

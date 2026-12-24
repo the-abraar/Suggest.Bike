@@ -1,7 +1,7 @@
 // Bike helpers that need no catalogue: formatting, labels, scores, JSON-LD. The layout, header search and the guide,
 // legal, about and method pages import this module, not ./bikes, so they do not ship the bike index (critique section 2).
 import networks from "@/data/networks.json";
-import type { Bike, BikeLite, BrandNetwork, Category, Collection, EngineOil, ScoreKey } from "./types";
+import type { Bike, BikeLite, BrandNetwork, Category, Collection, EngineOil, MaintenanceInterval, MaintenanceItemKey, ScoreKey } from "./types";
 import { SITE } from "./site";
 
 export const fullName = (b: Pick<BikeLite, "brand" | "model">) => `${b.brand} ${b.model}`;
@@ -204,5 +204,68 @@ const BRAND_COLORS: Record<string, string> = {
   Benelli: "#166534",
   Walton: "#0369a1",
 };
+
+/** Engine-oil service interval in km: a Bangladesh manual's figure when we have one, else the record's BD interval (India/PH manuals run 2-4x longer). */
+export const periodicServiceIntervalKm = (b: Pick<BikeLite, "serviceIntervalKm" | "maintenance">) =>
+  (b.maintenance?.source.region === "BD" ? b.maintenance.items.oilChange?.km : undefined) ?? b.serviceIntervalKm;
+
+export const MAINTENANCE_ITEM_ORDER: MaintenanceItemKey[] = [
+  "oilChange",
+  "oilFilter",
+  "airFilter",
+  "sparkPlug",
+  "chain",
+  "chainTension",
+  "driveBelt",
+  "valveClearance",
+  "frontDiscPads",
+  "rearDrumPads",
+  "brakeFluid",
+  "radiatorCoolant",
+  "clutchCable",
+  "throttleCables",
+  "forkSeals",
+  "wheelBearings",
+  "brakeRotors",
+  "suspension",
+  "tire",
+  "battery",
+];
+
+export const MAINTENANCE_ITEM_LABELS: Record<MaintenanceItemKey, { en: string; bn: string }> = {
+  oilChange: { en: "Engine oil", bn: "ইঞ্জিন অয়েল" },
+  oilFilter: { en: "Oil filter", bn: "অয়েল ফিল্টার" },
+  airFilter: { en: "Air filter", bn: "এয়ার ফিল্টার" },
+  sparkPlug: { en: "Spark plug", bn: "স্পার্ক প্লাগ" },
+  chain: { en: "Drive chain lube & clean", bn: "চেইন পরিষ্কার ও লুব" },
+  chainTension: { en: "Chain slack & tension", bn: "চেইন টেনশন" },
+  driveBelt: { en: "Drive belt", bn: "ড্রাইভ বেল্ট" },
+  valveClearance: { en: "Valve clearance", bn: "ভাল্ভ ক্লিয়ারেন্স" },
+  frontDiscPads: { en: "Front brake pads/shoes", bn: "সামনের ব্রেক প্যাড/শু" },
+  rearDrumPads: { en: "Rear brake pads/shoes", bn: "পেছনের ব্রেক প্যাড/শু" },
+  brakeFluid: { en: "Brake fluid", bn: "ব্রেক ফ্লুইড" },
+  radiatorCoolant: { en: "Radiator coolant", bn: "রেডিয়েটর কুল্যান্ট" },
+  clutchCable: { en: "Clutch cable", bn: "ক্লাচ কেবল" },
+  throttleCables: { en: "Throttle cables", bn: "থ্রটল কেবল" },
+  forkSeals: { en: "Fork oil & seals", bn: "ফর্ক অয়েল ও সিল" },
+  wheelBearings: { en: "Wheel bearings", bn: "হুইল বিয়ারিং" },
+  brakeRotors: { en: "Brake discs/rotors", bn: "ব্রেক ডিস্ক" },
+  suspension: { en: "Rear suspension", bn: "পেছনের সাসপেনশন" },
+  tire: { en: "Tyres", bn: "টায়ার" },
+  battery: { en: "Battery", bn: "ব্যাটারি" },
+};
+
+export function maintenanceIntervalText(item: MaintenanceInterval, lang: "en" | "bn" = "en"): string {
+  const parts: string[] = [];
+  if (item.km !== undefined) {
+    const km = item.km.toLocaleString("en-IN");
+    parts.push(lang === "bn" ? `${bnDigits(km)} km` : `${km} km`);
+  }
+  if (item.days !== undefined) {
+    const days = String(item.days);
+    parts.push(lang === "bn" ? `${bnDigits(days)} দিন` : `${days} days`);
+  }
+  return parts.join(lang === "bn" ? " বা " : " or ");
+}
 
 export const brandColor = (brand: string) => BRAND_COLORS[brand] ?? "#475569";

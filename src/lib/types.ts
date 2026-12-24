@@ -25,6 +25,7 @@ export interface Bike {
   availability?: "unconfirmed"; // on sale per the data, but missing from the distributor's BD list or with unproven stock; pages say so
   priceBDT: number;         // current official ex-showroom price in BD (Taka). For used-only: typical used market price for decent condition.
   priceNote?: string;       // e.g. "Single-channel ABS variant ৳2,99,000"
+  priceRange?: [number, number]; // derived by build-data (never in bikes.json): min and max of priceBDT and variants, only when they differ
   outlierNote?: string;     // why the price is >40% from its category median (checked against a second source); validate gate
   priceAsOf: string;       // "2026-09" — month of the source you found
   priceSource: string;      // URL where you saw the price (official site, bikebd.com, bikevaly.com etc.). Never invent.
@@ -65,6 +66,7 @@ export interface Bike {
   serviceIntervalKm: number;    // typical
   avgServiceCostBDT: number;    // typical periodic service at dealer: engine oil, oil filter, labour
   engineOil?: EngineOil;        // from the owner's manual only; absent when no official source states it
+  maintenance?: MaintenanceSchedule; // owner's manual (or labelled coupon/owner-reports) schedule for bike page & cost engine
   tyrePairBDT?: number;         // front + rear tyre price when the category default is wrong (odd sizes, e.g. a 19-inch front)
   parts: Part[];            // EXACTLY these 5 names, approx BD market price: "Brake pads/shoes (front)", "Chain & sprocket set", "Air filter", "Engine oil change", "Clutch plate set"
   sources: string[];        // URLs you actually consulted for this bike (2-5)
@@ -73,6 +75,54 @@ export interface Bike {
   aliases?: string[];       // extra search terms: Bangla spellings, common misspellings ("পালসার", "apachi")
   usedPrice?: UsedPrice;    // used-market asking prices for on-sale models
   image?: BikeImage;        // freely licensed photo (Wikimedia Commons), shown with credit
+}
+
+export type MaintenanceSourceKind = "manual" | "coupon" | "owner-reports";
+
+/** Keys match ThrottleIQ's ServiceType enum names. */
+export type MaintenanceItemKey =
+  | "oilChange"
+  | "oilFilter"
+  | "airFilter"
+  | "sparkPlug"
+  | "chain"
+  | "chainTension"
+  | "valveClearance"
+  | "brakeFluid"
+  | "radiatorCoolant"
+  | "frontDiscPads"
+  | "rearDrumPads"
+  | "brakeRotors"
+  | "clutchCable"
+  | "throttleCables"
+  | "forkSeals"
+  | "wheelBearings"
+  | "suspension"
+  | "tire"
+  | "battery"
+  | "driveBelt";
+
+export interface MaintenanceInterval {
+  km?: number;
+  days?: number;
+}
+
+export interface MaintenanceFreeService {
+  minKm: number;
+  maxKm: number;
+  maxDays?: number;
+}
+
+export interface MaintenanceSchedule {
+  source: {
+    title: string;
+    url: string;
+    region: string;           // "BD" | "IN" | "ID" | "TH" | "JP" | "Global" | ...
+    kind: MaintenanceSourceKind;
+    checkedAt: string;        // "YYYY-MM" or "YYYY-MM-DD"
+  };
+  freeServices?: MaintenanceFreeService[];
+  items: Partial<Record<MaintenanceItemKey, MaintenanceInterval>>;
 }
 
 /** Electric two-wheelers. Claimed figures come from the cited source; realRangeKm is an editorial estimate. */

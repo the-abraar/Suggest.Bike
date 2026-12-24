@@ -64,12 +64,12 @@ export function GuideView() {
           <Section id="registration" icon={<FileText size={20} />} title={tx("What registration really costs", "রেজিস্ট্রেশনে আসলে কত লাগে")} kicker={`${tx("As of", "তারিখ")} ${reg.asOf}`}>
             <p>{reg.summary}</p>
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
-              <Big k={tx("Above 100cc · 10-year tax token", "১০০cc-এর বেশি · ১০ বছরের ট্যাক্স টোকেন")} v={formatBDT(above100.totalBDT10yr, lang)} sub={tx("Pay once, no renewals for a decade", "একবার দিন, দশ বছর নবায়ন নেই")} highlight />
-              <Big k={tx("Above 100cc · 2-year tax token", "১০০cc-এর বেশি · ২ বছরের ট্যাক্স টোকেন")} v={formatBDT(above100.totalBDT, lang)} sub={tx("Then ~৳2,300 every two years", "তারপর প্রতি দুই বছরে ~৳২,৩০০")} />
-              <Big k={tx("Up to 100cc · 10-year", "১০০cc পর্যন্ত · ১০ বছর")} v={formatBDT(reg.bands[0].totalBDT10yr, lang)} sub={tx("Platina, Splendor+, Shine 100 class", "প্লাটিনা, স্প্লেন্ডার+, শাইন ১০০ শ্রেণি")} />
-              <Big k={tx("Up to 100cc · 2-year", "১০০cc পর্যন্ত · ২ বছর")} v={formatBDT(reg.bands[0].totalBDT, lang)} sub={tx("Lowest upfront", "শুরুতে সবচেয়ে কম")} />
+              <Big k={tx("Above 100cc, over 90 kg · 10-year", "১০০cc-এর বেশি, ৯০ কেজির বেশি · ১০ বছর")} v={formatBDT(above100.totalBDT10yr, lang)} sub={tx("Pay once, no renewals for a decade", "একবার দিন, দশ বছর নবায়ন নেই")} highlight />
+              <Big k={tx("Above 100cc, over 90 kg · 2-year", "১০০cc-এর বেশি, ৯০ কেজির বেশি · ২ বছর")} v={formatBDT(above100.totalBDT, lang)} sub={tx("Then ~৳2,300 every two years", "তারপর প্রতি দুই বছরে ~৳২,৩০০")} />
+              <Big k={tx("Up to 100cc, over 90 kg · 10-year", "১০০cc পর্যন্ত, ৯০ কেজির বেশি · ১০ বছর")} v={formatBDT(reg.bands[0].totalBDT10yr, lang)} sub={tx("Splendor+, Shine 100 class", "স্প্লেন্ডার+, শাইন ১০০ শ্রেণি")} />
+              <Big k={tx("Up to 100cc, over 90 kg · 2-year", "১০০cc পর্যন্ত, ৯০ কেজির বেশি · ২ বছর")} v={formatBDT(reg.bands[0].totalBDT, lang)} sub={tx("Lowest upfront", "শুরুতে সবচেয়ে কম")} />
             </div>
-            <h3 className="mt-10 text-[17px] font-semibold text-ink">{tx("Line by line (above 100cc)", "খাত অনুযায়ী (১০০cc-এর বেশি)")}</h3>
+            <h3 className="mt-10 text-[17px] font-semibold text-ink">{tx("Line by line (above 100cc, over 90 kg)", "খাত অনুযায়ী (১০০cc-এর বেশি, ৯০ কেজির বেশি)")}</h3>
             <div className="mt-4 overflow-hidden rounded-2xl border border-line bg-surface">
               {reg.breakdowns.above100cc.map((r, i) => (
                 <div key={i} className={`flex items-start justify-between gap-6 px-4 py-3 text-[14.5px] ${i % 2 ? "bg-surface-2/40" : ""}`}>
@@ -80,8 +80,8 @@ export function GuideView() {
             </div>
             <Note>
               {tx(
-                "Market quotes run ~৳800 above the sum of official components; dealers often add a service charge. Ask for an itemised receipt.",
-                "বাজারে যে প্যাকেজ বলা হয় তা সরকারি খাতগুলোর যোগফলের চেয়ে ~৳৮০০ বেশি; ডিলাররা প্রায়ই সার্ভিস চার্জ যোগ করে। খাতওয়ারি রসিদ চেয়ে নিন।",
+                "BRTA's published package total is higher than these items add up to, and BRTA does not itemise the difference. Dealers often add a service charge: ask for an itemised receipt.",
+                "বিআরটিএ-র প্রকাশিত প্যাকেজের মোট অঙ্ক এই খাতগুলোর যোগফলের চেয়ে বেশি, আর বাকিটার খাতওয়ারি হিসাব বিআরটিএ দেয়নি। ডিলাররা প্রায়ই সার্ভিস চার্জ যোগ করে: খাতওয়ারি রসিদ চেয়ে নিন।",
               )}
             </Note>
             <h3 className="mt-10 text-[17px] font-semibold text-ink">{tx("The process", "প্রক্রিয়া")}</h3>
@@ -89,7 +89,7 @@ export function GuideView() {
           </Section>
 
           {/* Licence */}
-          <Section id="licence" icon={<Scale size={20} />} title={tx("Getting your driving licence", "ড্রাইভিং লাইসেন্স পাওয়া")} kicker={`${tx("BRTA page updated", "BRTA পাতা আপডেট")} ${lic.sources[0].date}`}>
+          <Section id="licence" icon={<Scale size={20} />} title={tx("Getting your driving licence", "ড্রাইভিং লাইসেন্স পাওয়া")} kicker={`${tx("Checked", "যাচাই")} ${lic.asOf}`}>
             <p>
               {tx(
                 `You need to be ${lic.eligibility.minAgeNonProfessional}+ for a non-professional licence (${lic.eligibility.minAgeProfessional}+ for professional, which Pathao/Uber riders need), with at least a ${lic.eligibility.minEducation.toLowerCase()} and an NID.`,
