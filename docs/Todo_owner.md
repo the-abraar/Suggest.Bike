@@ -6,7 +6,8 @@ Things only you can do: decisions, accounts, money, relationships and work out i
 
 The agent is waiting on these. Send the value (or the answer) and it wires it in.
 
-- [ ] **Formspree URL** for `FORM_ENDPOINT` in `src/lib/site.ts` (steps below). Until then the feedback and "I own this" forms open an email app, which fails on phones without one.
+- [x] *(done: endpoint set 2026-12-25)* **Formspree URL** for `FORM_ENDPOINT` in `src/lib/site.ts`. The feedback, "I own this" and comment forms now post to it.
+- [ ] **Test the form once:** send one message from `/feedback/` on the live site and check that it reaches your inbox (agents never submit the real form).
 - [x] *(done: `suggestbike` in `site.ts`, set 2026-12-24)* **GoatCounter code** for `GOATCOUNTER_CODE`.
 - [x] *(done: `8801327045005` in `site.ts`, checked 2026-10-22)* **WhatsApp number** for `WHATSAPP`, or say "skip".
 - [ ] **Data answers:** open `docs/data-needed.html` in a browser, fill each row (value, unsure, or both options; what to ask each distributor is in `docs/distributor-calls.md`), press "Download answers" and give the agent the JSON file.
@@ -33,7 +34,7 @@ The agent is waiting on these. Send the value (or the answer) and it wires it in
 - [ ] **Legal footer.** Add a short disclaimer, a privacy note (we only use the browser's own storage, no tracking yet) and a contact email. A trademark note too: brand names are used for identification only.
 - [ ] **Create the `hello@suggest.bike` mailbox.** Every "Report wrong price" link on the site sends mail there (change it in `src/lib/site.ts`). Also consider a Facebook page. That feedback loop is the moat.
 
-- [ ] **Create a Formspree form** (free tier, formspree.io) sending to `hello@suggest.bike`, then paste its URL (`https://formspree.io/f/xxxx`) into `FORM_ENDPOINT` in `src/lib/site.ts`. Until then the feedback and "I own this" forms open a prefilled email, which fails on phones without a mail app.
+- [x] *(done: endpoint set 2026-12-25)* **Create a Formspree form** (free tier, formspree.io) sending to `hello@suggest.bike`, then paste its URL (`https://formspree.io/f/xxxx`) into `FORM_ENDPOINT` in `src/lib/site.ts`. With no URL there, the feedback and "I own this" forms open a prefilled email, which fails on phones without a mail app.
 - [x] *(done: code set 2026-12-24)* **Create a GoatCounter account** (goatcounter.com, free for non-commercial use, no cookies) with the code `suggestbike`, then set `GOATCOUNTER_CODE` in `src/lib/site.ts`. The privacy page says so and lists the counted actions. Form submits are counted as `form-feedback` / `form-owner` events. The script tag already loads the versioned `count.v5.js` pinned with SRI, and the build's CSP allows only that URL and `https://<code>.goatcounter.com`. Once it is live, check `grep -c 'integrity="sha384-' out/index.html` (at least 1) and, in a private window, look for a 200 from `<code>.goatcounter.com/count`.
 - [x] *(done, checked 2026-10-22)* **Set the WhatsApp number**: put your number, international digits only (e.g. `8801XXXXXXXXX`, no `+` or spaces), into `WHATSAPP` in `src/lib/site.ts`. Until then no WhatsApp link shows; once set, the feedback page, both forms and the footer get a `wa.me` link with a prefilled message. Use a number you are happy to have public.
 - [ ] **Confirm the distributor hotlines** in `src/data/dealers.json` by calling each one once, and ask Runner whether it distributes Vespa and Aprilia (not confirmed on an official page). Update `checked`.
@@ -64,7 +65,7 @@ Then run `npm run validate`: it fails on unknown bike ids, bad dates, `endsOn` b
 
 ## How to approve a comment
 
-Comments on `/spotlight/` posts open only once `FORM_ENDPOINT` (in `src/lib/site.ts`) is a Formspree form; until then each post says "Comments are not open yet". They arrive in the Formspree inbox with the subject "Comment: <post title>". Each has the post slug, a name, an email and the text. Nothing appears on the site until you add it.
+Comments on `/spotlight/` posts are open since 2026-12-25, when `FORM_ENDPOINT` (in `src/lib/site.ts`) was set to a Formspree form; if it is emptied, each post says "Comments are not open yet". They arrive in the Formspree inbox with the subject "Comment: <post title>". Each has the post slug, a name, an email and the text. Nothing appears on the site until you add it.
 
 1. Read it. Skip spam, insults, phone numbers, and anything that names or accuses a private person or a specific showroom without proof.
 2. Open `src/data/comments.json` and add one entry per approved comment:

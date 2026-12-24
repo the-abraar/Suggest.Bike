@@ -104,7 +104,7 @@ Fix blockers 1 to 4 below, hide the finder, and the site can soft-launch in abou
 
 ## Major gaps
 
-1. **No analytics, so success cannot be measured.** *Status 2026-10-19: still open. `GOATCOUNTER_CODE` is empty (`src/lib/site.ts:28`).*
+1. **No analytics, so success cannot be measured.** *Status 2026-12-25: fixed. `GOATCOUNTER_CODE` is set (`src/lib/site.ts`).*
    - Evidence: nothing in `src/` (grep for `analytics`, `plausible` or `gtag` finds nothing); the owner todo is unchecked.
    - Fix: add Cloudflare Web Analytics or Plausible (one script tag in `layout.tsx`). Track these events: quiz completed, compare pair, cost-calculator use, "report wrong price" click, share. Mention it in `/privacy`.
 2. **Bangla is invisible to Google.** *Status 2026-10-19: fixed. `/bn/` routes with hreflang and a server-rendered `lang="bn"` since Update 10. The evidence below is out of date.*
@@ -119,7 +119,7 @@ Fix blockers 1 to 4 below, hide the finder, and the site can soft-launch in abou
 5. **Product JSON-LD misrepresents the site as a seller.** *Status 2026-10-19: fixed in Update 5 (`Offer` removed, `url` and `image` added).*
    - Evidence: `bikes/[id]/page.tsx:33` emits an `Offer` with `InStock` and no seller, URL or image. Google may flag it as invalid merchant-listing markup.
    - Fix: drop `offers`, or use `AggregateOffer` with `offerCount` and no availability. Add `image` (the photo or OG URL).
-6. **Feedback works only through `mailto:`.** *Status 2026-10-19: partly fixed. `/feedback/` and WhatsApp exist, but `FORM_ENDPOINT` is empty (`src/lib/site.ts:19`), so Send still opens an email app.*
+6. **Feedback works only through `mailto:`.** *Status 2026-12-25: fixed. `/feedback/` and WhatsApp exist, and `FORM_ENDPOINT` is a Formspree form (`src/lib/site.ts`), so Send posts to it. Delivery to the inbox is not checked yet.*
    - Evidence: the feedback links in `BikeDetail.tsx:60`, `Footer.tsx:49` and the listing-check scam report are all `mailto:`. On many Android phones in BD there is no mail client, so the tap does nothing. MX records exist (Namecheap eforward), but the `hello@` forward is unverified.
    - Fix: confirm the `hello@` forward. Add a small form posting to the same Worker (`POST /feedback`, stored in KV) or to a Google Form, plus a Facebook page or Messenger link. Review it weekly.
 7. **No tests on the decision engines, and CI doesn't gate.** *Status 2026-10-19: fixed. `tests/` covers the engines, and `deploy.yml` runs validate, tsc, tests and build before it deploys.*
@@ -150,7 +150,7 @@ Fix blockers 1 to 4 below, hide the finder, and the site can soft-launch in abou
 2. **Days 1–3:** pull or hide `/labs/finder/` (sitemap and nav). Hide the network box and the "Where" weighting until `networks.json` is filled. Mark KTM 125s and the other uncertain bikes correctly. *Status 2026-10-19: done (finder hidden; `networks.json` filled for 9 brands in Update 11).*
 3. **Days 2–4:** add the `/privacy`, `/terms` and `/disclaimer` pages (EN and BN) and link them everywhere. Fix the Product JSON-LD. *Status 2026-10-19: done, except the lawyer review.*
 4. **Days 2–7:** fix the data. Resolve the P0 shaky-spec list. Re-source prices to distributors. Call showrooms for the top 10 bikes. Add the staleness gate to `validate-data.mjs` and run validate and typecheck in `deploy.yml`. *Status 2026-10-19: mostly done (age and outlier gates, deploy gates, spec fixes). Still open: showroom calls, 2 `TODO(owner)` spec notes in `bikes.json`, and bikebd.com is still 54 of 107 price sources.*
-5. **Days 4–7:** add analytics, the feedback form and server metadata or canonicals for client pages. Verify OG previews in the Facebook debugger, and switch to `.png` files if needed. *Status 2026-10-19: canonicals and PNG share cards done. Analytics and the form endpoint are still empty; the Facebook debugger has not been run.*
+5. **Days 4–7:** add analytics, the feedback form and server metadata or canonicals for client pages. Verify OG previews in the Facebook debugger, and switch to `.png` files if needed. *Status 2026-10-19: canonicals and PNG share cards done. The Facebook debugger has not been run.* *Status 2026-12-25: analytics and the form endpoint are set.*
 6. **Day 7:** run the engine self-test and the route smoke test. **Soft launch:** a Facebook page plus 2–3 group posts. Watch analytics and corrections for 2 weeks. *Status 2026-10-19: self-test and route checks done. Soft launch not started.*
 7. **Weeks 2–4:** a monthly price-refresh Action that opens PRs; the owner mileage survey and mechanic interviews; per-field `confidence`; `/bn/` routes with hreflang. *Status 2026-10-19: the price-refresh Action and `/bn/` routes exist, but the Action cannot open its PR yet (see the 2026-10-19 update). The mileage survey and mechanic interviews have not started.*
 8. **Month 2:** decide and publish the business model; start sponsorship or referral talks. Finder v2 only with a legal listing supply (partner feed, paste-link or seller posts), the deployed Worker with Turnstile and deletion, and an approved WhatsApp template. *Status 2026-10-19: not started.*
@@ -485,3 +485,8 @@ Branch `agent/sb-truth` (PR #33). `scripts/check.sh` exit 0.
 - **Expired offer deleted.** The V-Strom SX 250 offer ended 2026-10-31; `offers.json` is now empty and `npm run validate` warns only about the two owner-only site settings. `validate-data.mjs` takes an optional offers file (`node scripts/validate-data.mjs <bikes.json> <offers.json>`), so the "struck-through price must be the headline price" test now runs on the fixture instead of skipping when `offers.json` has no priced offer.
 - **`/experimental/` removed.** The simulated shop (Update 20) carried invented copy (sample prices, "official importer", returns, ETAs) on the live domain. Its pages, `src/lib/experimental/`, `tests/marketplace.test.ts` and the robots.txt `Disallow` are gone from `main`; the code is kept on the local branch `archive/experimental-marketplace` (and in git history before this update). The sell-or-not decision (Update 19, Next 1) is still open; if the answer is "sell", restore from that branch.
 - **Not checked:** real-browser look of the filter chips and badge at 375 px and in dark mode (tools/qa not run); a native reader of the new Bangla line.
+
+### Update (2026-12-25): GoatCounter and the forms are on
+
+- `GOATCOUNTER_CODE` (2026-12-24) and `FORM_ENDPOINT` (2026-12-25) are set in `src/lib/site.ts`. Earlier updates in this file that call them empty or blocked on the owner describe the site as it was on their dates.
+- **Not checked:** that a real submission reaches the owner's inbox (`docs/Todo_owner.md`).

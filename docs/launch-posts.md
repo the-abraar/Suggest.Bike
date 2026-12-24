@@ -24,8 +24,8 @@ Written 2026-10-14 from the live site (suggest.bike); **numbers refreshed 2026-1
 **Link tags (added 2026-11-01):** every 🔗 link carries `src=fb-GROUP`. Before pasting, replace `GROUP` with that group's `src_tag` from `docs/gtm/groups.csv` minus the `fb-` (e.g. `src=fb-bikebd-official`), so GoatCounter's path view shows which group sent each visit.
 
 **Measuring:**
-- GoatCounter is wired into the code but **not enabled yet**: `GOATCOUNTER_CODE` in `src/lib/site.ts` is empty. Create the account and set the code (`docs/Todo_owner.md`, first section) **before** the first post, or the first week's traffic is lost.
-- Once it is on, add `?utm_source=fb&utm_campaign=<post number>` to links only if GoatCounter shows the query in its referrer view. Otherwise compare GoatCounter's "Referrers" (facebook.com / m.facebook.com / l.facebook.com) by day against the posting log.
+- GoatCounter is **on** since 2026-12-24 (`GOATCOUNTER_CODE = "suggestbike"` in `src/lib/site.ts`). Before the first post, open the dashboard and check that visits are arriving.
+- Add `?utm_source=fb&utm_campaign=<post number>` to links only if GoatCounter shows the query in its referrer view. Otherwise compare GoatCounter's "Referrers" (facebook.com / m.facebook.com / l.facebook.com) by day against the posting log.
 - Keep a posting log in a spreadsheet: date, group, post number, reactions, comments, shares after 24 h and 72 h, and GoatCounter visits that day. After 2 weeks, keep the topics that drove visits and drop the rest (`docs/new_judge.md` section 7, step 5: change nothing else until there are numbers).
 - Also count replies that say "this number is wrong". Those are the most useful result. Fix the data and thank the person in the thread.
 
