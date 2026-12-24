@@ -49,11 +49,13 @@ function Cost({ params }: { params: URLSearchParams }) {
   const c = useMemo(() => ownershipCost(bike, { ...inp, usedPrice: paid ?? undefined }), [bike, inp, paid]);
   const usedOnly = bike.status === "used-only";
   const touched = useRef(false);
+  const countUse = () => {
+    if (touched.current) return;
+    touched.current = true;
+    track("cost-calc");
+  };
   const set = <K extends keyof CostInput>(k: K, v: CostInput[K]) => {
-    if (!touched.current) {
-      touched.current = true;
-      track("cost-calc");
-    }
+    countUse();
     setInp((x) => ({ ...x, [k]: v }));
   };
   const months = inp.years * 12;
@@ -74,6 +76,7 @@ function Cost({ params }: { params: URLSearchParams }) {
 
   const syncUrl = (b: BikeLite, used: boolean) => window.history.replaceState(null, "", `?bike=${b.id}${used ? "&used=1" : ""}`);
   const pick = (b: BikeLite) => {
+    countUse();
     setBike(b);
     setPaid(null);
     syncUrl(b, inp.used);
@@ -125,7 +128,10 @@ function Cost({ params }: { params: URLSearchParams }) {
                 className="input h-11 tnum"
                 value={paid ?? defaultUsedPrice(bike)}
                 aria-label={tx("Used bike price in taka", "পুরনো বাইকের দাম (টাকা)")}
-                onChange={(e) => setPaid(e.target.value === "" ? 0 : Math.max(0, Number(e.target.value)))}
+                onChange={(e) => {
+                  countUse();
+                  setPaid(e.target.value === "" ? 0 : Math.max(0, Number(e.target.value)));
+                }}
               />
               <p className="mt-1 text-[12px] text-faint">
                 {paid === null
