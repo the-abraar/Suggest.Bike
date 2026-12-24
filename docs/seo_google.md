@@ -103,6 +103,15 @@ Don't request every bike page: the sitemap covers them. Requesting the same URL 
 2. Choose **Import from Google Search Console**, allow access, and select `suggest.bike`.
 3. Bing copies the verification and the sitemap. No DNS change is needed.
 
+## 6b. IndexNow (automatic)
+
+IndexNow tells Bing, Yandex, Naver, Seznam and other engines which pages changed. Google does not use it. There is no account to make.
+
+- `deploy.yml` compares the live sitemap with the new one and, after publishing, sends only the URLs that were added, re-dated or removed. If the ping fails, the deploy still counts.
+- The key is `KEY` in `scripts/indexnow.ts`, published as `https://suggest.bike/<key>.txt`. It is public on purpose. To change it, change both.
+- **Check it after the first deploy:** open the key file in a browser, then open the run on GitHub (Actions → deploy → `indexnow` job). `HTTP 200` or `202` is good (202: the key is still being checked). `403` means the key file was not found, and that run's URLs are not sent again. The job is skipped when no URL changed.
+- In Bing Webmaster Tools, the **IndexNow** page lists the URLs it received.
+
 ## 7. What to expect in the first weeks
 
 - **Days 1-3:** the Performance report is empty. Data starts 2-3 days after verification.
@@ -164,6 +173,7 @@ The SEO agent then improves titles and descriptions for pages with many impressi
 - [ ] Sitemap submitted, status Success
 - [ ] Indexing requested for the 10 key pages (over 1-2 days)
 - [ ] Bing imported from Search Console
+- [ ] IndexNow: key file opens, and the `indexnow` job shows HTTP 200 or 202
 - [ ] Email alerts on
 - [ ] Calendar reminder: monthly export to `docs/seo-log.md`
 
