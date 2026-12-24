@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { bnNumerals, formatBDT } from "@/lib/bike-utils";
+import { breadcrumbJsonLd, bnNumerals, formatBDT } from "@/lib/bike-utils";
+import { JsonLd } from "@/components/JsonLd";
 import { langHref } from "@/lib/site";
 
 type Lang = "en" | "bn";
@@ -86,6 +87,7 @@ export function FinesView({ lang }: { lang: Lang }) {
         </Link>{" "}
         / {tx("Fines", "জরিমানা")}
       </nav>
+      <JsonLd data={breadcrumbJsonLd(lang, [[tx("Buyer's guide", "ক্রেতা গাইড"), "/guide/"], [tx("Fines", "জরিমানা"), "/guide/motorcycle-fines/"]])} />
       <h1 className="mt-2 text-[30px] font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-[40px]">
         {tx("Motorcycle fines and penalties in Bangladesh", "মোটরসাইকেলের জরিমানা ও শাস্তি: বাংলাদেশের আইন")}
       </h1>

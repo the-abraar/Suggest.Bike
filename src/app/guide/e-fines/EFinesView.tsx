@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { langHref } from "@/lib/site";
-import { bnNumerals } from "@/lib/bike-utils";
+import { breadcrumbJsonLd, bnNumerals } from "@/lib/bike-utils";
+import { JsonLd } from "@/components/JsonLd";
 
 type Lang = "en" | "bn";
 type Bi = { en: string; bn: string };
@@ -42,6 +43,7 @@ export function EFinesView({ lang }: { lang: Lang }) {
         </Link>{" "}
         / {tx("E-fines", "ই-জরিমানা")}
       </nav>
+      <JsonLd data={breadcrumbJsonLd(lang, [[tx("Buyer's guide", "ক্রেতা গাইড"), "/guide/"], [tx("E-fines", "ই-জরিমানা"), "/guide/e-fines/"]])} />
       <h1 className="mt-2 text-[30px] font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-[40px]">
         {tx("Camera e-fines in Dhaka, and how to spot a fake fine SMS", "ঢাকায় ক্যামেরায় ই-জরিমানা, আর ভুয়া জরিমানার এসএমএস চেনার উপায়")}
       </h1>

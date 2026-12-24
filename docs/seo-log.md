@@ -72,3 +72,14 @@ Run log for the SEO agent (`.claude/agents/seo.md`). Newest run at the bottom. O
 1. Share images for `/guide/motorcycle-fines/`, `/guide/speed-limits/`, `/guide/driving-licence/`, `/guide/e-fines/`, and popular pair pages (Bangla share cards via `scripts/bn-og.mts`).
 2. Re-read the 2022 Road Transport Rules (Schedule 1 fees, Schedule 4 points at zero) and add to the licence and fines pages.
 3. In about 2 weeks, check Search Console coverage (indexed pages and submitted sitemap status) and impressions for first queries.
+
+## 2026-12-24: technical audit
+
+**Changed**
+- Bike pages with no list price (used-only or unconfirmed) no longer emit `Product` JSON-LD: with no offers, review or rating, Google rejects it. Bangla bike pages now give their own `/bn/` URL and share image in it (`src/lib/bike-utils.ts`).
+- `BreadcrumbList` on bike pages and the four guide pages, matching the visible breadcrumb (`src/components/JsonLd.tsx`); `WebSite` (site name) on the home page.
+- Footer links to `/about/` (it had one inbound link).
+
+**Checked**
+- Built `out/`: sitemap URLs have unique titles and descriptions, self-canonicals, reciprocal hreflang, one h1, right `lang`; no broken internal links; no near-duplicate bike, maintenance, spotlight or compare pages.
+- Not checked: Rich Results Test (needs the deployed pages), Core Web Vitals, real-browser QA.

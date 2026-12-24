@@ -2,7 +2,7 @@
 // legal, about and method pages import this module, not ./bikes, so they do not ship the bike index (critique section 2).
 import networks from "@/data/networks.json";
 import type { Bike, BikeLite, BrandNetwork, Category, Collection, EngineOil, MaintenanceInterval, MaintenanceItemKey, ScoreKey } from "./types";
-import { SITE } from "./site";
+import { langHref, SITE } from "./site";
 
 export const fullName = (b: Pick<BikeLite, "brand" | "model">) => `${b.brand} ${b.model}`;
 
@@ -138,8 +138,19 @@ export const ccLabel =(b: Pick<BikeLite, "engine">) => (isEv(b) ? "Electric" : `
  * Used-only bikes have no list price, and "unconfirmed" bikes may not be sold new, so neither gets an Offer.
  */
 // Product has no inLanguage in schema.org, so the /bn/ twin only swaps in the Bangla description.
+/** BreadcrumbList matching a page's visible breadcrumb: [label, EN path] from the top down. */
+export function breadcrumbJsonLd(lang: "en" | "bn", trail: [string, string][]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: trail.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE.url + langHref(path, lang) })),
+  };
+}
+
+/** Null when there is no list price to offer: Google rejects a Product with no offers, review or rating, and we have none to claim. */
 export function productJsonLd(b: Pick<Bike, "id" | "brand" | "model" | "tagline" | "status" | "availability" | "priceBDT" | "bn">, lang: "en" | "bn" = "en") {
-  const url = `${SITE.url}/bikes/${b.id}/`;
+  if (b.status !== "on-sale" || b.availability === "unconfirmed" || !(b.priceBDT > 0)) return null;
+  const url = SITE.url + langHref(`/bikes/${b.id}/`, lang);
   return {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -149,15 +160,13 @@ export function productJsonLd(b: Pick<Bike, "id" | "brand" | "model" | "tagline"
     description: (lang === "bn" && b.bn?.tagline) || b.tagline,
     url,
     image: `${url}og.png`,
-    ...(b.status === "on-sale" && b.availability !== "unconfirmed" && b.priceBDT > 0 && {
-      offers: {
-        "@type": "Offer",
-        price: b.priceBDT,
-        priceCurrency: "BDT",
-        itemCondition: "https://schema.org/NewCondition",
-        url, // our page, which cites the price source; pointing at bikebd would hand it the click
-      },
-    }),
+    offers: {
+      "@type": "Offer",
+      price: b.priceBDT,
+      priceCurrency: "BDT",
+      itemCondition: "https://schema.org/NewCondition",
+      url, // our page, which cites the price source; pointing at bikebd would hand it the click
+    },
   };
 }
 

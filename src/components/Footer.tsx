@@ -84,6 +84,7 @@ export function Footer({ count, onSale, latest }: { count: number; onSale: numbe
             )}
           </span>
           <span className="flex shrink-0 gap-4">
+            <Link href="/about/" className="hover:text-brand">{tx("About", "আমাদের কথা")}</Link>
             <Link href="/privacy/" className="hover:text-brand">{tx("Privacy", "গোপনীয়তা")}</Link>
             <Link href="/terms/" className="hover:text-brand">{tx("Terms", "শর্ত")}</Link>
             <Link href="/disclaimer/" className="hover:text-brand">{tx("Disclaimer", "দায়মুক্তি")}</Link>

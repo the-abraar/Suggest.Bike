@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { productJsonLd } from "@/lib/bikes";
+import { breadcrumbJsonLd, fullName, productJsonLd } from "@/lib/bikes";
+import { JsonLd } from "@/components/JsonLd";
 import { ALL_IDS, getFullBike } from "@/lib/bikes.server";
 import { RetiredBike } from "@/components/Moved";
 import { MERGED_BIKES, RETIRED_BIKES, bikeMetadata, retiredMetadata } from "@/lib/curated";
@@ -25,10 +26,11 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   if (RETIRED_BIKES.includes(id)) return <RetiredBike to={MERGED_BIKES[id]} />;
   const bike = getFullBike(id);
   if (!bike) notFound();
+  const product = productJsonLd(bike);
   return (
     <>
-      {/* safe-html: JSON.stringify of build-time bike data, escaped to prevent script breakout */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd(bike)).replace(/</g, "\\u003c") }} />
+      {product && <JsonLd data={product} />}
+      <JsonLd data={breadcrumbJsonLd("en", [["All bikes", "/bikes/"], [fullName(bike), `/bikes/${bike.id}/`]])} />
       <BikeDetail bike={bike} />
     </>
   );

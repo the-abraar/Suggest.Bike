@@ -25,7 +25,7 @@ export const WHATSAPP: string = "8801327045005";
 export const whatsappUrl = (text: string) => (WHATSAPP ? `https://wa.me/${WHATSAPP.replace(/\D/g, "")}?text=${encodeURIComponent(text)}` : "");
 
 /** GoatCounter site code (the "xxx" in xxx.goatcounter.com). Empty: no analytics script is loaded. See docs/Todo_owner.md. */
-export const GOATCOUNTER_CODE: string = "";
+export const GOATCOUNTER_CODE: string = "suggestbike";
 
 /**
  * Count a GoatCounter event (or, with `event` false, a page view). The async count.js may not have loaded yet, so this

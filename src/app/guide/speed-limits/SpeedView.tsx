@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { langHref } from "@/lib/site";
-import { bnNumerals } from "@/lib/bike-utils";
+import { breadcrumbJsonLd, bnNumerals } from "@/lib/bike-utils";
+import { JsonLd } from "@/components/JsonLd";
 
 type Lang = "en" | "bn";
 type Bi = { en: string; bn: string };
@@ -45,6 +46,7 @@ export function SpeedView({ lang }: { lang: Lang }) {
         </Link>{" "}
         / {tx("Speed limits", "গতিসীমা")}
       </nav>
+      <JsonLd data={breadcrumbJsonLd(lang, [[tx("Buyer's guide", "ক্রেতা গাইড"), "/guide/"], [tx("Speed limits", "গতিসীমা"), "/guide/speed-limits/"]])} />
       <h1 className="mt-2 text-[30px] font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-[40px]">
         {tx("Motorcycle speed limits in Bangladesh", "বাংলাদেশে মোটরসাইকেলের গতিসীমা")}
       </h1>

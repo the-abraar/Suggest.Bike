@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { bnNumerals, formatBDT } from "@/lib/bike-utils";
+import { breadcrumbJsonLd, bnNumerals, formatBDT } from "@/lib/bike-utils";
+import { JsonLd } from "@/components/JsonLd";
 import { langHref } from "@/lib/site";
 
 type Lang = "en" | "bn";
@@ -74,6 +75,7 @@ export function LicenceView({ lang }: { lang: Lang }) {
         </Link>{" "}
         / {tx("Driving licence", "ড্রাইভিং লাইসেন্স")}
       </nav>
+      <JsonLd data={breadcrumbJsonLd(lang, [[tx("Buyer's guide", "ক্রেতা গাইড"), "/guide/"], [tx("Driving licence", "ড্রাইভিং লাইসেন্স"), "/guide/driving-licence/"]])} />
       <h1 className="mt-2 text-[30px] font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-[40px]">
         {tx("How to get a motorcycle driving licence in Bangladesh", "মোটরসাইকেলের ড্রাইভিং লাইসেন্স করার নিয়ম")}
       </h1>

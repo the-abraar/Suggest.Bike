@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { langAlternates } from "@/lib/site";
+import { JsonLd } from "@/components/JsonLd";
+import { langAlternates, SITE } from "@/lib/site";
 import { HomeView } from "./HomeView";
 
 export const metadata: Metadata = {
@@ -7,5 +8,11 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <HomeView />;
+  return (
+    <>
+      {/* Google's site name in results; read from the domain's home page only */}
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: `${SITE.url}/` }} />
+      <HomeView />
+    </>
+  );
 }

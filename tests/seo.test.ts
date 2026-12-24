@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { langAlternates, langHref, sameOrigin } from "../src/lib/site";
-import { fullName, productJsonLd } from "../src/lib/bikes";
+import { breadcrumbJsonLd, fullName, productJsonLd } from "../src/lib/bikes";
 import bikes from "../src/data/bikes.json";
 import type { Bike } from "../src/lib/types";
 import sitemap from "../src/app/sitemap";
@@ -55,27 +55,34 @@ test("langAlternates gives canonical per language and the same hreflang set", ()
 const PRODUCT_PROPS = ["@context", "@type", "name", "brand", "category", "description", "url", "image", "offers"];
 const OFFER_PROPS = ["@type", "price", "priceCurrency", "itemCondition", "url"]; // no availability or seller: the site sees no stock and sells nothing (N7)
 
-test("Product JSON-LD: a list-price Offer only for bikes on sale with confirmed availability, valid schema.org properties", () => {
+test("Product JSON-LD: only, with a list-price Offer, for bikes on sale with confirmed availability, valid schema.org properties", () => {
   const all = bikes as unknown as Bike[];
   const onSale = all.find((b) => b.status === "on-sale" && !b.availability)!;
-  const offer = (productJsonLd(onSale) as { offers?: Record<string, unknown> }).offers;
+  const offer = productJsonLd(onSale)?.offers as Record<string, unknown> | undefined;
   assert.equal(offer?.["@type"], "Offer");
   assert.equal(offer?.price, onSale.priceBDT);
   assert.equal(offer?.priceCurrency, "BDT");
   assert.ok(!("availability" in offer!) && !("seller" in offer!), "no stock or seller claim");
   assert.equal(offer?.itemCondition, "https://schema.org/NewCondition");
   for (const b of all) {
-    const ld = productJsonLd(b) as Record<string, unknown> & { offers?: Record<string, unknown> };
+    const ld = productJsonLd(b) as (Record<string, unknown> & { offers: Record<string, unknown> }) | null;
     const sells = b.status === "on-sale" && b.availability !== "unconfirmed" && b.priceBDT > 0;
-    assert.equal("offers" in ld, sells, `${b.id}: ${b.status} ${b.availability ?? ""}`);
+    assert.equal(!!ld, sells, `${b.id}: ${b.status} ${b.availability ?? ""}`); // Google rejects a Product with no offers
+    if (!ld) continue;
     for (const k of Object.keys(ld)) assert.ok(PRODUCT_PROPS.includes(k), `${b.id}: Product.${k}`);
-    for (const k of Object.keys(ld.offers ?? {})) assert.ok(OFFER_PROPS.includes(k), `${b.id}: Offer.${k}`);
+    for (const k of Object.keys(ld.offers)) assert.ok(OFFER_PROPS.includes(k), `${b.id}: Offer.${k}`);
     assert.equal(typeof ld.name, "string");
     assert.match(String(ld.url), /^https:\/\/suggest\.bike\/bikes\/[a-z0-9-]+\/$/);
   }
   assert.ok(all.some((b) => b.availability === "unconfirmed"), "fixture: an unconfirmed bike exists to prove it gets no Offer");
-  assert.equal(productJsonLd(onSale).description, onSale.tagline);
-  assert.equal(productJsonLd(onSale, "bn").description, onSale.bn?.tagline ?? onSale.tagline);
+  assert.equal(productJsonLd(onSale)?.description, onSale.tagline);
+  assert.equal(productJsonLd(onSale, "bn")?.description, onSale.bn?.tagline ?? onSale.tagline);
+  assert.equal(productJsonLd(onSale, "bn")?.url, `https://suggest.bike/bn/bikes/${onSale.id}/`);
+});
+
+test("breadcrumb JSON-LD numbers the trail and points at the page's own language", () => {
+  const ld = breadcrumbJsonLd("bn", [["ক্রেতা গাইড", "/guide/"], ["জরিমানা", "/guide/motorcycle-fines/"]]);
+  assert.deepEqual(ld.itemListElement.map((i) => [i.position, i.item]), [[1, "https://suggest.bike/bn/guide/"], [2, "https://suggest.bike/bn/guide/motorcycle-fines/"]]);
 });
 
 test("sitemap: a real lastmod per dated page, no changefreq, same date for EN and BN twins", () => {
