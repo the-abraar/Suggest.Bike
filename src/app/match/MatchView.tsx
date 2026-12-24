@@ -114,6 +114,7 @@ function Matchmaker({ params }: { params: URLSearchParams }) {
   // Only a shared link (answers in the URL) waits for the effect; the static HTML gets step 1.
   const [loaded, setLoaded] = useState(() => !params.toString());
   const tracked = useRef(false); // one "match-results" event per completed quiz; a shared results link is not one
+  const started = useRef(false); // one "match-start" event per quiz
   const vs = getBike(params.get("vs") ?? "");
   const advance = useRef<ReturnType<typeof setTimeout>>(undefined); // one pending advance, so a double tap cannot skip a question
 
@@ -151,13 +152,20 @@ function Matchmaker({ params }: { params: URLSearchParams }) {
           setA(DEFAULT_ANSWERS);
           setStep(0);
           tracked.current = false;
+          started.current = false;
           window.history.replaceState(null, "", window.location.pathname);
         }}
       />
     );
 
   const skip = (s: number, d: number) => (!HAS_NETWORKS && s === WHERE_STEP ? s + d : s);
-  const next = () => setStep((s) => skip(Math.min(STEPS, s + 1), 1));
+  const next = () => {
+    if (!started.current) {
+      started.current = true;
+      track("match-start");
+    }
+    setStep((s) => skip(Math.min(STEPS, s + 1), 1));
+  };
   const back = () => setStep((s) => skip(Math.max(0, s - 1), -1));
   const shown = HAS_NETWORKS ? STEPS : STEPS - 1;
   const shownStep = HAS_NETWORKS || step < WHERE_STEP ? step : step - 1;

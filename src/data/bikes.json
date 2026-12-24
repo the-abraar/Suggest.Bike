@@ -3310,8 +3310,8 @@
   "category": "commuter",
   "status": "on-sale",
   "priceBDT": 169900,
-  "priceAsOf": "2026-09",
-  "priceSource": "https://www.bikebd.com/price/tvs-raider-125",
+  "priceAsOf": "2026-12",
+  "priceSource": "https://othoba.com/tvs-raider-125-cc-carb-racing-red-motorcycle-tvs-bangladesh-rfl-1041781",
   "distributor": "TVS Auto Bangladesh Ltd",
   "assembledInBD": true,
   "engine": {
@@ -3422,6 +3422,7 @@
    }
   ],
   "sources": [
+   "https://othoba.com/tvs-raider-125-cc-carb-racing-red-motorcycle-tvs-bangladesh-rfl-1041781",
    "https://www.bikebd.com/price/tvs-raider-125",
    "https://www.bikewale.com/tvs-bikes/raider-125/mileage/",
    "https://www.bikebd.com/brand/tvs",
@@ -4119,8 +4120,8 @@
   "status": "on-sale",
   "priceBDT": 204900,
   "priceNote": "Ntorq 125 Fi ৳2,29,900.",
-  "priceAsOf": "2026-09",
-  "priceSource": "https://www.bikebd.com/price/tvs-ntorq-125",
+  "priceAsOf": "2026-12",
+  "priceSource": "https://othoba.com/tvs-ntorq-125-cc-racing-red-scooter-tvs-bangladesh-rfl-1041783",
   "distributor": "TVS Auto Bangladesh Ltd",
   "assembledInBD": true,
   "engine": {
@@ -4232,6 +4233,7 @@
    }
   ],
   "sources": [
+   "https://othoba.com/tvs-ntorq-125-cc-racing-red-scooter-tvs-bangladesh-rfl-1041783",
    "https://www.bikebd.com/price/tvs-ntorq-125",
    "https://www.bikebd.com/brand/tvs",
    "https://www.motorcyclebd.com/tvs-ntorq-125/",

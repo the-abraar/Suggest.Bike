@@ -21,6 +21,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      indexnow: ${{ steps.indexnow.outputs.payload }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -45,6 +47,12 @@ jobs:
       # Runs only here, not in check.sh, so local checks pass without a browser; the script fails if any /bn/ og:image is missing.
       - run: npm ci --prefix tools/qa
       - run: npm run og:bn
+      # The URLs this deploy changes, for the ping below. Must run before publishing: it reads the live sitemap.
+      - id: indexnow
+        continue-on-error: true
+        run: |
+          payload=$(npx tsx scripts/indexnow.ts)
+          echo "payload=$payload" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: out
@@ -62,3 +70,16 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # Tells Bing and the other IndexNow engines which URLs changed. It never fails a deploy. See docs/seo_google.md.
+  indexnow:
+    needs: [build, deploy]
+    if: needs.build.outputs.indexnow != ''
+    runs-on: ubuntu-latest
+    permissions: {}
+    continue-on-error: true
+    steps:
+      - env:
+          PAYLOAD: ${{ needs.build.outputs.indexnow }}
+        run: |
+          curl -fsS -w 'HTTP %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data-binary "$PAYLOAD" https://api.indexnow.org/indexnow

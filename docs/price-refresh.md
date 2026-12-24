@@ -48,7 +48,8 @@ Not covered automatically. These stay on the owner checklist:
 - **Bajaj Avenger 160, Suzuki V-Strom SX 250.** They are not on the distributor's BD list. The PR flags them every month until the data changes.
 - **Runner Bolt 165R, Knight Rider V2, Bullet 100 V2.** Their source is Runner's own shop (`motorcycles.runnerautomobiles.com/shop/products/<model>`), but it renders prices in the browser only (an Angular app fed by Runner's JSON API, which the script does not call). Check the page in a browser.
 - **Yamaha XSR155.** Not on yamahabd.com; the PR flags it every month.
-- **TVS, KTM, other Runner models, Lifan, GPX, Haojue, Zontes, Vespa, Aprilia, Revoo.** No official BD price page is parsed. Prices come from BikeBD.
+- **TVS Raider 125, Ntorq 125.** Check them by hand on `othoba.com/tvs`, the store where the seller "TVS BANGLADESH - RFL" lists prices. `bangladesh.tvsmotor.com` shows no prices. The store's Apache RTR 160 4V ABS (৳2,47,900) has a fuel-injection spec sheet, so it does not confirm our carburettor ABS record at the same price. No other TVS model was there on 2026-12-24.
+- **Other TVS models, KTM, other Runner models, Lifan, GPX, Haojue, Zontes, Vespa, Aprilia, Revoo.** No official BD price page is parsed. Prices come from BikeBD.
 - **Used-only bikes (Bikroy and others).** Bikroy's and BikeBD's terms and robots rules forbid scraping, so no script may fetch them. Open them in a browser.
 
 ## What the owner does each month (2-3 hours)
