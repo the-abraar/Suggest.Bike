@@ -28,6 +28,7 @@ Before you hang up:
 No sales hotline on `bangladesh.tvsmotor.com`; pick a dealer from its [dealer list](https://bangladesh.tvsmotor.com/en/dealers-location). `othoba.com/tvs`, where the seller "TVS BANGLADESH - RFL" lists bikes, gives an order line: 09613-800800.
 
 - Metro Plus, Radeon, Stryker 125, Apache RTR 160 2V: on sale new, and the price? [`metro-plus-price`, `radeon-price`, `stryker-price`, `apache2v-price`]
+- Apache RTR 160 4V ABS: ২,৪৭,৯০০ টাকার বাইকটা কার্বুরেটর, না Fi? অন্যটার দাম কত? [`apache4v-price`]
 - টিভিএসের পরিবেশক এখন কি আরএফএল? আগের TVS Auto Bangladesh-এর সার্ভিস সেন্টারগুলো কি চালু আছে? [`tvs-distributor`]
 - সারা দেশে শোরুম আর সার্ভিস সেন্টার কয়টা? হটলাইন নম্বর কত? [`tvs-network`, `hotlines`]
 - From the brochure: Metro Plus weight; Stryker seat height and tank; Apache 4V top speed. [`metro-plus-weight`, `stryker-seat`, `stryker-tank`, `apache4v-top`]
