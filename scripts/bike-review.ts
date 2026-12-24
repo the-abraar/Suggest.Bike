@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import type { Entry } from "./bikebd-catalogue";
 
-type Bike = { id: string; brand: string; model: string; variant?: string; category: string; status: string; tier?: number; priceBDT: number; priceAsOf: string; priceSource: string; sources: string[]; variants?: { priceSource: string }[]; engine: { cc: number } };
+type Bike = { id: string; brand: string; model: string; variant?: string; category: string; status: string; tier?: number; priceBDT: number; priceNote?: string; priceAsOf: string; priceSource: string; sources: string[]; variants?: { priceSource: string }[]; engine: { cc: number } };
 
 const slugs = (s: string[]) => s.flatMap((u) => u.match(/bikebd\.com\/price\/([^/?#]+)/)?.[1] ?? []);
 const words = (s: string) => s.toLowerCase().replace(/&/g, " ").replace(/(\d)\s*cc\b/g, "$1").replace(/([a-z])(\d)/g, "$1 $2").replace(/(\d)([a-z])/g, "$1 $2").split(/[^a-z0-9]+/).filter(Boolean);
@@ -32,7 +32,7 @@ export function build(bikes: Bike[], entries: Entry[], fetched: string) {
   const ours = bikes.map((b) => {
     const m = matchBike(b, entries);
     m.all.forEach((e) => claimed.add(e.slug));
-    return { id: b.id, brand: b.brand, model: b.model, variant: b.variant ?? "", category: b.category, cc: b.engine.cc, status: b.status, tier: b.tier ?? null, price: b.priceBDT, asOf: b.priceAsOf, source: b.priceSource, how: m.how, bb: m.primary, others: m.all.filter((e) => e !== m.primary).map((e) => ({ name: e.name, slug: e.slug, price: e.price, state: e.state })) };
+    return { id: b.id, brand: b.brand, model: b.model, variant: b.variant ?? "", category: b.category, cc: b.engine.cc, status: b.status, tier: b.tier ?? null, price: b.priceBDT, asOf: b.priceAsOf, source: b.priceSource, how: m.how, bb: m.primary, noted: !!m.primary?.price && (b.priceNote ?? "").includes(m.primary.price.toLocaleString("en-IN")), others: m.all.filter((e) => e !== m.primary).map((e) => ({ name: e.name, slug: e.slug, price: e.price, state: e.state })) };
   });
   const fresh = entries.filter((e) => e.state === "available" && !claimed.has(e.slug));
   return { fetched, ours, fresh };

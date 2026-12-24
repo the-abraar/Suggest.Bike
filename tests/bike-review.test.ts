@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { parseBrand, type Entry } from "../scripts/bikebd-catalogue";
-import { matchBike } from "../scripts/bike-review";
+import { build, matchBike } from "../scripts/bike-review";
 
 const page = `
 <div class="bw-bike-card" data-category="sports" data-price="273600" data-mileage="40">
@@ -41,4 +41,11 @@ test("matchBike trusts our own priceSource page, else picks the nearest-priced o
   assert.equal(named.primary?.slug, "bajaj-pulsar-n160");
   assert.equal(named.all.length, 2); // never the N250
   assert.equal(matchBike(bike("Avenger 160", 274000, "https://example.com"), es).how, "none");
+});
+
+test("build marks a BikeBD price our price note already mentions, so the page does not pre-fill it", () => {
+  const es = [entry("bajaj-pulsar-n160", "Bajaj Pulsar N160", 250000)];
+  const b = bike("Pulsar N160", 273600, "https://www.bikebd.com/price/bajaj-pulsar-n160");
+  assert.equal(build([{ ...b, priceNote: "Regular price ৳2,73,600. BikeBD also showed an offer of ৳2,50,000." }], es, "").ours[0].noted, true);
+  assert.equal(build([b], es, "").ours[0].noted, false);
 });
