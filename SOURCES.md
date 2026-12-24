@@ -10,7 +10,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 | Site | References |
 | --- | ---: |
-| bikebd.com | 207 |
+| bikebd.com | 204 |
 | bikroy.com | 88 |
 | bajajauto.com | 40 |
 | bdhonda.com | 40 |
@@ -27,6 +27,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 | waltonbd.com | 9 |
 | motorcyclebd.com | 8 |
 | motorcycle.com.bd | 6 |
+| othoba.com | 6 |
 | tbsnews.net | 6 |
 | motorcycles.runnerautomobiles.com | 6 |
 | en.ittefaq.com.bd | 4 |
@@ -54,7 +55,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 | bikebros.co.jp | 1 |
 | en.wikipedia.org | 1 |
 
-**Primary price source** (the `priceSource` of each bike): bikebd.com 30 (29%), bikroy.com 14 (13%), yamahabd.com 11 (11%), bajajauto.com 10 (10%), bdhonda.com 10 (10%), suzuki.com.bd 10 (10%), heromotocorp.com 9 (9%), royalenfield.com 4 (4%), motorcycles.runnerautomobiles.com 3 (3%), waltonbd.com 3 (3%).
+**Primary price source** (the `priceSource` of each bike): bikebd.com 27 (26%), bikroy.com 14 (13%), yamahabd.com 11 (11%), bajajauto.com 10 (10%), bdhonda.com 10 (10%), suzuki.com.bd 10 (10%), heromotocorp.com 9 (9%), royalenfield.com 4 (4%), othoba.com 3 (3%), motorcycles.runnerautomobiles.com 3 (3%), waltonbd.com 3 (3%).
 
 ## Bike data — per bike
 
@@ -598,8 +599,9 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.motorcyclebd.com/tvs-stryker-125/
   - https://www.motorcycle.com.bd/tvs-stryker-125-cc/
   - Used asking prices (2026-10): ~1 yr —, ~3 yr ৳85,000 — https://bikroy.com/bn/motorcycles-and-scooters/tvs-stryker-125
-- **Raider 125** (Disc) — ৳1,69,900 as of 2026-09
-  - Price: https://www.bikebd.com/price/tvs-raider-125
+- **Raider 125** (Disc) — ৳1,69,900 as of 2026-12
+  - Price: https://othoba.com/tvs-raider-125-cc-carb-racing-red-motorcycle-tvs-bangladesh-rfl-1041781
+  - https://www.bikebd.com/price/tvs-raider-125
   - https://www.bikewale.com/tvs-bikes/raider-125/mileage/
   - https://www.bikebd.com/brand/tvs
   - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/Raider/TVS-Raider.pdf
@@ -614,8 +616,9 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-2V.pdf
   - Maintenance (manual, IN, checked 2026-12): TVS Apache RTR 160 2V User Manual — https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-2V.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,65,000, ~3 yr ৳1,35,000 — https://bikroy.com/bn/motorcycles-and-scooters/tvs-apache-rtr-160-2v-2025, https://bikroy.com/bn/motorcycles-and-scooters/tvs-apache-rtr-160-2v-2023
-- **Apache RTR 160 4V** (Single Channel ABS) — ৳2,47,900 as of 2026-09
-  - Price: https://www.bikebd.com/price/new-tvs-apache-rtr-160-4v-single-channel-abs
+- **Apache RTR 160 4V** (Single Channel ABS) — ৳2,47,900 as of 2026-12
+  - Price: https://othoba.com/tvs-apache-4v-160-cc-abs-double-disc-black-motorcycle-tvs-bangladesh-rfl-1041784
+  - https://www.bikebd.com/price/new-tvs-apache-rtr-160-4v-single-channel-abs
   - https://www.bikebd.com/price/tvs-apache-rtr-160-4v-fi
   - https://www.bikebd.com/brand/tvs
   - https://www.motorcyclebd.com/tvs-apache-rtr-160-4v-smartxconnect-abs/
@@ -624,8 +627,9 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - Maintenance (manual, IN, checked 2026-12): TVS Apache RTR 160 4V (Ride Mode, Connected Cluster) User Manual — https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Motorcycles/RTR/TVS-Apache-RTR-160-4V---with-Ride-Mode---Connected-Cluster.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,85,000, ~3 yr ৳1,50,000 — https://bikroy.com/bn/motorcycles-and-scooters/tvs-apache-rtr-160-4v, https://bikroy.com/bn/motorcycles-and-scooters/tvs-apache-rtr-160-4v-2025
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Apache_RTR_160_4V.jpg
-- **Ntorq 125** — ৳2,04,900 as of 2026-09
-  - Price: https://www.bikebd.com/price/tvs-ntorq-125
+- **Ntorq 125** — ৳2,04,900 as of 2026-12
+  - Price: https://othoba.com/tvs-ntorq-125-cc-racing-red-scooter-tvs-bangladesh-rfl-1041783
+  - https://www.bikebd.com/price/tvs-ntorq-125
   - https://www.bikebd.com/brand/tvs
   - https://www.motorcyclebd.com/tvs-ntorq-125/
   - https://www.tvsmotor.com/-/media/UpdatedUserManuals2026/Before-April-2025/Scooters/Ntorq/TVS-Ntorq---Non-Connected-cluster.pdf
