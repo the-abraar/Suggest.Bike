@@ -70,10 +70,10 @@ const tk = (n) => (n == null ? "—" : "৳" + n.toLocaleString("en-IN"));
 const bbUrl = (slug) => "https://www.bikebd.com/price/" + slug;
 const stateLabel = { available: "on sale", discontinued: "discontinued", upcoming: "upcoming", none: "not found" };
 
-// Pre-filled only where our priceSource is that exact BikeBD page: its current price, or "remove" when BikeBD marks it discontinued.
+// Pre-filled only where our priceSource is that exact BikeBD page: its current price (unless our priceNote already names it, e.g. an offer), or "remove" when BikeBD marks it discontinued.
 function suggestion(o) {
   const s = {};
-  if (o.how === "cited" && o.bb?.state === "available" && o.bb.price && o.bb.price !== o.price && o.status === "on-sale") s.price = o.bb.price;
+  if (o.how === "cited" && o.bb?.state === "available" && o.bb.price && o.bb.price !== o.price && !o.noted && o.status === "on-sale") s.price = o.bb.price;
   if (o.how === "cited" && o.status === "on-sale" && o.bb.state === "discontinued") s.action = "remove";
   return s;
 }
@@ -132,7 +132,7 @@ function rowOurs(o) {
     el("td", { class: "num" }, bb ? el("a", { href: bbUrl(bb.slug), target: "_blank", rel: "noopener", title: bb.name }, tk(bb.price)) : "—",
       diff != null && Math.abs(diff) >= 0.5 ? el("div", { class: diff > 0 ? "up" : "down" }, (diff > 0 ? "+" : "") + diff.toFixed(1) + "%") : null,
       bb ? el("div", { class: "mute" }, bb.name) : null),
-    el("td", {}, el("span", { class: "badge " + (bb?.state ?? "none") }, stateLabel[bb?.state ?? "none"]), el("div", { class: "mute" }, o.how === "cited" ? "our cited page" : o.how === "name" && diff ? "closest BikeBD variant, check" : ""), others),
+    el("td", {}, el("span", { class: "badge " + (bb?.state ?? "none") }, stateLabel[bb?.state ?? "none"]), el("div", { class: "mute" }, o.how === "cited" ? "our cited page" + (o.noted && diff ? "; our price note already mentions this price" : "") : o.how === "name" && diff ? "closest BikeBD variant, check" : ""), others),
     el("td", { class: "act" }, act),
     el("td", {}, noteInput(ed)),
   );
