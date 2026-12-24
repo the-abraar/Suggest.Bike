@@ -16,7 +16,7 @@ export const SITE = {
  * Formspree JSON endpoint (https://formspree.io/f/xxxx). Empty: feedback opens a prefilled email and spotlight comments are closed.
  * The privacy page names Formspree as the processor of commenters' names and emails (tests/report.test.ts), so another service means updating it too.
  */
-export const FORM_ENDPOINT: string = "";
+export const FORM_ENDPOINT: string = "https://formspree.io/f/mzegyprq";
 
 /** WhatsApp number in international digits only (e.g. "8801XXXXXXXXX"). Empty: no WhatsApp link is shown. See Todo_owner.md. */
 export const WHATSAPP: string = "8801327045005";
