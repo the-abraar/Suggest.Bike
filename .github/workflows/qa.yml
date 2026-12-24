@@ -1,0 +1,46 @@
+name: qa
+# Real-browser pass from tools/qa (overflow, axe serious/critical, console errors) on the built site.
+# Separate from deploy.yml (the deploy contract) and check.yml. Light scheme only for now.
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: qa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # full history: scripts/build-history.ts reads every version of bikes.json
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            tools/qa/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - name: Serve out/ on :4173
+        run: |
+          npx --yes serve@14 out -l 4173 >/tmp/serve.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS -o /dev/null http://localhost:4173/ && exit 0; sleep 1; done
+          cat /tmp/serve.log; exit 1
+      - run: npm ci --prefix tools/qa
+      - run: npx playwright install --with-deps chromium
+        working-directory: tools/qa
+      - run: node qa.mjs
+        working-directory: tools/qa
+      - if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: qa-shots
+          path: tools/qa/shots/
+          if-no-files-found: ignore
+          retention-days: 14
