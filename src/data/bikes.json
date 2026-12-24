@@ -3829,8 +3829,8 @@
   "status": "on-sale",
   "priceBDT": 247900,
   "priceNote": "Base 4V ৳2,19,900; Fi version ৳2,74,900.",
-  "priceAsOf": "2026-12",
-  "priceSource": "https://othoba.com/tvs-apache-4v-160-cc-abs-double-disc-black-motorcycle-tvs-bangladesh-rfl-1041784",
+  "priceAsOf": "2026-09",
+  "priceSource": "https://www.bikebd.com/price/new-tvs-apache-rtr-160-4v-single-channel-abs",
   "dataNote": "TODO(owner): bikebd's page gives 143-144 kg, this record says 147 kg; no official TVS BD spec page. Confirm with TVS Auto Bangladesh (critique B4).",
   "distributor": "TVS Auto Bangladesh Ltd",
   "assembledInBD": true,
@@ -3941,7 +3941,6 @@
    }
   ],
   "sources": [
-   "https://othoba.com/tvs-apache-4v-160-cc-abs-double-disc-black-motorcycle-tvs-bangladesh-rfl-1041784",
    "https://www.bikebd.com/price/new-tvs-apache-rtr-160-4v-single-channel-abs",
    "https://www.bikebd.com/price/tvs-apache-rtr-160-4v-fi",
    "https://www.bikebd.com/brand/tvs",
@@ -4031,7 +4030,7 @@
     "abs": "single",
     "frontDisc": true,
     "rearDisc": true,
-    "priceSource": "https://othoba.com/tvs-apache-4v-160-cc-abs-double-disc-black-motorcycle-tvs-bangladesh-rfl-1041784"
+    "priceSource": "https://www.bikebd.com/brand/tvs"
    },
    {
     "name": "Fi",
