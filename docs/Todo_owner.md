@@ -9,7 +9,7 @@ The agent is waiting on these. Send the value (or the answer) and it wires it in
 - [ ] **Formspree URL** for `FORM_ENDPOINT` in `src/lib/site.ts` (steps below). Until then the feedback and "I own this" forms open an email app, which fails on phones without one.
 - [ ] **GoatCounter code** for `GOATCOUNTER_CODE` (steps below). Set it before the first Facebook post, or that traffic can't be measured.
 - [x] *(done: `8801327045005` in `site.ts`, checked 2026-10-22)* **WhatsApp number** for `WHATSAPP`, or say "skip".
-- [ ] **Data answers:** open `docs/data-needed.html` in a browser, fill each row (value, unsure, or both options), press "Download answers" and give the agent the JSON file.
+- [ ] **Data answers:** open `docs/data-needed.html` in a browser, fill each row (value, unsure, or both options; what to ask each distributor is in `docs/distributor-calls.md`), press "Download answers" and give the agent the JSON file.
 - [ ] **Quiz defaults:** the quiz shows default answers as already selected (budget ৳2.5 lakh, brand new, daily commute, etc.). Keep, or start every step blank?
 - [ ] **Search Console:** in URL Inspection, press "Request indexing" for `/`, `/bn/`, `/bikes/`, `/bn/bikes/`, `/guide/`, `/bn/guide/` (about 10 a day allowed). Check the sitemap status again around 2026-10-18.
 - [ ] **Lawyer review** of `/privacy/`, `/terms/`, `/disclaimer/` (EN and BN) and the law cards on `/guide/` and `/guide/*/`.
