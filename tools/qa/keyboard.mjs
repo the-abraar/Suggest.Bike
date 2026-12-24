@@ -2,6 +2,7 @@
 // Covers: the quiz end to end, which quiz options look selected on load, the header search combobox,
 // the compare add-slot, the /bikes switches, and a visible focus ring on every Tab stop of / and /match/.
 import { chromium } from 'playwright';
+import { stubOutside } from './stub.mjs';
 
 const BASE = process.env.BASE || 'http://localhost:4173';
 const br = await chromium.launch();
@@ -32,6 +33,7 @@ const ringOf = (pg) =>
 
 for (const width of [375, 1280]) {
   const ctx = await br.newContext({ viewport: { width, height: width === 375 ? 812 : 800 } });
+  await stubOutside(ctx);
   const errs = [];
   const newPage = async () => {
     const pg = await ctx.newPage();

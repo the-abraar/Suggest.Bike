@@ -1,6 +1,7 @@
 import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
 import fs from 'fs';
+import { stubOutside } from './stub.mjs';
 
 const BASE = process.env.BASE || 'http://localhost:4173';
 // Default: one page per route template (EN + key /bn/). Split only before a path, so ?bikes=a,b survives.
@@ -21,6 +22,7 @@ const br = await chromium.launch();
 for (const w of WIDTHS) {
   const h = SIZES[w] ?? 800;
   const ctx = await br.newContext({ viewport: { width: w, height: h }, colorScheme: SCHEME === 'dark' ? 'dark' : 'light' });
+  await stubOutside(ctx);
   if (SCHEME === 'dark-saved') await ctx.addInitScript(() => localStorage.setItem('sb-theme', 'dark'));
   // CSP violations (scripts/csp-hash.mjs policy) land in the console check below.
   await ctx.addInitScript(() => document.addEventListener('securitypolicyviolation', (e) => console.error(`CSP ${e.violatedDirective} blocked ${e.blockedURI}`)));

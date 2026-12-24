@@ -1,6 +1,7 @@
 // Interaction checks against the served static export (see README). Exit 1 on any FAIL.
 import { chromium } from 'playwright';
 import fs from 'fs';
+import { stubOutside } from './stub.mjs';
 
 const BASE = process.env.BASE || 'http://localhost:4173';
 const OUT = 'shots/interact';
@@ -8,6 +9,7 @@ fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const br = await chromium.launch();
 const ctx = await br.newContext({ viewport: { width: 375, height: 812 } });
+const posts = await stubOutside(ctx);
 const res = [];
 const ok = (name, cond, info = '') => res.push(`${cond ? 'PASS' : 'FAIL'} ${name}${cond ? '' : ' ' + info}`);
 const errs = [];
@@ -106,7 +108,7 @@ await pg.getByRole('button', { name: 'Switch to English' }).or(pg.getByRole('lin
 await pg.waitForURL((u) => !/\/bn\//.test(u.pathname), { timeout: 5000 }).catch(() => {});
 ok('lang toggle back → EN', /\/bikes\/bajaj-ct100\/\?x=1#specs$/.test(pg.url()) && !/\/bn\//.test(pg.url()), pg.url());
 
-// 5. Owner report: validation, then the mailto fallback (no form endpoint configured)
+// 5. Owner report: validation, then the post to the form service (stubbed)
 pg = await newPage();
 await pg.goto(BASE + '/bikes/bajaj-ct100/', { waitUntil: 'networkidle' });
 await pg.locator('summary', { hasText: 'Report my on-road price' }).click();
@@ -117,18 +119,9 @@ const alert = await form.getByRole('alert').innerText().catch(() => '');
 ok('report: rejects mileage 900', /Mileage should be between/.test(alert), alert.replace(/\n/g, ' / '));
 await form.getByLabel('Real mileage (km/l)').fill('45');
 await form.getByLabel('On-road price you paid (৳)').fill('150000');
-await pg.evaluate(() => {
-  // capture the mailto: navigation instead of leaving the page
-  const d = Object.getOwnPropertyDescriptor(Location.prototype, 'href');
-  window.__nav = null;
-  try { Object.defineProperty(location, 'href', { set: (v) => (window.__nav = v), get: () => d.get.call(location) }); } catch {}
-});
-const navReq = [];
-pg.on('request', (r) => r.url().startsWith('mailto:') && navReq.push(r.url()));
 await form.getByRole('button', { name: 'Send' }).click();
-await pg.waitForTimeout(500);
-const nav = (await pg.evaluate(() => window.__nav)) || navReq[0] || '';
-ok('report: builds mailto', /^mailto:.*subject=Owner%20report/.test(nav) && /45/.test(decodeURIComponent(nav)), nav.slice(0, 90));
+const thanks = await pg.getByText('Thanks, received.').waitFor({ timeout: 5000 }).then(() => true, () => false);
+ok('report: posts once to the form service and says thanks', thanks && posts.length === 1 && posts[0].kind === 'owner' && posts[0].bike === 'bajaj-ct100' && posts[0].kmpl === '45', `thanks=${thanks} posts=${JSON.stringify(posts)}`);
 
 // 6. Price history block on a bike page
 t = await mainText(pg);
@@ -151,6 +144,7 @@ ok('/changes: lists entries with bike links', kinds >= 5 && bikeLinks >= 5, `ent
 
 // 9. Dealers in the header nav (desktop, mobile menu, Bangla twin); Method lives in the footer since 2026-10-13.
 const wide = await br.newContext({ viewport: { width: 1280, height: 800 } });
+await stubOutside(wide);
 pg = await newPage(wide);
 await pg.goto(BASE + '/', { waitUntil: 'networkidle' });
 let navEl = pg.getByRole('navigation', { name: 'Primary' });
@@ -171,6 +165,7 @@ ok('header 375 menu: Dealers', (await pg.locator('a[href="/dealers/"]:visible').
 // 9. Language memory is set only by the toggle, never by visiting /bn/ (critique B10)
 {
   const c = await br.newContext({ viewport: { width: 375, height: 812 } });
+  await stubOutside(c);
   const p = await newPage(c);
   await p.goto(BASE + '/bn/bikes/', { waitUntil: 'networkidle' });
   await p.goto(BASE + '/bikes/', { waitUntil: 'networkidle' });
@@ -211,6 +206,7 @@ ok('header 375 menu: Dealers', (await pg.locator('a[href="/dealers/"]:visible').
 // tray in sessionStorage (a new tab or an old localStorage pair starts empty), /compare/ with no bikes shows the tray in its URL
 {
   const c = await br.newContext({ viewport: { width: 375, height: 812 } });
+  await stubOutside(c);
   const p = await newPage(c);
   const tray = () => p.evaluate(() => JSON.parse(sessionStorage.getItem('sb-compare') || '[]'));
   await p.goto(BASE + '/bikes/', { waitUntil: 'networkidle' });
@@ -293,14 +289,16 @@ ok('header 375 menu: Dealers', (await pg.locator('a[href="/dealers/"]:visible').
   await p.close();
 }
 
-// 13. Spotlight comments: closed with a notice while FORM_ENDPOINT is empty (no form that would pretend to submit)
+// 13. Spotlight comments: open (FORM_ENDPOINT is set), and an empty comment is refused without posting
 {
   const p = await newPage();
-  for (const [path, re] of [['/spotlight/hero-hf-deluxe-best-mileage/', /Comments are not open yet/], ['/bn/spotlight/hero-hf-deluxe-best-mileage/', /মন্তব্য এখনো চালু হয়নি/]]) {
+  const before = posts.length;
+  for (const [path, send] of [['/spotlight/hero-hf-deluxe-best-mileage/', 'Send'], ['/bn/spotlight/hero-hf-deluxe-best-mileage/', 'পাঠান']]) {
     await p.goto(BASE + path, { waitUntil: 'networkidle' });
-    const closed = re.test(await mainText(p));
-    const form = await p.locator('main input[type="email"]').count();
-    ok(`${path}: comments say not open yet and show no form`, closed && form === 0, `closed=${closed} emailInputs=${form}`);
+    const emails = await p.locator('main input[type="email"]').count();
+    await p.locator('main form').getByRole('button', { name: send }).click();
+    const refused = await p.locator('main form [role="alert"]').waitFor({ timeout: 5000 }).then(() => true, () => false);
+    ok(`${path}: comment form is open and refuses an empty comment`, emails === 1 && refused && posts.length === before, `emailInputs=${emails} refused=${refused} posts=${posts.length - before}`);
   }
   await p.close();
 }

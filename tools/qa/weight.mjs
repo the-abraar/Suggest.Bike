@@ -1,12 +1,14 @@
 // Throttled page weight at 375: ~1.6 Mbps down, 150 ms RTT, 4x CPU, cold cache per page. Run: PAGES=/bn/,/bn/match/ node weight.mjs
 // serve@14 gzips, so encodedDataLength is the compressed size.
 import { chromium } from 'playwright';
+import { stubOutside } from './stub.mjs';
 const BASE = process.env.BASE || 'http://localhost:4173';
 const PAGES = (process.env.PAGES || '/,/match/,/bikes/,/bikes/bajaj-ct100/').split(',');
 const br = await chromium.launch();
 const rows = [];
 for (const p of PAGES) {
   const ctx = await br.newContext({ viewport: { width: 375, height: 812 } });
+  await stubOutside(ctx);
   const pg = await ctx.newPage();
   const cdp = await ctx.newCDPSession(pg);
   await cdp.send('Network.enable');
