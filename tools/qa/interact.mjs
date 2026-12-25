@@ -108,6 +108,72 @@ await pg.getByRole('button', { name: 'Switch to English' }).or(pg.getByRole('lin
 await pg.waitForURL((u) => !/\/bn\//.test(u.pathname), { timeout: 5000 }).catch(() => {});
 ok('lang toggle back → EN', /\/bikes\/bajaj-ct100\/\?x=1#specs$/.test(pg.url()) && !/\/bn\//.test(pg.url()), pg.url());
 
+// 4b. Quiz history: Back, Forward, reload, language switch and "Start over" keep the step and the answers
+for (const w of [320, 360]) for (const lang of ['en', 'bn']) {
+  const c = await br.newContext({ viewport: { width: w, height: 700 } });
+  await stubOutside(c);
+  const p = await newPage(c);
+  const L = lang === 'en'
+    ? { path: '/match/', q: 'Question', n: '1234567', budget: /1\.8/, cont: 'Continue', use: /weekend highway/, daily: /^Every day/, back: 'Back', other: 'বাংলায় দেখুন', otherQ: 'প্রশ্ন', otherN: '১২৩৪৫৬৭' }
+    : { path: '/bn/match/', q: 'প্রশ্ন', n: '১২৩৪৫৬৭', budget: /১\.৮|1\.8/, cont: 'পরবর্তী', use: /ছুটির দিনে হাইওয়ে/, daily: /^প্রতিদিন/, back: 'পেছনে', other: 'Switch to English', otherQ: 'Question', otherN: '1234567' };
+  const tag = `quiz history ${lang} ${w}:`;
+  const at = (i, q = L.q, n = L.n) => p.locator('main').getByText(new RegExp(`^${q} ${n[i]} / [${n}]$`)).waitFor({ timeout: 5000 }).then(() => true, () => false);
+  const atAny = async (i) => (await Promise.all([at(i), at(i, L.otherQ, L.otherN)])).some(Boolean);
+  const pressed = (name) => p.locator('main').getByRole('button', { name }).first().getAttribute('aria-pressed');
+  const next = () => p.getByRole('button', { name: L.cont }).click();
+  await p.goto(BASE + L.path, { waitUntil: 'networkidle' });
+  ok(`${tag} an untouched quiz keeps a clean URL`, new URL(p.url()).search === '', p.url());
+  await p.locator('main').getByRole('button', { name: L.budget }).first().click();
+  await next();
+  ok(`${tag} question 2`, await at(1));
+  await p.locator('main').getByRole('button', { name: L.use }).click(); // advances by itself
+  await p.waitForTimeout(500);
+  const third = p.url();
+  await p.goBack();
+  ok(`${tag} browser Back returns to question 2 with its answer`, (await at(1)) && (await pressed(L.use)) === 'true', p.url());
+  await p.goBack();
+  ok(`${tag} Back again: question 1 with the budget`, (await at(0)) && (await pressed(L.budget)) === 'true', p.url());
+  await p.goForward();
+  await p.goForward();
+  await p.waitForTimeout(300);
+  ok(`${tag} Forward returns to where it was`, p.url() === third && /b=180000/.test(third) && /u=mixed/.test(third), `${p.url()} vs ${third}`);
+  while (!(await p.locator('main').getByRole('button', { name: L.daily }).count())) { await next(); await p.waitForTimeout(250); }
+  await p.locator('main').getByRole('button', { name: L.daily }).click();
+  await p.waitForTimeout(500);
+  const depth = await p.evaluate(() => history.length);
+  await p.getByRole('button', { name: L.back, exact: true }).click();
+  await p.waitForTimeout(300);
+  ok(`${tag} the page's own Back goes back in history`, (await pressed(L.daily)) === 'true' && (await p.evaluate(() => history.length)) === depth);
+  await p.reload({ waitUntil: 'networkidle' });
+  ok(`${tag} reload keeps the question and answers`, (await pressed(L.daily)) === 'true' && /b=180000/.test(p.url()), p.url());
+  const s = new URL(p.url()).searchParams.get('s');
+  await p.getByRole('button', { name: L.other }).click();
+  await p.waitForTimeout(800);
+  ok(`${tag} language switch keeps the question and answers`, (await at(Number(s), L.otherQ, L.otherN)) && /b=180000.*u=mixed.*p=daily/.test(p.url()), p.url());
+  // Back may show either language from here on: /match/ follows the stored preference, /bn/match/ is always Bangla.
+  await p.goBack();
+  await p.waitForTimeout(800);
+  ok(`${tag} Back after the switch keeps them too`, (await atAny(Number(s))) && /b=180000.*u=mixed.*p=daily/.test(p.url()), p.url());
+  await p.locator('main button.btn-primary').click(); // last question
+  await p.waitForTimeout(250);
+  await p.locator('main button.btn-primary').click();
+  await p.waitForURL(/r=1/);
+  await p.getByRole('button', { name: /Start over|আবার শুরু/ }).click();
+  ok(`${tag} Start over: question 1, clean URL`, (await atAny(0)) && new URL(p.url()).search === '', p.url());
+  await p.goBack();
+  await p.waitForTimeout(300);
+  ok(`${tag} Back after Start over brings the answers back`, /b=180000.*u=mixed.*p=daily/.test(p.url()), p.url());
+  await p.locator('main button.btn-primary').click();
+  await p.waitForURL(/r=1/);
+  ok(`${tag} and they reach the results`, /b=180000.*u=mixed.*p=daily/.test(p.url()), p.url());
+  await p.goto(BASE + p.url().replace(/^[^?]*/, L.path).replace('&r=1', ''), { waitUntil: 'networkidle' });
+  ok(`${tag} an old link without a step still opens the kinds question`, /^(What kind of bike do you want\?|কেমন বাইক চান\?)$/.test(await p.locator('main h1').innerText()));
+  const menu = await p.getByRole('banner').getByRole('button').last().boundingBox();
+  ok(`${tag} menu button is on screen`, menu.x + menu.width <= w, JSON.stringify(menu));
+  await p.screenshot({ path: `${OUT}/quiz_history_${lang}_${w}.png` });
+  await c.close();
+}
+
 // 5. Owner report: validation, then the post to the form service (stubbed)
 pg = await newPage();
 await pg.goto(BASE + '/bikes/bajaj-ct100/', { waitUntil: 'networkidle' });
@@ -280,6 +346,12 @@ ok('header 375 menu: Dealers', (await pg.locator('a[href="/dealers/"]:visible').
     }
   }
   ok('Quick pick: some use + budget badges an unconfirmed bike "Availability unconfirmed"', hit !== '', 'no scenario found');
+  // Scooter on at the slider's minimum: nothing fits, new or used, so the text must not promise a used match
+  await p.goto(BASE + '/', { waitUntil: 'networkidle' });
+  await p.getByRole('button', { name: 'Scooter', exact: true }).click();
+  await p.locator('#qp-budget').focus();
+  await p.keyboard.press('Home');
+  ok('Quick pick: empty budget opens the matcher with used bikes included', (await p.getByText('Nothing fits this budget.').count()) === 1 && /[?&]c=any(&|$)/.test(await p.locator('a[href^="/match/?"]').first().getAttribute('href')));
   if (hit) console.log(`INFO Quick pick unconfirmed scenario: ${hit}`);
   for (const path of ['/bikes/honda-cd70/', '/bn/bikes/honda-cd70/']) {
     await p.goto(BASE + path);

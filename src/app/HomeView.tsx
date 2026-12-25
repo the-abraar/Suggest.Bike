@@ -348,12 +348,12 @@ function QuickPick() {
         })}
         {top.length === 0 && (
           <p className="py-6 text-center text-[14px] text-muted">
-            {tx("Nothing new at this budget — try the full matcher, which includes used bikes.", "এই বাজেটে নতুন কিছু নেই — পুরো ম্যাচারে পুরনো বাইকও দেখুন।")}
+            {tx("Nothing fits this budget. Raise it a little, or see the closest options, new and used, in the full matcher.", "এই বাজেটে কিছু মিলছে না। বাজেট একটু বাড়ান, অথবা পুরো ম্যাচারে নতুন ও পুরনো মিলিয়ে সবচেয়ে কাছের বাইকগুলো দেখুন।")}
           </p>
         )}
       </div>
       <Link
-        href={`/match/?${encodeAnswers(answers)}`}
+        href={`/match/?${encodeAnswers(top.length ? answers : { ...answers, condition: "any" })}`}
         className="mt-4 flex items-center justify-center gap-1.5 rounded-xl bg-surface-2 py-2.5 text-[13.5px] font-medium text-ink-2 transition-colors hover:bg-surface-3"
       >
         {tx("Refine with a few more questions", "আরও কয়েকটি প্রশ্নে ঠিক করুন")} <ArrowRight size={15} />

@@ -26,11 +26,14 @@ import {
   DEFAULT_ANSWERS,
   EMI_TENURES,
   STRETCH,
+  STEPS,
   USED_HAIRCUT,
+  WHERE_STEP,
   anyNewFits,
   cheapestNew,
   cheapestPicks,
   decodeAnswers,
+  decodeStep,
   encodeAnswers,
   isUsedOption,
   matchBikes,
@@ -49,7 +52,7 @@ import {
   type Use,
   type Where,
 } from "@/lib/match";
-import { CATEGORIES, HAS_NETWORKS, ccLabel, formatBDT, formatLakh, fullName, getBike, tagline } from "@/lib/bikes";
+import { CATEGORIES, HAS_NETWORKS, bnDigits, ccLabel, formatBDT, formatLakh, fullName, getBike, tagline } from "@/lib/bikes";
 import { ownershipCost, DEFAULT_COST_INPUT } from "@/lib/cost";
 import { DEFAULT_FEE_PCT, PAY_TERMS, cardEmi, emiCeiling } from "@/lib/fund";
 import guide from "@/data/guide.json";
@@ -100,14 +103,12 @@ const LOOK_OPTS: Opt<Look>[] = [
   { id: "scooter", en: "Scooter", bn: "স্কুটার", sub: "NTorq, Aerox 155, Vespa" },
 ];
 
-const STEPS = 7;
-const WHERE_STEP = 2; // skipped while networks.json is empty (HAS_NETWORKS false)
-
 export function MatchView() {
   return <WithSearchParams render={(params) => <Matchmaker params={params} />} />;
 }
 
 function Matchmaker({ params }: { params: URLSearchParams }) {
+  const { lang } = useLang();
   const tx = useTx();
   const [a, setA] = useState<Answers>(DEFAULT_ANSWERS);
   const [step, setStep] = useState(0); // 0..STEPS-1 = questions, STEPS = results
@@ -118,21 +119,44 @@ function Matchmaker({ params }: { params: URLSearchParams }) {
   const vs = getBike(params.get("vs") ?? "");
   const advance = useRef<ReturnType<typeof setTimeout>>(undefined); // one pending advance, so a double tap cannot skip a question
 
+  const readAnswers = useRef(true); // take the answers from the URL on load and after "Start over"; else the ones in memory are newer
+  // vs = the friend's shared top bike (/r/<id>/), kept so the results can offer the comparison.
+  const urlFor = (s: number, x: Answers) => `?${encodeAnswers(x)}&${s === STEPS ? "r=1" : `s=${s}`}${vs ? `&vs=${encodeURIComponent(vs.id)}` : ""}`;
+
+  // On load, and on the browser's Back and Forward. Not keyed on params: the router can briefly report the previous step after two quick changes.
   useEffect(() => {
-    const decoded = decodeAnswers(params);
-    if (decoded) {
-      setA(decoded);
-      tracked.current = params.get("r") === "1";
-      setStep(params.get("r") === "1" ? STEPS : 3);
-    }
-    setLoaded(true);
-  }, [params]);
+    const read = () => {
+      const q = new URLSearchParams(window.location.search);
+      const decoded = decodeAnswers(q);
+      const s = decoded ? decodeStep(q) : 0;
+      if (decoded && readAnswers.current) {
+        readAnswers.current = false;
+        setA(decoded);
+        tracked.current = s === STEPS;
+        started.current = q.has("s") && s > 0;
+      }
+      setStep(s);
+      setLoaded(true);
+    };
+    read();
+    window.addEventListener("popstate", read);
+    return () => window.removeEventListener("popstate", read);
+  }, []);
+
+  // Keeps this step's URL on the current answers, for a reload or a language switch. Delayed: Safari caps replaceState calls and the slider fires many.
+  useEffect(() => {
+    if (!loaded || a === DEFAULT_ANSWERS) return;
+    const t = setTimeout(() => {
+      if (window.location.search !== urlFor(step, a)) window.history.replaceState({ from: window.history.state?.from }, "", urlFor(step, a));
+    }, 150);
+    return () => clearTimeout(t);
+  }, [a, step, loaded, params]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => () => clearTimeout(advance.current), [step]); // Back within the 180 ms pause must not be undone by the pending advance
 
   useEffect(() => {
     if (!loaded) return;
     window.scrollTo({ top: 0, behavior: "smooth" });
-    // vs = the friend's shared top bike (/r/<id>/), kept so the results can offer the comparison.
-    if (step === STEPS) window.history.replaceState(null, "", `?${encodeAnswers(a)}&r=1${vs ? `&vs=${encodeURIComponent(vs.id)}` : ""}`);
     if (step === STEPS && !tracked.current) {
       tracked.current = true;
       track("match-results");
@@ -141,38 +165,52 @@ function Matchmaker({ params }: { params: URLSearchParams }) {
 
   const set = <K extends keyof Answers>(k: K, v: Answers[K]) => setA((x) => ({ ...x, [k]: v }));
 
+  // Each step is a history entry, so the phone's Back button returns to the previous question.
+  const go = (to: number, x = a) => {
+    window.history.replaceState({ from: window.history.state?.from }, "", urlFor(step, x));
+    window.history.pushState({ from: step }, "", urlFor(to, x));
+    readAnswers.current = false;
+    setStep(to);
+  };
+
   if (!loaded) return <div className="min-h-[70vh]" />;
   if (step === STEPS)
     return (
       <Results
         a={a}
         vs={vs}
-        onEdit={(s) => setStep(s)}
+        onEdit={(s) => go(s)}
         onRestart={() => {
           setA(DEFAULT_ANSWERS);
           setStep(0);
           tracked.current = false;
           started.current = false;
+          readAnswers.current = true;
           window.history.replaceState(null, "", window.location.pathname);
         }}
       />
     );
 
   const skip = (s: number, d: number) => (!HAS_NETWORKS && s === WHERE_STEP ? s + d : s);
-  const next = () => {
+  const next = (x = a) => {
     if (!started.current) {
       started.current = true;
       track("match-start");
     }
-    setStep((s) => skip(Math.min(STEPS, s + 1), 1));
+    go(skip(step + 1, 1), x);
   };
-  const back = () => setStep((s) => skip(Math.max(0, s - 1), -1));
+  const back = () => {
+    const to = skip(Math.max(0, step - 1), -1);
+    if (window.history.state?.from === to) window.history.back();
+    else go(to);
+  };
   const shown = HAS_NETWORKS ? STEPS : STEPS - 1;
   const shownStep = HAS_NETWORKS || step < WHERE_STEP ? step : step - 1;
   const pickAndNext = <K extends keyof Answers>(k: K, v: Answers[K]) => {
-    set(k, v);
+    const picked = { ...a, [k]: v };
+    setA(picked);
     clearTimeout(advance.current);
-    advance.current = setTimeout(next, 180);
+    advance.current = setTimeout(() => next(picked), 180);
   };
 
   return (
@@ -180,9 +218,9 @@ function Matchmaker({ params }: { params: URLSearchParams }) {
       {/* progress */}
       <div className="flex items-center justify-between text-[13px] text-muted">
         <span>
-          {tx("Question", "প্রশ্ন")} <span className="font-semibold text-ink tnum">{shownStep + 1}</span> / {shown}
+          {tx("Question", "প্রশ্ন")} <span className="font-semibold text-ink tnum">{lang === "bn" ? bnDigits(String(shownStep + 1)) : shownStep + 1}</span> / {lang === "bn" ? bnDigits(String(shown)) : shown}
         </span>
-        <button onClick={() => setStep(STEPS)} className="font-medium text-brand underline underline-offset-2">
+        <button onClick={() => go(STEPS)} className="font-medium text-brand underline underline-offset-2">
           {tx("Skip to results", "সরাসরি ফলাফল")}
         </button>
       </div>
@@ -331,11 +369,11 @@ function Matchmaker({ params }: { params: URLSearchParams }) {
           <ArrowLeft size={17} /> {tx("Back", "পেছনে")}
         </button>
         {step < STEPS - 1 ? (
-          <button onClick={next} className="btn-primary px-6">
+          <button onClick={() => next()} className="btn-primary px-6">
             {tx("Continue", "পরবর্তী")} <ArrowRight size={17} />
           </button>
         ) : (
-          <button onClick={next} className="btn-primary px-6">
+          <button onClick={() => next()} className="btn-primary px-6">
             <Sparkles size={17} /> {tx("Show my matches", "আমার ম্যাচ দেখান")}
           </button>
         )}

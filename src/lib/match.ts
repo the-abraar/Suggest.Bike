@@ -425,6 +425,18 @@ function decodeKinds(q: URLSearchParams): Kind[] {
   return q.get("g") === "yes" ? ["scooter", "ev"] : q.get("g") === "no" ? ["motorcycle"] : DEFAULT_ANSWERS.kinds;
 }
 
+export const STEPS = 7; // questions 0..6; STEPS itself = results
+export const WHERE_STEP = 2; // skipped while networks.json is empty (HAS_NETWORKS false)
+
+/** The step a match URL points at: r=1 is the results, s=N a question (clamped, from 0). Answers with neither (Quick pick, old links) open the kinds question. */
+export function decodeStep(q: URLSearchParams): number {
+  if (q.get("r") === "1") return STEPS;
+  const s = q.get("s");
+  if (s === null) return 3;
+  const n = Math.min(STEPS - 1, Math.max(0, Math.trunc(Number(s)) || 0));
+  return !HAS_NETWORKS && n === WHERE_STEP ? n + 1 : n;
+}
+
 /** Reads a shared link. Values are clamped (Cap rule): the budget to BUDGET_RANGE, the EMI inputs to the quiz limits. */
 export function decodeAnswers(q: URLSearchParams): Answers | null {
   const b = Number(q.get("b"));

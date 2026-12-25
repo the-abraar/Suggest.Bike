@@ -15,6 +15,7 @@ import {
   onRoadPrice,
   encodeAnswers,
   decodeAnswers,
+  decodeStep,
   isUsedOption,
   registrable,
   BUDGET_RANGE,
@@ -22,6 +23,7 @@ import {
   BAND_LOW,
   DIVERSE_GAP,
   STRETCH,
+  STEPS,
   type Answers,
   type Match,
 } from "../src/lib/match";
@@ -553,4 +555,14 @@ test("decodeAnswers: clamps the budget, de-duplicates priorities and derives the
   assert.equal(d("pm=monthly&m=-500&d=-9&b=200000").down, 0);
   const a = A({ payMode: "monthly", down: 40000, monthly: 9000, tenure: 24, budget: emiCeiling(40000, 9000, 24) });
   assert.deepEqual(decodeAnswers(new URLSearchParams(encodeAnswers(a))), a);
+});
+
+test("match: decodeStep reads the quiz step and clamps bad values", () => {
+  const at = (q: string) => decodeStep(new URLSearchParams(q));
+  assert.equal(at("b=100000&s=5"), 5);
+  assert.equal(at("b=100000&s=99"), STEPS - 1);
+  assert.equal(at("b=100000&s=-4"), 0);
+  assert.equal(at("b=100000&s=x"), 0);
+  assert.equal(at("b=100000&r=1"), STEPS);
+  assert.equal(at("b=100000"), 3, "links without a step keep opening the kinds question");
 });
