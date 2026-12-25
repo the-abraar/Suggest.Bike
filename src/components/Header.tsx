@@ -46,7 +46,7 @@ export function Header() {
           scrolled || open ? "border-b border-line bg-bg/85 backdrop-blur-xl" : "border-b border-transparent bg-bg"
         }`}
       >
-        <div className="container-x flex h-16 items-center gap-3 sm:gap-6">
+        <div className="container-x flex h-16 items-center gap-3 max-[374px]:gap-1.5 sm:gap-6">
           <Link href="/" prefetch={false} className="shrink-0 rounded-lg" aria-label="Suggest.Bike home">
             <Logo />
           </Link>
@@ -73,7 +73,7 @@ export function Header() {
             <Link
               href="/saved/"
               prefetch={false}
-              className="relative grid h-10 w-10 place-items-center rounded-xl text-ink-2 hover:bg-surface-2"
+              className="relative grid h-10 w-10 place-items-center rounded-xl text-ink-2 hover:bg-surface-2 max-[374px]:hidden"
               aria-label={t("nav.saved")}
             >
               <Heart size={19} />
