@@ -126,6 +126,7 @@ function Matchmaker({ params }: { params: URLSearchParams }) {
   // On load, and on the browser's Back and Forward. Not keyed on params: the router can briefly report the previous step after two quick changes.
   useEffect(() => {
     const read = () => {
+      if (!/\/match\/?$/.test(window.location.pathname)) return; // Back left the quiz, but the next page is still loading: its URL is not ours to read or rewrite
       const q = new URLSearchParams(window.location.search);
       const decoded = decodeAnswers(q);
       const s = decoded ? decodeStep(q) : 0;

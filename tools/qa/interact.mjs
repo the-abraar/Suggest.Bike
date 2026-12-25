@@ -174,6 +174,23 @@ for (const w of [320, 360]) for (const lang of ['en', 'bn']) {
   await c.close();
 }
 
+// 4c. Leaving the quiz with Back on a slow connection: the quiz is still mounted while the home page loads and must not write its answers into that URL
+{
+  const c = await br.newContext({ viewport: { width: 360, height: 740 } });
+  await stubOutside(c);
+  const p = await newPage(c);
+  await p.goto(BASE + '/', { waitUntil: 'networkidle' });
+  await p.locator('a[href^="/match/?"]').first().click();
+  await p.waitForURL(/\/match\//);
+  await p.waitForTimeout(500);
+  await p.reload({ waitUntil: 'networkidle' });
+  await c.route(/\.txt(\?|$)/, async (r) => { await new Promise((d) => setTimeout(d, 1000)); await r.continue().catch(() => {}); });
+  await p.goBack();
+  await p.waitForTimeout(2500);
+  ok('leaving the quiz with Back on a slow connection keeps the home URL clean', new URL(p.url()).pathname === '/' && new URL(p.url()).search === '', p.url());
+  await c.close();
+}
+
 // 5. Owner report: validation, then the post to the form service (stubbed)
 pg = await newPage();
 await pg.goto(BASE + '/bikes/bajaj-ct100/', { waitUntil: 'networkidle' });
