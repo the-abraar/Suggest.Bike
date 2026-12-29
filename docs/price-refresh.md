@@ -105,6 +105,8 @@ npm run refresh:prices                              # also writes bikes.json (wh
 
 The list of changes goes to stderr. The script exits 1, writing nothing, when every page fails to load (network down).
 
+**Draft corrections.** `npm run watch:prices` (`tools/price-watch/price-watch.ts`) runs the same `OFFICIAL` check and writes `{ "id", "date" }` entries for every headline price the official page moves (changed or suspect) to `tools/price-watch/price-corrections.draft.json` (`--out <file>`, `--date YYYY-MM-DD`; it refuses to write `bikes.json` or the live corrections file). It edits no data. Copy an entry into `src/data/price-corrections.json` only when the gap was our own mistake, not a market move, and only with the commit that changes the price on that date (`tests/history.test.ts` fails otherwise).
+
 ## When a distributor redesigns its site
 
 When a redesign breaks a parser, every row for that host shows `missing: ... page lists: nothing` (or `error: page did not parse: ...` if the parser threw), and its bikes move to the checklist. Nothing wrong is written. To fix a parser:

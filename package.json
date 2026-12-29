@@ -17,7 +17,8 @@
     "audit:prices": "node scripts/price-audit.mjs",
     "refresh:prices": "tsx scripts/price-refresh.ts",
     "diff:bikebd": "tsx scripts/bikebd-diff.ts",
-    "og:bn": "tsx scripts/bn-og.mts"
+    "og:bn": "tsx scripts/bn-og.mts",
+    "watch:prices": "tsx tools/price-watch/price-watch.ts"
   },
   "dependencies": {
     "lucide-react": "^1.83.0",
