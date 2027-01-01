@@ -5,6 +5,6 @@
   "scripts": { "qa": "node qa.mjs", "qa:dark": "SCHEME=dark node qa.mjs", "interact": "node interact.mjs", "keyboard": "node keyboard.mjs", "weight": "node weight.mjs" },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "playwright": "^1.65.1"
+    "playwright": "^1.66.1"
   }
 }
