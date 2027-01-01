@@ -68,20 +68,20 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 ### Bajaj
 
-- **Platina 100** (ES) — ৳1,34,350 as of 2026-12
+- **Platina 100** (ES) — ৳1,28,000 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/platina-100-es
   - https://www.bikebd.com/price/bajaj-platina-es
   - https://www.bikebd.com/brand/bajaj
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf
   - Maintenance (manual, IN, checked 2026-12): Bajaj Platina 100 / 110 BS VI Owner's Manual (Doc 71120243 Rev 01, Jul 2025) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf
-- **Platina 110 H** — ৳1,40,100 as of 2026-12
+- **Platina 110 H** — ৳1,40,100 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/platina-110-h
   - https://bikebd.com/price/bajaj-platina-110cc-price-in-bangladesh
   - https://www.bajajauto.com/pdf/platina.pdf
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf
   - Maintenance (manual, IN, checked 2026-12): Bajaj Platina 100 / 110 BS VI Owner's Manual (Doc 71120243 Rev 01, Jul 2025) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/om-for-website/platina_100-110_om.pdf
-- **CT 100** (ES) — ৳1,20,100 as of 2026-12
+- **CT 100** (ES) — ৳1,20,100 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/ct-100-es
   - https://www.bikebd.com/price/bajaj-ct-100-price-in-bangladesh
   - https://www.bikebd.com/brand/bajaj
@@ -89,20 +89,20 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://cdn.bajajauto.com/pdf/owners-manul-CT%20100%20-110-BSVI-New.pdf
   - Maintenance (manual, IN, checked 2026-12): Bajaj CT 100 / CT 110 BS VI Owner's Manual (Rev 04, Mar 2021) — https://cdn.bajajauto.com/pdf/owners-manul-CT%20100%20-110-BSVI-New.pdf
   - Photo: Cherubino, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Bajaj_CT100.JPG
-- **Discover 125** (Disc) — ৳1,62,000 as of 2026-12
+- **Discover 125** (Disc) — ৳1,62,000 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/discover-125-disc
   - https://www.bikebd.com/price/discover-125-price-in-bangladesh
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
   - Maintenance (manual, BD, checked 2026-12): Bajaj Discover 110 / Discover 125 Owner's Manual (Bajaj Auto Bangladesh) — https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,40,000, ~3 yr ৳1,25,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-discover-125, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-discover-125-2025, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-discover-125-2023
-- **Discover 110** (Disc) — ৳1,49,600 as of 2026-12
+- **Discover 110** (Disc) — ৳1,49,600 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/discover-110-disc
   - https://www.bikebd.com/price/bajaj-discover-110-disc
   - https://www.bikebd.com/price/bajaj-discover-110-disc/specifications
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
   - Maintenance (manual, BD, checked 2026-12): Bajaj Discover 110 / Discover 125 Owner's Manual (Bajaj Auto Bangladesh) — https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/discover/110.pdf
-- **Pulsar NS125** — ৳1,69,850 as of 2026-12
+- **Pulsar NS125** — ৳1,69,850 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-ns125
   - https://www.bikebd.com/price/bajaj-pulsar-ns-125
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
@@ -113,7 +113,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - Maintenance (manual, IN, checked 2026-12): Bajaj Pulsar NS125 BS VI Owner's Manual (Doc 71120197 Rev 06, Jan 2026) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-ns125.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,50,000, ~3 yr ৳1,40,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-ns125
   - Photo: Kolomoiskii, CC0 — https://commons.wikimedia.org/wiki/File:Bajaj_pulsar_NS_125.jpg
-- **Pulsar 150** (Single Disc) — ৳2,05,200 as of 2026-12
+- **Pulsar 150** (Single Disc) — ৳2,05,200 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-150-sd
   - https://www.bikebd.com/price/pulsar-150-price-in-bangladesh
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
@@ -121,7 +121,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - Maintenance (manual, BD, checked 2026-12): Bajaj Pulsar 150 (Classic/Twin Disc) Owner's Manual (Bajaj Auto Bangladesh) — https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/pulsar/150-td.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,70,000, ~3 yr ৳1,50,000 — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-150, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-150-2025, https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-150-2023
   - Photo: CAPTAIN RAJU, CC0 — https://commons.wikimedia.org/wiki/File:Bajaj_Pulsar_150_motorcycle_with_a_cat_sitting_on_the_seat_in_2025.02.jpg
-- **Pulsar N160** (Fi ABS (Dual Channel)) — ৳2,73,600 as of 2026-12
+- **Pulsar N160** (Fi ABS (Dual Channel)) — ৳2,73,600 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-n160-dc-abs
   - https://www.bikebd.com/price/new-bajaj-pulsar-n160
   - https://www.bajajauto.com/en-bd/blogs/blog-pulsar-n160-price
@@ -144,7 +144,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
   - https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/avenger-160_pd39.pdf
   - Maintenance (manual, IN, checked 2026-12): Bajaj Avenger 160 Street BS VI Owner's Manual (Doc 71120139 Rev 08, Jan 2026) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/avenger-160_pd39.pdf
-- **Pulsar N250** — ৳3,60,000 as of 2026-12
+- **Pulsar N250** — ৳3,60,000 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-n250
   - https://www.bikebd.com/price/bajaj-pulsar-n250
   - https://bajajauto.com/en-bd/blogs/blog-bajaj-bike-price-in-bangladesh
@@ -152,7 +152,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.bajajauto.com/en-bd/-/media/globalbajajauto/common-media/owners-manual/pulsar/250.pdf
   - Maintenance (manual, IN, checked 2026-12): Bajaj Pulsar N250 BS VI Owner's Manual (Doc 71120215 Rev 05, Jan 2026) — https://cdn.bajajauto.com/-/media/assets/bajajauto/customer-service/owners-manual/owners-manual-pdf/owner-manual-pdf-2026/pulsar-n250.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,85,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/bajaj-pulsar-n250
-- **Pulsar F250** — ৳3,45,100 as of 2026-12
+- **Pulsar F250** — ৳3,65,100 as of 2027-01
   - Price: https://www.bajajauto.com/en-bd/bikes/pulsar-f250
   - https://www.bikebd.com/price/bajaj-pulsar-f250-abs-2024
   - https://www.bikebd.com/price/pulsar-f250
@@ -213,33 +213,33 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/spleplusxtec.pdf
   - Maintenance (manual, BD, checked 2026-12): Hero Splendor+ Xtec Owner's Manual (HMCL Niloy Bangladesh) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/spleplusxtec.pdf
   - Photo: Sonachalam 2k Ramalingame, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hero_Splendor_Plus_i3s_All_Black_Edition_and_IBS_2023_model_Non-_Xtec_PGM_FI_Model.png
-- **HF Deluxe** (Tubeless) — ৳1,14,500 as of 2026-12
+- **HF Deluxe** (Tubeless) — ৳1,14,500 as of 2027-01
   - Price: https://www.heromotocorp.com/en-bd/products/commuter/hf-deluxe-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-hf-deluxe-price-in-bangladesh
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hf-deluxe-new-om.pdf
   - Maintenance (manual, BD, checked 2026-12): Hero HF Deluxe Owner's Manual (HMCL Niloy Bangladesh) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hf-deluxe-new-om.pdf
-- **Glamour X 125** — ৳1,65,000 as of 2026-12
+- **Glamour X 125** — ৳1,65,000 as of 2027-01
   - Price: https://www.heromotocorp.com/en-bd/products/executive/glamour-x-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-glamour-x-125
   - https://www.dhakatribune.com/business/403965/hero-bangladesh-unveils-glamour-x-125-motorcycle
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Glamour-x.pdf
   - Maintenance (manual, BD, checked 2026-12): Hero Glamour X 125 Owner's Manual (BD edition) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Glamour-x.pdf
-- **Xtreme 125R** (Single Channel ABS) — ৳1,76,000 as of 2026-12
+- **Xtreme 125R** (Single Channel ABS) — ৳1,76,000 as of 2027-01
   - Price: https://www.heromotocorp.com/en-bd/products/executive/xtreme-125r-abs-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xtreme-125r
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/in/service-owner-manual/24_xtreme_125r_feb_2024.pdf
   - Maintenance (manual, IN, checked 2026-12): Hero Xtreme 125R Owner's Manual (Feb 2024, India edition) — https://www.heromotocorp.com/content/dam/hero-aem-website/in/service-owner-manual/24_xtreme_125r_feb_2024.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,55,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/hero-xtreme-125r
-- **Hunk 150R** (Dual Disc ABS) — ৳2,10,000 as of 2026-12
+- **Hunk 150R** (Dual Disc ABS) — ৳2,10,000 as of 2027-01
   - Price: https://www.heromotocorp.com/en-bd/products/premium/hunk-150r-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-hunk-150-price-in-bangladesh
   - https://www.bikebd.com/price/hero-hunk-150r-xtec
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hunk_150r_bangladesh_om.pdf
   - Maintenance (manual, BD, checked 2026-12): Hero Hunk 150R Owner's Manual (HMCL Niloy Bangladesh) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/hunk_150r_bangladesh_om.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,75,000, ~3 yr ৳1,35,000 — https://bikroy.com/bn/motorcycles-and-scooters/hero-hunk-150r
-- **Thriller 160R 4V** — ৳2,20,000 as of 2026-12
+- **Thriller 160R 4V** — ৳2,20,000 as of 2027-01
   - Price: https://www.heromotocorp.com/en-bd/products/premium/thriller-160r-4v-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xtreme-160r-4v
   - https://www.heromotocorp.com/en-bd/products/premium/thriller-160r-4v.html
@@ -248,7 +248,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Thriller%20160R%204V_Owner's%20Manual.pdf
   - Maintenance (manual, BD, checked 2026-12): Hero Thriller 160R 4V Owner's Manual (HMCL Niloy Bangladesh) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Thriller%20160R%204V_Owner's%20Manual.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,80,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/hero-thriller-160r-4v
-- **XPulse 200 4V** — ৳3,35,000 as of 2026-12
+- **XPulse 200 4V** — ৳3,40,000 as of 2027-01
   - Price: https://www.heromotocorp.com/en-bd/products/premium/xpulse-200-4v-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xpulse-200-4v
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
@@ -259,13 +259,13 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://observerbd.com/news/589485
   - Maintenance (manual, BD, checked 2026-12): Hero Xpulse 200 4V Owner's Manual (BD edition) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Xpulse_200_4V_OM.pdf
   - Photo: MotorideSA, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hero_Xpulse_200_4V_Pro.jpg
-- **Karizma XMR 210** — ৳4,25,000 as of 2026-12
+- **Karizma XMR 210** — ৳4,25,000 as of 2027-01
   - Price: https://www.heromotocorp.com/en-bd/products/premium/karizma-xmr-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-karizma-xmr-210
   - https://www.heromotocorp.com/en-bd/the-bike/passion-xpro-xtec-110cc-motorcycle-91.html
   - https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Karizma%20XMR_Owner's%20Manual.pdf
   - Maintenance (manual, BD, checked 2026-12): Hero Karizma XMR 210 Owner's Manual (BD edition) — https://www.heromotocorp.com/content/dam/hero-aem-website/bd/en-bd/owners-manual-pdf/Karizma%20XMR_Owner's%20Manual.pdf
-- **Xoom 125R** (Fi) — ৳2,17,000 as of 2026-12
+- **Xoom 125R** (Fi) — ৳2,17,000 as of 2027-01
   - Price: https://www.heromotocorp.com/en-bd/products/scooter/xoom-125r-fi-price-in-bangladesh.html
   - https://www.bikebd.com/price/hero-xoom-125r
   - https://www.bikebd.com/brand/hero
@@ -281,25 +281,25 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
 
 ### Honda
 
-- **Shine 100** — ৳1,11,000 as of 2026-12
+- **Shine 100** — ৳1,11,000 as of 2027-01
   - Price: https://www.bdhonda.com/products/shine100
   - https://www.bikebd.com/price/honda-shine-100
   - https://www.bikebd.com/price/honda-shine-100-dlx
   - https://bdhonda.com/media-center/pr-details/280
   - https://bdhonda.com/public/uploads/2026/09/6ab0b1ffebc7e_Shine100_2025.pdf
   - Maintenance (manual, BD, checked 2026-12): Honda Shine 100 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b1ffebc7e_Shine100_2025.pdf
-- **Dream 110** — ৳1,25,000 as of 2026-12
+- **Dream 110** — ৳1,25,000 as of 2027-01
   - Price: https://www.bdhonda.com/products/dream110
   - https://www.bikebd.com/price/honda-dream-110-price-in-bangladesh
   - https://www.bdhonda.com/product/dream-110/index
-- **Livo 110** (Disc CBS) — ৳1,45,000 as of 2026-12
+- **Livo 110** (Disc CBS) — ৳1,45,000 as of 2027-01
   - Price: https://www.bdhonda.com/products/livo
   - https://www.bikebd.com/price/honda-livo-price-in-bd
   - https://www.bdhonda.com/product/livo/index
   - https://bdhonda.com/public/uploads/2026/09/6ab0b1d6af45c_Livo.pdf
   - Maintenance (manual, BD, checked 2026-12): Honda Livo 110 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b1d6af45c_Livo.pdf
   - Used asking prices (2026-10): ~1 yr —, ~3 yr ৳1,15,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-livo
-- **SP125** (Disc) — ৳1,67,000 as of 2026-12
+- **SP125** (Disc) — ৳1,67,000 as of 2027-01
   - Price: https://www.bdhonda.com/products/sp125
   - https://www.bikebd.com/price/honda-sp125-dlx
   - https://www.bikebd.com/blog/honda-sp125-mileage-technology
@@ -307,7 +307,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bdhonda.com/public/uploads/2026/09/6ab0b156738a3_SP125_2026.pdf
   - Maintenance (manual, BD, checked 2026-12): Honda SP125 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b156738a3_SP125_2026.pdf
   - Used asking prices (2026-10): ~1 yr ৳1,45,000, ~3 yr ৳1,35,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-sp-125
-- **SP160** (Double Disc ABS) — ৳2,25,000 as of 2026-12
+- **SP160** (Double Disc ABS) — ৳2,25,000 as of 2027-01
   - Price: https://www.bdhonda.com/products/sp160
   - https://www.bikebd.com/price/honda-sp160
   - https://www.bikebd.com/price/honda-sp160-single-disc
@@ -326,7 +326,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bdhonda.com/public/uploads/2026/09/6ab0b0e1d2cb0_XBLADE_FI.pdf
   - Maintenance (manual, BD, checked 2026-12): Honda X-Blade 160 Fi Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b0e1d2cb0_XBLADE_FI.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,10,000, ~3 yr ৳1,70,000 — https://bikroy.com/bn/motorcycles-and-scooters/honda-x-blade
-- **Hornet 2.0** — ৳2,89,000 as of 2026-12
+- **Hornet 2.0** — ৳2,89,000 as of 2027-01
   - Price: https://www.bdhonda.com/products/hornet20
   - https://www.bikebd.com/price/honda-hornet-2-0
   - https://www.bikebd.com/blog/honda-special-world-cup-discounts
@@ -335,7 +335,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - Maintenance (manual, BD, checked 2026-12): Honda Hornet 2.0 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b2cf2a019_HORNET_2.0.pdf
   - Used asking prices (2026-10): ~1 yr ৳2,40,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/honda-hornet-2-0, https://bikroy.com/bn/motorcycles-and-scooters/honda-hornet-2023
   - Photo: Birmallow, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_Hornet_2.0_Repsol_Edition.jpg
-- **NX200** — ৳3,15,000 as of 2026-12
+- **NX200** — ৳3,15,000 as of 2027-01
   - Price: https://www.bdhonda.com/products/nx200
   - https://bdhonda.com/media-center/pr-details/282
   - https://www.bikebd.com/price/honda-nx200
@@ -343,7 +343,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://bdhonda.com/public/uploads/2026/09/6ab0b23f05743_NX200.pdf
   - Maintenance (manual, BD, checked 2026-12): Honda NX200 Owner's Manual (Bangladesh Honda, Bangla) — https://bdhonda.com/public/uploads/2026/09/6ab0b23f05743_NX200.pdf
   - Photo: Ganesh Mohan T, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_CB200X_4.jpg
-- **CBR150R** (ABS (Indonesian)) — ৳6,50,000 as of 2026-12
+- **CBR150R** (ABS (Indonesian)) — ৳6,50,000 as of 2027-01
   - Price: https://www.bdhonda.com/products/cbr150r
   - https://www.bikebd.com/price/new-honda-cbr150r
   - https://bikebd.com/blog/2021-honda-cbr150-r-officially-launched
@@ -351,7 +351,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - https://2rom-prd-data.hondamotopub.com/om/HPI/CBR150R/2018/CBR150R_32K45B000_1.pdf
   - Maintenance (manual, PH, checked 2026-12): Honda CBR150R (32K45B000) Owner's Manual, 2016 edition, Honda Philippines — https://2rom-prd-data.hondamotopub.com/om/HPI/CBR150R/2018/CBR150R_32K45B000_1.pdf
   - Photo: Chanokchon, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Honda_CBR150R_ABS.jpg
-- **Dio** (110) — ৳1,57,000 as of 2026-12
+- **Dio** (110) — ৳1,57,000 as of 2027-01
   - Price: https://www.bdhonda.com/products/dio
   - https://www.bikebd.com/price/honda-dio-price-in-bangladesh
   - https://www.bdhonda.com/product/dio/index
@@ -447,7 +447,7 @@ Where every number on Suggest.Bike comes from. Generated from `src/data/*.json` 
   - Maintenance (manual, BD, checked 2026-12): Royal Enfield All New Classic 350/Signals 350 Dual Channel ABS Owner’s Manual (Bangladesh) — https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-classic-350-dual-channel-abs-owners-manual-bangladesh.pdf
   - Used asking prices (2026-10): ~1 yr ৳3,75,000, ~3 yr — — https://bikroy.com/bn/motorcycles-and-scooters/royal-enfield-classic-350
   - Photo: Billyinthedarbies, CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022Classic350.jpg
-- **Bullet 350** — ৳4,17,500 as of 2026-12
+- **Bullet 350** — ৳4,17,500 as of 2027-01
   - Price: https://www.royalenfield.com/bd/en/motorcycles/bullet-350/
   - https://bikebd.com/price/royal-enfield-bullet-350
   - https://bikebd.com/brand/royal-enfield
